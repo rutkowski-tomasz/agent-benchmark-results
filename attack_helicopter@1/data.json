@@ -1,0 +1,1528 @@
+{
+ "label": "Attack helicopter",
+ "title": "{count} AI agents built the same helicopter",
+ "about": "Each had 13 photos of a real AH-64D Apache, Blender and 90 minutes.",
+ "brief": "13 public photos, the real machine's measures and a budget of 65,000 triangles, with one file to hand in.",
+ "limit_minutes": 90,
+ "reference_label": "The real one",
+ "views": [
+  {
+   "name": "turn",
+   "label": "All around",
+   "kind": "turn",
+   "reference": "references/turn.webp"
+  },
+  {
+   "name": "nose",
+   "label": "Nose",
+   "kind": "cutout",
+   "reference": "references/nose.webp"
+  },
+  {
+   "name": "rotor_head",
+   "label": "Rotor head",
+   "kind": "cutout",
+   "reference": "references/rotor_head.webp"
+  },
+  {
+   "name": "wing",
+   "label": "Wing",
+   "kind": "cutout",
+   "reference": "references/wing.webp"
+  },
+  {
+   "name": "tail",
+   "label": "Tail",
+   "kind": "cutout",
+   "reference": "references/tail.webp"
+  },
+  {
+   "name": "front",
+   "label": "Front",
+   "kind": "cutout",
+   "reference": "references/front.webp"
+  },
+  {
+   "name": "left",
+   "label": "Left",
+   "kind": "cutout",
+   "reference": "references/left.webp"
+  },
+  {
+   "name": "rear_right",
+   "label": "Rear right",
+   "kind": "cutout",
+   "reference": "references/rear_right.webp"
+  },
+  {
+   "name": "above",
+   "label": "Above",
+   "kind": "cutout"
+  },
+  {
+   "name": "below",
+   "label": "Below",
+   "kind": "cutout",
+   "reference": "references/below.webp"
+  }
+ ],
+ "contestants": [
+  {
+   "id": "ours",
+   "checks": [
+    {
+     "name": "the file loads",
+     "passed": true,
+     "measured": "5 meshes"
+    },
+    {
+     "name": "at most 65,000 triangles",
+     "passed": true,
+     "measured": "61,456"
+    },
+    {
+     "name": "part body",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part main_rotor",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part tail_rotor",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part turret",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part gun",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "the gun rides the turret",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "stands on the ground",
+     "passed": true,
+     "measured": "lowest point 0.000 m"
+    },
+    {
+     "name": "height to the radar's top",
+     "passed": true,
+     "measured": "4.95 m, wanted 4.95 m within 4%"
+    },
+    {
+     "name": "main rotor across",
+     "passed": true,
+     "measured": "14.68 m, wanted 14.63 m within 3%"
+    },
+    {
+     "name": "height of the main rotor's hub",
+     "passed": true,
+     "measured": "3.80 m, wanted 3.84 m within 4%"
+    },
+    {
+     "name": "main rotor turns about its hub",
+     "passed": true,
+     "measured": "0.00 m off"
+    },
+    {
+     "name": "tail rotor across",
+     "passed": true,
+     "measured": "2.81 m, wanted 2.79 m within 5%"
+    },
+    {
+     "name": "tail rotor turns about its hub",
+     "passed": true,
+     "measured": "0.00 m off"
+    },
+    {
+     "name": "nose to fin",
+     "passed": true,
+     "measured": "15.06 m, wanted 15.1 m within 5%"
+    },
+    {
+     "name": "across the wings",
+     "passed": true,
+     "measured": "5.26 m, wanted 5.23 m within 6%"
+    },
+    {
+     "name": "nose points to +Z in the file",
+     "passed": true,
+     "measured": "front 4.9 m, back 10.2 m from the middle"
+    },
+    {
+     "name": "every mesh has UVs and a material",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "textures at most 2048",
+     "passed": true,
+     "measured": "2048x2048, 2048x2048, 2048x2048"
+    },
+    {
+     "name": "a texture for base color",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "a texture for roughness",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "a texture for normal",
+     "passed": true,
+     "measured": "there"
+    }
+   ]
+  },
+  {
+   "id": "claude-haiku-5-5_high_1",
+   "model": "claude-haiku-5-5",
+   "effort": "high",
+   "minutes": 11,
+   "model_minutes": 11,
+   "price_usd": 0.47,
+   "price_of_output_usd": 0.14,
+   "output_tokens": 133544,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the file loads",
+     "passed": true,
+     "measured": "5 meshes"
+    },
+    {
+     "name": "at most 65,000 triangles",
+     "passed": true,
+     "measured": "20,376"
+    },
+    {
+     "name": "part body",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part main_rotor",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part tail_rotor",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part turret",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part gun",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "the gun rides the turret",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "stands on the ground",
+     "passed": true,
+     "measured": "lowest point 0.000 m"
+    },
+    {
+     "name": "height to the radar's top",
+     "passed": true,
+     "measured": "4.95 m, wanted 4.95 m within 4%"
+    },
+    {
+     "name": "main rotor across",
+     "passed": true,
+     "measured": "14.63 m, wanted 14.63 m within 3%"
+    },
+    {
+     "name": "height of the main rotor's hub",
+     "passed": true,
+     "measured": "3.84 m, wanted 3.84 m within 4%"
+    },
+    {
+     "name": "main rotor turns about its hub",
+     "passed": true,
+     "measured": "0.00 m off"
+    },
+    {
+     "name": "tail rotor across",
+     "passed": true,
+     "measured": "2.79 m, wanted 2.79 m within 5%"
+    },
+    {
+     "name": "tail rotor turns about its hub",
+     "passed": true,
+     "measured": "0.00 m off"
+    },
+    {
+     "name": "nose to fin",
+     "passed": true,
+     "measured": "15.10 m, wanted 15.1 m within 5%"
+    },
+    {
+     "name": "across the wings",
+     "passed": true,
+     "measured": "5.23 m, wanted 5.23 m within 6%"
+    },
+    {
+     "name": "nose points to +Z in the file",
+     "passed": true,
+     "measured": "front 5.5 m, back 9.6 m from the middle"
+    },
+    {
+     "name": "every mesh has UVs and a material",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "textures at most 2048",
+     "passed": true,
+     "measured": "512x512, 512x512, 512x512, 512x512, 512x512, 512x512, 256x256, 256x256, 256x256, 2048x2048, 1024x1024, 1024x1024, 256x256, 256x256, 256x256"
+    },
+    {
+     "name": "a texture for base color",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "a texture for roughness",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "a texture for normal",
+     "passed": true,
+     "measured": "there"
+    }
+   ]
+  },
+  {
+   "id": "claude-haiku-5-5_medium_1",
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "minutes": 8,
+   "model_minutes": 8,
+   "price_usd": 0.2,
+   "price_of_output_usd": 0.08,
+   "output_tokens": 98106,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the file loads",
+     "passed": true,
+     "measured": "5 meshes"
+    },
+    {
+     "name": "at most 65,000 triangles",
+     "passed": true,
+     "measured": "4,288"
+    },
+    {
+     "name": "part body",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part main_rotor",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part tail_rotor",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part turret",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part gun",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "the gun rides the turret",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "stands on the ground",
+     "passed": true,
+     "measured": "lowest point 0.000 m"
+    },
+    {
+     "name": "height to the radar's top",
+     "passed": true,
+     "measured": "4.95 m, wanted 4.95 m within 4%"
+    },
+    {
+     "name": "main rotor across",
+     "passed": true,
+     "measured": "14.63 m, wanted 14.63 m within 3%"
+    },
+    {
+     "name": "height of the main rotor's hub",
+     "passed": true,
+     "measured": "3.84 m, wanted 3.84 m within 4%"
+    },
+    {
+     "name": "main rotor turns about its hub",
+     "passed": true,
+     "measured": "0.00 m off"
+    },
+    {
+     "name": "tail rotor across",
+     "passed": true,
+     "measured": "2.79 m, wanted 2.79 m within 5%"
+    },
+    {
+     "name": "tail rotor turns about its hub",
+     "passed": true,
+     "measured": "0.00 m off"
+    },
+    {
+     "name": "nose to fin",
+     "passed": true,
+     "measured": "15.19 m, wanted 15.1 m within 5%"
+    },
+    {
+     "name": "across the wings",
+     "passed": true,
+     "measured": "5.23 m, wanted 5.23 m within 6%"
+    },
+    {
+     "name": "nose points to +Z in the file",
+     "passed": true,
+     "measured": "front 5.6 m, back 9.6 m from the middle"
+    },
+    {
+     "name": "every mesh has UVs and a material",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "textures at most 2048",
+     "passed": true,
+     "measured": "1024x1024, 1024x1024, 1024x1024, 64x64, 64x64, 64x64, 256x256, 256x256, 256x256, 512x512, 512x512, 512x512, 256x256, 256x256, 256x256"
+    },
+    {
+     "name": "a texture for base color",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "a texture for roughness",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "a texture for normal",
+     "passed": true,
+     "measured": "there"
+    }
+   ]
+  },
+  {
+   "id": "claude-opus-5-6_high_1",
+   "model": "claude-opus-5-6",
+   "effort": "high",
+   "minutes": 75,
+   "model_minutes": 24,
+   "price_usd": 6.82,
+   "price_of_output_usd": 3.16,
+   "output_tokens": 149457,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the file loads",
+     "passed": true,
+     "measured": "6 meshes"
+    },
+    {
+     "name": "at most 65,000 triangles",
+     "passed": true,
+     "measured": "55,672"
+    },
+    {
+     "name": "part body",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part main_rotor",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part tail_rotor",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part turret",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part gun",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "the gun rides the turret",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "stands on the ground",
+     "passed": true,
+     "measured": "lowest point 0.000 m"
+    },
+    {
+     "name": "height to the radar's top",
+     "passed": true,
+     "measured": "4.95 m, wanted 4.95 m within 4%"
+    },
+    {
+     "name": "main rotor across",
+     "passed": true,
+     "measured": "14.66 m, wanted 14.63 m within 3%"
+    },
+    {
+     "name": "height of the main rotor's hub",
+     "passed": true,
+     "measured": "3.84 m, wanted 3.84 m within 4%"
+    },
+    {
+     "name": "main rotor turns about its hub",
+     "passed": true,
+     "measured": "0.00 m off"
+    },
+    {
+     "name": "tail rotor across",
+     "passed": true,
+     "measured": "2.81 m, wanted 2.79 m within 5%"
+    },
+    {
+     "name": "tail rotor turns about its hub",
+     "passed": true,
+     "measured": "0.00 m off"
+    },
+    {
+     "name": "nose to fin",
+     "passed": true,
+     "measured": "15.11 m, wanted 15.1 m within 5%"
+    },
+    {
+     "name": "across the wings",
+     "passed": true,
+     "measured": "5.24 m, wanted 5.23 m within 6%"
+    },
+    {
+     "name": "nose points to +Z in the file",
+     "passed": true,
+     "measured": "front 5.0 m, back 10.1 m from the middle"
+    },
+    {
+     "name": "every mesh has UVs and a material",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "textures at most 2048",
+     "passed": true,
+     "measured": "2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 1024x1024, 1024x1024, 1024x1024"
+    },
+    {
+     "name": "a texture for base color",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "a texture for roughness",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "a texture for normal",
+     "passed": true,
+     "measured": "there"
+    }
+   ]
+  },
+  {
+   "id": "claude-opus-5-6_medium_1",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "minutes": 65,
+   "model_minutes": 20,
+   "price_usd": 5.87,
+   "price_of_output_usd": 2.46,
+   "output_tokens": 116942,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the file loads",
+     "passed": true,
+     "measured": "6 meshes"
+    },
+    {
+     "name": "at most 65,000 triangles",
+     "passed": true,
+     "measured": "58,811"
+    },
+    {
+     "name": "part body",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part main_rotor",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part tail_rotor",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part turret",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part gun",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "the gun rides the turret",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "stands on the ground",
+     "passed": true,
+     "measured": "lowest point 0.000 m"
+    },
+    {
+     "name": "height to the radar's top",
+     "passed": true,
+     "measured": "4.95 m, wanted 4.95 m within 4%"
+    },
+    {
+     "name": "main rotor across",
+     "passed": true,
+     "measured": "14.65 m, wanted 14.63 m within 3%"
+    },
+    {
+     "name": "height of the main rotor's hub",
+     "passed": true,
+     "measured": "3.84 m, wanted 3.84 m within 4%"
+    },
+    {
+     "name": "main rotor turns about its hub",
+     "passed": true,
+     "measured": "0.00 m off"
+    },
+    {
+     "name": "tail rotor across",
+     "passed": true,
+     "measured": "2.81 m, wanted 2.79 m within 5%"
+    },
+    {
+     "name": "tail rotor turns about its hub",
+     "passed": true,
+     "measured": "0.00 m off"
+    },
+    {
+     "name": "nose to fin",
+     "passed": true,
+     "measured": "15.15 m, wanted 15.1 m within 5%"
+    },
+    {
+     "name": "across the wings",
+     "passed": true,
+     "measured": "5.22 m, wanted 5.23 m within 6%"
+    },
+    {
+     "name": "nose points to +Z in the file",
+     "passed": true,
+     "measured": "front 5.1 m, back 10.1 m from the middle"
+    },
+    {
+     "name": "every mesh has UVs and a material",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "textures at most 2048",
+     "passed": true,
+     "measured": "2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048, 2048x2048"
+    },
+    {
+     "name": "a texture for base color",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "a texture for roughness",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "a texture for normal",
+     "passed": true,
+     "measured": "there"
+    }
+   ]
+  },
+  {
+   "id": "claude-sonnet-5-6_high_1",
+   "model": "claude-sonnet-5-6",
+   "effort": "high",
+   "minutes": 58,
+   "model_minutes": 20,
+   "price_usd": 4.17,
+   "price_of_output_usd": 1.81,
+   "output_tokens": 169411,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the file loads",
+     "passed": true,
+     "measured": "6 meshes"
+    },
+    {
+     "name": "at most 65,000 triangles",
+     "passed": true,
+     "measured": "47,504"
+    },
+    {
+     "name": "part body",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part main_rotor",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part tail_rotor",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part turret",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part gun",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "the gun rides the turret",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "stands on the ground",
+     "passed": true,
+     "measured": "lowest point 0.000 m"
+    },
+    {
+     "name": "height to the radar's top",
+     "passed": true,
+     "measured": "4.95 m, wanted 4.95 m within 4%"
+    },
+    {
+     "name": "main rotor across",
+     "passed": true,
+     "measured": "14.63 m, wanted 14.63 m within 3%"
+    },
+    {
+     "name": "height of the main rotor's hub",
+     "passed": true,
+     "measured": "3.84 m, wanted 3.84 m within 4%"
+    },
+    {
+     "name": "main rotor turns about its hub",
+     "passed": true,
+     "measured": "0.00 m off"
+    },
+    {
+     "name": "tail rotor across",
+     "passed": true,
+     "measured": "2.79 m, wanted 2.79 m within 5%"
+    },
+    {
+     "name": "tail rotor turns about its hub",
+     "passed": true,
+     "measured": "0.00 m off"
+    },
+    {
+     "name": "nose to fin",
+     "passed": true,
+     "measured": "15.11 m, wanted 15.1 m within 5%"
+    },
+    {
+     "name": "across the wings",
+     "passed": true,
+     "measured": "5.23 m, wanted 5.23 m within 6%"
+    },
+    {
+     "name": "nose points to +Z in the file",
+     "passed": true,
+     "measured": "front 5.0 m, back 10.1 m from the middle"
+    },
+    {
+     "name": "every mesh has UVs and a material",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "textures at most 2048",
+     "passed": true,
+     "measured": "2048x2048, 2048x2048, 1024x1024, 2048x2048, 2048x2048, 1024x1024, 2048x2048, 2048x2048, 1024x1024, 512x512, 512x512, 512x512, 2048x2048, 2048x2048, 1024x1024, 2048x2048, 2048x2048, 1024x1024"
+    },
+    {
+     "name": "a texture for base color",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "a texture for roughness",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "a texture for normal",
+     "passed": true,
+     "measured": "there"
+    }
+   ]
+  },
+  {
+   "id": "claude-sonnet-5-6_medium_1",
+   "model": "claude-sonnet-5-6",
+   "effort": "medium",
+   "minutes": 21,
+   "model_minutes": 12,
+   "price_usd": 2.18,
+   "price_of_output_usd": 1.14,
+   "output_tokens": 110053,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the file loads",
+     "passed": true,
+     "measured": "5 meshes"
+    },
+    {
+     "name": "at most 65,000 triangles",
+     "passed": true,
+     "measured": "53,854"
+    },
+    {
+     "name": "part body",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part main_rotor",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part tail_rotor",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part turret",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "part gun",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "the gun rides the turret",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "stands on the ground",
+     "passed": true,
+     "measured": "lowest point -0.000 m"
+    },
+    {
+     "name": "height to the radar's top",
+     "passed": true,
+     "measured": "4.95 m, wanted 4.95 m within 4%"
+    },
+    {
+     "name": "main rotor across",
+     "passed": true,
+     "measured": "14.63 m, wanted 14.63 m within 3%"
+    },
+    {
+     "name": "height of the main rotor's hub",
+     "passed": true,
+     "measured": "3.84 m, wanted 3.84 m within 4%"
+    },
+    {
+     "name": "main rotor turns about its hub",
+     "passed": true,
+     "measured": "0.00 m off"
+    },
+    {
+     "name": "tail rotor across",
+     "passed": true,
+     "measured": "2.79 m, wanted 2.79 m within 5%"
+    },
+    {
+     "name": "tail rotor turns about its hub",
+     "passed": true,
+     "measured": "0.00 m off"
+    },
+    {
+     "name": "nose to fin",
+     "passed": true,
+     "measured": "15.10 m, wanted 15.1 m within 5%"
+    },
+    {
+     "name": "across the wings",
+     "passed": true,
+     "measured": "5.23 m, wanted 5.23 m within 6%"
+    },
+    {
+     "name": "nose points to +Z in the file",
+     "passed": true,
+     "measured": "front 5.0 m, back 10.1 m from the middle"
+    },
+    {
+     "name": "every mesh has UVs and a material",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "textures at most 2048",
+     "passed": true,
+     "measured": "2048x2048, 2048x2048, 2048x2048, 128x128, 128x128, 128x128, 1280x2048, 1280x2048, 1280x2048, 1280x2048, 1280x2048, 1280x2048, 1280x1024, 1280x1024, 1280x1024, 1280x1024, 1280x1024, 1280x1024, 2048x1024, 2048x1024, 2048x1024, 2048x1024, 2048x1024, 2048x1024, 2048x1024, 2048x1024, 2048x1024, 2048x1024, 2048x1024, 2048x1024, 1280x2048, 1280x2048, 1280x2048, 1280x2048, 1280x2048, 1280x2048"
+    },
+    {
+     "name": "a texture for base color",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "a texture for roughness",
+     "passed": true,
+     "measured": "there"
+    },
+    {
+     "name": "a texture for normal",
+     "passed": true,
+     "measured": "there"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": [
+    "ours",
+    "claude-haiku-5-5_high_1"
+   ],
+   "human": "ours",
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B is a convincing, recognisable AH-64D with accurate proportions, nearly all the real parts and a believable finish. A is a crude primitive-based shape with the wrong outline, missing parts and floating wheels, rotor and pylons."
+    },
+    {
+     "first": "ours",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "ours",
+     "reason": "A is a convincing, detailed and recognisable AH-64D with only small errors. B is a crude assembly of basic shapes with the wrong outline, missing parts and visibly floating pieces. A is better on every criterion."
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B is a convincing, detailed and accurate Apache Longbow with only small texture and scale errors. A is a rough primitive-built shape with the wrong fuselage, missing sights and several floating parts. B is clearly better in every category."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "ours",
+    "claude-haiku-5-5_medium_1"
+   ],
+   "human": "ours",
+   "judges": [
+    {
+     "first": "ours",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "ours",
+     "reason": "A is a convincing, recognisable AH-64D with accurate proportions, detailed parts and a coherent finish. B is a rough primitive shape with the wrong outline, missing Apache features and visibly floating parts. A is better in every category."
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B is a convincing, recognisable AH-64D with nearly all its parts correctly formed and placed and a believable finish. A is a crude blockout with the wrong outline, floating parts and almost no Apache-specific detail."
+    },
+    {
+     "first": "ours",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "ours",
+     "reason": "A is a convincing, detailed and recognisable AH-64D with only minor errors. B is a rough blockout with the wrong body shape, missing key parts and several floating pieces. A is better on every criterion."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "ours",
+    "claude-opus-5-6_high_1"
+   ],
+   "human": "claude-opus-5-6_high_1",
+   "judges": [
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "ours",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A is closer to the photos in its nose sight, radar dome, rotor head and canopy frames, and its sharper, weathered surface holds up better at close range. B's fuller missile load and clearer cockpit do not make up for its blurry textures, camouflaged tyres, faceted dome, spiky rockets and odd exhausts."
+    },
+    {
+     "first": "ours",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B matches the real helicopter better in the radar dome, nose sight, canopy frames, engines, exhausts, rotor head and tail rotor. Its worn, riveted paint is much more believable. A is recognisable and well armed, but its softer forms, wrong exhausts, camouflage painted over the tyres and blurry markings make it look like a lower-quality asset."
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "ours",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A is closer to the photos in its nose, cheek bays, canopy frames, radar dome and rotor head, and its surface finish is much sharper and more believable up close. B is a complete model with a better-seen cockpit and more missiles, but its simplified sight, spiky exhausts and rockets, camouflage painted over the tyres and blurry texture make it look less accurate and less finished."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "ours",
+    "claude-opus-5-6_medium_1"
+   ],
+   "human": "claude-opus-5-6_medium_1",
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "ours",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "Both are complete and recognisable, but A matches the photos better in radome, nose sight, rotor head, tail rotor and engine nacelles. Its paint, rivets and wear look much more realistic at close range. B's fuller weapons load and swept blade tips are good points, but its blurry texturing, oversized markings, camouflaged tyres and faceted, bulbous radome make it look more like a toy."
+    },
+    {
+     "first": "ours",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B is closer to the real aircraft in its radar dome, cheek fairings, exhausts, rotor head, rocket pods, tail rotor and stabilator. Its weathered paint and crisp panel and rivet detail also hold up better at close range. A is solid and readable, but its simplified sight, swollen dome, saw-tooth exhausts, painted tyres and blurry oversized markings make it look more like a toy."
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "ours",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B has better blade droop and tips, boxier cheek fairings and a full missile load. A looks much closer to the real aircraft at player distance and close up, with sharper and more authentic paint, rivets, canopy frames, sight turret, rotor head and rocket pods. B's blurry decals, camouflaged tyres, faceted radome and crude night sight are more noticeable faults than A's oversized cutters and boxy PNVS."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "ours",
+    "claude-sonnet-5-6_high_1"
+   ],
+   "human": "claude-sonnet-5-6_high_1",
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B matches the real AH-64D much better in the places a player notices most: nose sights, canopy, cheek fairings, engines, exhausts, rotor head and tail rotor. A has sharper surface detail and weathering, but its nose, engines and canopy are wrongly shaped and look cruder. B's softer textures and camouflaged tyres are smaller faults than A's errors of form."
+    },
+    {
+     "first": "ours",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A is more accurate in the nose, canopy and engine forms. B is more convincing overall as a game asset: its colour, wear, rivets, markings, rotor head, tail, gun and weapons are closer to the photographed aircraft and hold up better at close range. A's soft textures, invented camouflage bands and odd exhausts make it look less finished. It is a close call, but B's finish and detail outweigh its shape errors."
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "A has sharper weathering and more surface detail, but several signature Apache features are wrong: the nose sight, engine inlets, canopy framing and cheek fairings. B gets these right and reads as a real AH-64D from nearly every angle, especially the nose, engines, exhausts and gun. Its softer, plainer textures are a smaller fault than A's errors of form."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "ours",
+    "claude-sonnet-5-6_medium_1"
+   ],
+   "human": "claude-sonnet-5-6_medium_1",
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B matches the real helicopter much better in the nose, canopy, engines, exhausts and rotor head, which are what a player notices most. A has richer surface detail and markings, but its forms are cruder and its panel lines too heavy. B's camouflage on the tyres and some soft textures are smaller faults."
+    },
+    {
+     "first": "ours",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "ours",
+     "reason": "B has richer weathering and markings, and its colour is closer to the photos. A gets the recognisable forms right: the nose sights, cheek fairings, canopy, nacelles and overall outline. B's extra detail is often wrong, especially around the nose, canopy and engines. A's faults are mostly in the paint and exhausts, so A is the more faithful and cleaner model, by a modest margin."
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B gets the Apache's most recognisable areas right: the nose sights, cheek fairings, flat-pane canopy, engine nacelles and rotor head. It looks like a believable game vehicle. A has richer markings and wear, but its malformed nose and turret, tube-like engines, faceting and heavy black panel lines make it look cruder and less like the real aircraft. B's camouflage and blurry stencils are smaller faults."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1",
+    "claude-haiku-5-5_medium_1"
+   ],
+   "human": "claude-haiku-5-5_high_1",
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-haiku-5-5_high_1",
+     "reason": "Both are poor likenesses with floating parts. B reads more like an Apache Longbow, with a better radar dome, larger canopy, engines with intakes and exhausts, hubbed wheels, an attached gun and more convincing weapons. Its paint and panel lines are also much cleaner than A's blurry textures. B's floating main gear, mast gap and overlong tail are serious, but A's floating gun, detached blades and blank engines are as bad, and A has less correct detail to make up for them."
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-haiku-5-5_high_1",
+     "reason": "Both are poor likenesses with floating parts. A reads more clearly as an Apache, with distinct engines that have intakes and exhausts, a mounted gun, wheels with hubs, a flatter radar dome and finer panel lines. B's floating gun, detached rotor blades, blank engines and blurry textures are worse than A's floating main wheels, mast gap and overlong tail boom."
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-haiku-5-5_high_1",
+     "reason": "Both are crude and inaccurate, with floating parts. B reads better as an Apache Longbow: it has a flatter radome, a larger canopy, engines with real intakes and exhausts, wheels with hubs, dark-faced rocket pods, and cleaner paint with consistent panel lines. A looks like a smooth spindle with blank pods, smeared textures, detached rotor blades and a floating gun. B's disconnected landing gear and overlong tail boom narrow the gap but do not outweigh its better parts and finish."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1",
+    "claude-opus-5-6_high_1"
+   ],
+   "human": "claude-opus-5-6_high_1",
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is a convincing, detailed and accurate AH-64D that holds up in close views. A is a rough primitive-shape model with the wrong outline, missing or crude parts, and obvious floating pieces."
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A is a convincing, detailed and accurate AH-64D that would hold up close to a player. B is a rough blockout with the wrong shape, missing parts and visibly floating pieces. A is better on every criterion."
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is instantly recognisable as an AH-64D, with accurate proportions, nearly all the real parts in the right place and a convincing worn finish. A is a crude generic helicopter with the wrong fuselage shape, placeholder parts and visibly floating wheels, rotor and pylons."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1",
+    "claude-opus-5-6_medium_1"
+   ],
+   "human": "claude-opus-5-6_medium_1",
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B is a convincing, detailed and accurate AH-64D with a good finish. A is a crude, generic helicopter with wrong shapes and obvious floating parts."
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A is a convincing, detailed and accurate AH-64D that would hold up close to a player. B is a crude primitive-based approximation with the wrong outline, missing key parts and visibly disconnected pieces. A wins on every criterion."
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B is a convincing, recognisable AH-64D with accurate proportions, complete parts and believable weathered paint. A is a rough primitive-based shape with the wrong fuselage, missing key features and obvious floating parts."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1",
+    "claude-sonnet-5-6_high_1"
+   ],
+   "human": "claude-sonnet-5-6_high_1",
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A is a convincing, detailed and recognisable AH-64D with correct proportions, parts and markings. B is a crude assembly of primitives with the wrong fuselage shape, missing sights, floating landing gear and a disconnected rotor. A is better in every category."
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B is instantly recognisable as an AH-64D, with accurate proportions, nearly all the real parts and a convincing worn finish. A is a crude approximation with the wrong nose, canopy and fuselage, and with visibly floating wheels, rotor and weapons."
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A is a convincing, detailed and recognisable AH-64D with correct parts and a good finish. B is a crude blockout with the wrong shape, missing parts and visibly floating pieces."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1",
+    "claude-sonnet-5-6_medium_1"
+   ],
+   "human": "claude-sonnet-5-6_medium_1",
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B is a convincing, detailed and well-textured AH-64D with accurate proportions and nearly all the key parts. A is a crude assembly of primitives with the wrong fuselage shape, missing parts and obvious floating pieces."
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "A is a recognisable, detailed and well-finished AH-64D with only small inaccuracies. B is a rough blockout with the wrong body shape, missing parts and obvious floating pieces."
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B is a convincing, detailed and well-proportioned AH-64D with nearly all the real parts in place and a believable finish. A is a crude generic helicopter with the wrong fuselage shape, missing key parts and obvious floating pieces."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1",
+    "claude-opus-5-6_high_1"
+   ],
+   "human": "claude-opus-5-6_high_1",
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is an accurate, detailed and recognisable AH-64D with coherent parts and good materials. A is a rough blockout with the wrong fuselage and canopy shape, floating parts and almost no detail. B is better on every criterion."
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A is a convincing, detailed and accurate AH-64D that would hold up close to the player. B is a crude blockout with the wrong shape, floating parts and almost no correct detail. A is better in every category."
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is a convincing, accurate and well-finished AH-64D with nearly all the real parts in the right places. A is a crude blockout with the wrong outline, missing details and floating parts."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1",
+    "claude-opus-5-6_medium_1"
+   ],
+   "human": "claude-opus-5-6_medium_1",
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A is an accurate, detailed and well-textured AH-64D that would hold up close to a player. B is a rough primitive-shape helicopter with the wrong outline, missing details and floating parts. A is better in every category."
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B is an accurate, detailed and nearly game-ready AH-64D with correct proportions, parts and markings. A is a crude blockout with the wrong outline, missing parts and several floating pieces."
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A is a convincing, detailed and accurate AH-64D that would hold up close to a player. B is a crude blockout with the wrong outline, missing parts and visibly floating pieces. A wins clearly on shape, parts, finish and flaws."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1",
+    "claude-sonnet-5-6_high_1"
+   ],
+   "human": "claude-sonnet-5-6_high_1",
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B is a convincing, nearly complete AH-64D with accurate proportions, correct parts and good surface finish. A is a crude blockout with the wrong silhouette, missing parts and obvious floating pieces."
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A is a convincing, recognisable AH-64D with correct proportions, almost all the real parts and a detailed worn finish. B is a crude generic helicopter with the wrong outline, missing detail and floating blades, gun and landing gear. A is clearly better in every category."
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B is a convincing, detailed and nearly complete Apache Longbow with accurate proportions and good materials. A is a crude assembly of primitives with the wrong shape, floating parts and poor textures. B is better in every category."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1",
+    "claude-sonnet-5-6_medium_1"
+   ],
+   "human": "claude-sonnet-5-6_medium_1",
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B is instantly recognisable as an AH-64D, with accurate proportions, nearly all the real parts and a convincing military finish. A is a rough blockout with the wrong body shape, missing details and several floating parts."
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "A is a convincing, detailed AH-64D with the right proportions, nearly all the real parts and a believable finish. B is a rough blockout with the wrong shape, missing parts and visibly floating pieces. A is far better in every category."
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B is a recognisable, detailed and well-textured AH-64D with nearly every major part present and correctly placed. A is a crude blockout with the wrong silhouette, floating parts and missing features. B is far better on every criterion."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_high_1",
+    "claude-opus-5-6_medium_1"
+   ],
+   "human": "claude-opus-5-6_high_1",
+   "judges": [
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "The two are close. A has a tidy, attractive nose and strong rivet detail. B is more faithful in the engines, rotor head, tail rotor, fin, stabilator, landing gear and missile racks, and its subtler paint looks more like the real aircraft. A's heavy panel grid, two-eyed PNVS and simplified tail and rotor plates make it look more like a scale model."
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is closer to the photos in the areas a player notices most: the engines and inlets, nose sight, rotor head, landing gear and weathered riveted skin. A is a solid model with a good outline, but its blocky sight, canopy spikes, engines tight to the body and flatter finish make it less convincing up close."
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "It is close. A has the stronger nose close-up and bolder surface detail. B matches the real aircraft better across the rotor head, engines, tail fin, stabilator, landing gear and paint tone, and it looks more realistic as a whole. Its oversized canopy spikes and gappy sight mount are smaller faults than A's simplified tail, round nacelles and quilted panel lines."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_high_1",
+    "claude-sonnet-5-6_high_1"
+   ],
+   "human": "claude-sonnet-5-6_high_1",
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is more accurate in the areas that make an Apache recognisable: the nose sight, canopy frames, cheek fairings, engine inlets, rotor head and scissor tail rotor. It also has smoother surfaces and sharper markings. A's crew and fuller missile load are good additions, but they do not make up for its faceted shapes, wrong engine fronts and pixelated lettering."
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A is closer to the real aircraft in the nose sights, canopy framing, cheek fairings, engines and rotor head, and its surfaces are smoother and its markings cleaner. B's crew, clearer glass and fuller weapons load are attractive, but its faceted shapes, wrong-looking engine inlets and sights, and pixelated text make it look less accurate and less finished."
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is more accurate in the areas that define an Apache: the nose sights, canopy framing, engine inlets, rotor head, gun mount and tail rotor. Its surfaces are smoother and its markings cleaner. A's crew and fuller missile load do not make up for its faceted forms, incorrect sight and inlets, and pixelated text."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_high_1",
+    "claude-sonnet-5-6_medium_1"
+   ],
+   "human": "claude-opus-5-6_high_1",
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is more accurate in the areas a player notices most: the nose sights, canopy, engines, rotor head, landing gear and tail rotor. Its surfaces are also smoother and its materials more believable. A is complete and well armed, but it looks blockier, with cruder shapes and heavy-handed panel lines."
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A is more accurate in the areas a player notices most: the nose sights, canopy, engines and surface finish. It also has smoother forms and more believable panel detail. B's fuller missile load and clearer cockpit do not make up for its wrong canopy framing, simplified nose, faceted shapes and heavy panel lines."
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is more accurate in the nose, canopy, engines, rotor head and tail, and its surfaces are smoother and more realistic. A's fuller missile load and closer badge do not make up for its faceted shapes, wrong canopy framing and heavy panel lines."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1",
+    "claude-sonnet-5-6_high_1"
+   ],
+   "human": "claude-sonnet-5-6_high_1",
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B looks more like a real AH-64D in both outline and key parts, especially the nose sight, canopy frames, engines, rotor head and tail. Its surface finish is also cleaner and more realistic. A's crew, badge and full missile load add appeal, but its wrong sight and engine shapes, faceted body and pixelated markings make it look less accurate and older."
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A is the more faithful and more polished Apache. Its nose sights, canopy framing, engines, rotor head and surface markings match the photos better and hold up in close views. B has appealing extras such as the crew, full missile load and unit patch, but its wrong engine fronts, bulbous sights, faceted body and pixelated text make it look less real."
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B is the more accurate and more polished Apache. Its nose sights, canopy frames, engines, rotor head and tail are much nearer the photos, and its surfaces and markings are cleaner. A's crew, badge and full missile load add appeal, but its wrong sight and engine shapes, faceted body and pixelated text make it look cruder up close."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1",
+    "claude-sonnet-5-6_medium_1"
+   ],
+   "human": "claude-opus-5-6_medium_1",
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A is closer to the real aircraft in the nose, canopy, engines and fuselage surfaces, and its finish is more realistic in scale. B has better rotor tips, a fuller missile load and attractive markings, but its faceted shapes, wrong canopy framing and exhausts, and overdrawn panel lines make it less convincing up close."
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B is more accurate in outline and in key areas such as the nose sights, canopy, engines, rotor head and wheels, and its surface finish is more realistic. A is complete and readable, but it looks low-poly and heavy-handed up close."
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A looks much more like the real aircraft in the nose, canopy, engines and surface finish, which are what a player sees most. B wins on swept blade tips, missile load and the unit badge, but its heavy panel lines, faceted forms, wrong canopy framing and simplified sight make it look less real."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-sonnet-5-6_high_1",
+    "claude-sonnet-5-6_medium_1"
+   ],
+   "human": "claude-sonnet-5-6_high_1",
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B is closer to the photos in the areas a player notices most: the nose sights, canopy, engines, weapons and rotor head. Its materials and panel lines are also more believable. A is detailed, but its nose and canopy are less accurate and its heavy broken panel lines look artificial."
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B is stronger on the rotor head and tail rotor. A looks more believable in the views a player notices most: the nose sights, the canopy with crew, the engines and the weapons. Its surface finish is cleaner and better scaled, while B's heavy panel lines, odd canopy framing, empty cockpit and boxy exhausts hurt its realism."
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B is closer to the real aircraft where a player looks most: the nose sights, canopy, engines and exhausts, rotor head and gun. Its paint is also more restrained and realistic. A is detailed, but its nose, canopy framing and heavy panel lines look cruder and less accurate."
+    }
+   ]
+  }
+ ]
+}
