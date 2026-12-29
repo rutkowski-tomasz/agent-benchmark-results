@@ -230,6 +230,10 @@ kbd { display: inline-block; min-width: 24px; margin-left: 6px; padding: 1px 6px
 .picks { display: grid; grid-template-columns: 1fr minmax(150px, 0.3fr) 1fr; gap: 10px; padding: 0 var(--edge) 18px; }
 .picks button { min-height: 66px; border-radius: 12px; background: var(--raised); font-size: 23px; font-weight: 600; }
 .picks button:hover:enabled { background: #33373d; } .picks button.chosen:enabled { background: var(--lamp); color: var(--ground); }
+.picks small { display: block; font-size: 15px; font-weight: 500; opacity: 0.75; }
+#reasons { width: min(720px, calc(100vw - 24px)); max-height: 82svh; padding: 0 24px 10px; border: 0; border-radius: 14px; background: var(--raised); color: var(--text); } #reasons::backdrop { background: rgb(0 0 0 / 0.6); }
+#reasons form { position: sticky; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0 12px; background: inherit; } #reasons h2 { font-size: 23px; } #reasons button { flex: none; padding: 5px 13px; border-radius: 9px; background: rgb(255 255 255 / 0.12); }
+#reasons p { margin: 0 0 16px; font-size: 16px; } #reasons strong { display: block; }
 .vote .pane.chosen::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 0 0 4px var(--lamp); }
 .picks button:disabled:not(.chosen) { color: rgb(255 255 255 / 0.3); cursor: wait; }
 .loading::after { content: "Loading"; position: absolute; top: 50%; left: 50%; translate: -50% -50%; padding: 8px 18px; border-radius: 8px; background: #33373d; }
@@ -266,7 +270,8 @@ kbd { display: inline-block; min-width: 24px; margin-left: 6px; padding: 1px 6px
 	.bar { grid-template-columns: 112px 1fr 94px; gap: 10px; } .bar img { display: none; }
 	.chart .slopes text { font-size: 13px; }
 	.vote header { grid-template-columns: 1fr 1fr; } .vote h1 { grid-column: 1 / -1; grid-row: 1; } .vote header .lead { display: none; }
-	.under .step { display: none; }
+	.under .step { display: none; } .under { flex-wrap: wrap; gap: 8px; } .under .choice { max-width: 100%; }
+	.picks small { font-size: 13px; line-height: 1.2; }
 	kbd { display: none; } .picks { grid-template-columns: 1fr 76px 1fr; gap: 6px; padding-bottom: 12px; } .picks button { min-height: 56px; font-size: 19px; }
 }
 @media (max-width: 760px), (hover: none) { .tile .where button { min-height: 40px; } .top nav a { padding: 8px 0; } }

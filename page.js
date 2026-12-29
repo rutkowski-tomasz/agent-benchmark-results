@@ -1,7 +1,7 @@
 // The results page: one test, or all of them together once there are several.
 import { SOURCES, agreed, duelOf, inWords, judgeModels, load, majority, modelNames, names, setups } from "./data.js";
 import { bars, dollars, minutes, percent, plot, slopes, unbeaten } from "./charts.js";
-import { Viewer, decode, drawSound, fades, make } from "./viewer.js";
+import { Viewer, decode, drawSound, fades, make, withNames } from "./viewer.js";
 
 const page = document.querySelector("#page");
 const tasks = await Promise.all(names.map(load));
@@ -179,7 +179,7 @@ function showTest() {
 	}
 	/** A judge's words with names in place of its A and B: "A" before a verb, or as "A's", is always the one shown first. */
 	function named({ first, second, reason }) {
-		return reason.replace(/\bA(?='s\b| (?:is|has|had|looks|wins|matches|gets|reads|sounds|feels|and B|or B)\b)/g, inText(by[first])).replace(/\bB\b/g, inText(by[second])).replace(/(^|\. )our/g, "$1Our");
+		return withNames(reason, inText(by[first]), inText(by[second])).replace(/(^|\. )our/g, "$1Our");
 	}
 
 	if (agents.some((a) => a.score.checks.share < 1)) {

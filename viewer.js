@@ -26,17 +26,36 @@ const KINDS = {
 	},
 	cutout: (pane, address) => pane.append(make("img", { src: address, alt: "", draggable: false })),
 	picture: (pane, address) => pane.append(make("img", { src: address, alt: "", draggable: false })),
-	video(pane, address) {
+	/** Its sound plays apart from it: a video that starts with its own sound starts late, and phones refuse to start one again. */
+	video(pane, address, { has_sound }) {
 		const video = make("video", { muted: true, playsInline: true, preload: "auto" });
 		pane.append(video);
 		// Whole in memory, so that both can be moved to the same moment at once.
-		const ready = fetch(address).then((r) => r.blob()).then((blob) => new Promise((done, fail) => { video.onloadeddata = done; video.onerror = fail; video.src = URL.createObjectURL(blob); }));
+		const loaded = fetch(address).then((r) => r.blob());
+		const shown = loaded.then((blob) => new Promise((done, fail) => { video.onloadeddata = done; video.onerror = fail; video.src = URL.createObjectURL(blob); }));
+		let buffer, source, is_heard = false, speed = 1;
+		const decoded = has_sound && loaded.then((blob) => blob.arrayBuffer()).then((data) => speaker().decodeAudioData(data)).then((made) => { buffer = made; });
+		const quiet = () => { source?.disconnect(); source = undefined; };
+		const sound = (time) => {
+			quiet();
+			if (!is_heard || video.paused || time >= buffer.duration) return;
+			source = new AudioBufferSourceNode(speaker(), { buffer, playbackRate: speed });
+			source.connect(speaker().destination);
+			source.start(0, time);
+		};
 		return {
-			ready, duration: () => video.duration, hear: (on) => { video.muted = !on; },
-			play: (time, speed) => { video.currentTime = Math.min(time, video.duration); video.playbackRate = speed; if (time < video.duration) video.play(); },
-			pause: () => video.pause(),
-			at: (time) => { if (video.paused) video.currentTime = Math.min(time, video.duration); else if (Math.abs(video.currentTime - time) > 0.08 && time < video.duration) video.currentTime = time; },
-			end: () => { video.pause(); URL.revokeObjectURL(video.src); },
+			ready: Promise.all([shown, decoded]), duration: () => video.duration,
+			hear: (on, time) => { if (on === is_heard) return; is_heard = on; sound(time); },
+			play: (time, at_speed) => { speed = at_speed; video.currentTime = Math.min(time, video.duration); video.playbackRate = speed; if (time < video.duration) video.play(); sound(time); },
+			pause: () => { video.pause(); quiet(); },
+			at: (time) => {
+				if (video.paused) { video.currentTime = Math.min(time, video.duration); return; }
+				// One a little off catches up by its speed: moving it would stop it for a moment, and put it off again.
+				const late = time - video.currentTime, rate = speed * (Math.abs(late) < 0.03 ? 1 : late > 0 ? 1.2 : 0.8);
+				if (Math.abs(late) > 0.4 && !video.seeking && time < video.duration) video.currentTime = time;
+				else if (video.playbackRate !== rate) video.playbackRate = rate;
+			},
+			end: () => { video.pause(); quiet(); URL.revokeObjectURL(video.src); },
 		};
 	},
 	sound(pane, address) {
@@ -67,6 +86,8 @@ const KINDS = {
 
 let context;
 const speaker = () => (context ??= new AudioContext());
+/** Browsers let a page sound only after a click or a key, and a phone silences it again when it sleeps. */
+for (const kind of ["click", "keydown"]) addEventListener(kind, () => { if (context && context.state !== "running") context.resume(); }, true);
 const loudest = (buffer) => buffer.getChannelData(0).reduce((most, v) => Math.max(most, Math.abs(v)), 0);
 
 /** A sound's shape, on the time and loudness scale it shares with the one beside it. */
@@ -106,7 +127,7 @@ export class Viewer {
 		const panes = sides.map((side) => make("div", { className: `pane ${side === "reference" ? "reference" : ""}` }));
 		this.box.replaceChildren(...panes);
 		const kindOf = (side) => (side === "reference" && (view.kind === "turn" || view.kind === "cutout") ? "picture" : view.kind);
-		this.parts = sides.map((side, i) => ({ pane: panes[i], ...KINDS[kindOf(side)](panes[i], this.addressOf(side, view)) }));
+		this.parts = sides.map((side, i) => ({ pane: panes[i], ...KINDS[kindOf(side)](panes[i], this.addressOf(side, view), view) }));
 		if (this.is_over) this.addLine(signal);
 		if (view.kind === "turn") this.letTurn(signal);
 		if (SAYS[view.kind]) this.letZoom(signal);
@@ -221,13 +242,15 @@ export class Viewer {
 		};
 		this.hear = (which) => {
 			this.heard = Math.min(which, parts.length - 1);
-			parts.forEach((part, i) => { part.hear(i === this.heard && hears.length > 0); part.pane.classList.toggle("heard", i === this.heard && hears.length > 0); if (hears[i]) hears[i].textContent = i === this.heard ? "You hear this one" : "Hear this one"; });
+			const can_sound = hears.length > 0 && (view.kind === "sound" || speaker().state === "running");
+			parts.forEach((part, i) => { const is_heard = can_sound && i === this.heard; part.hear(is_heard, this.time); part.pane.classList.toggle("heard", is_heard); if (hears[i]) hears[i].textContent = is_heard ? "You hear this one" : "Hear this one"; });
 			if (!this.is_playing) draw();
 		};
 		play.addEventListener("click", () => this.toggle(), { signal });
 		range.addEventListener("input", () => { const { is_playing } = this; this.pause(Number(range.value)); if (is_playing) this.play(this.time); }, { signal });
 		addEventListener("resize", () => { if (!this.is_playing) draw(); }, { signal });
 		this.hear(this.heard);
+		if (hears.length) speaker().addEventListener("statechange", () => this.hear(this.heard), { signal });
 		if (view.kind === "video" && !matchMedia("(prefers-reduced-motion: reduce)").matches) this.play(0);
 	}
 	/** Plays or pauses, where the view has time. */
@@ -238,6 +261,8 @@ export class Viewer {
 	}
 }
 
+/** A judge's words with the two results' names for its "A" and "B". */
+export const withNames = (reason, a, b) => reason.replace(/\bA(?='s\b| (?:is|has|had|looks|wins|matches|gets|reads|sounds|feels|and B|or B)\b)/g, a).replace(/\bB\b/g, b);
 /** Fades a row at the end where it goes on past its box. */
 export function fades(...boxes) {
 	for (const box of boxes) {
