@@ -968,19 +968,43 @@
      "first": "claude-haiku-5-5_high_1",
      "second": "ours",
      "winner": "ours",
-     "reason": "B is a convincing, recognisable AH-64D with accurate proportions, nearly all the real parts and a believable finish. A is a crude primitive-based shape with the wrong outline, missing parts and floating wheels, rotor and pylons."
+     "reason": "B is a convincing, recognisable AH-64D with accurate proportions, nearly all the real parts and a believable finish. A is a crude primitive-based shape with the wrong outline, missing parts and floating wheels, rotor and pylons.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "ours",
      "second": "claude-haiku-5-5_high_1",
      "winner": "ours",
-     "reason": "A is a convincing, detailed and recognisable AH-64D with only small errors. B is a crude assembly of basic shapes with the wrong outline, missing parts and visibly floating pieces. A is better on every criterion."
+     "reason": "A is a convincing, detailed and recognisable AH-64D with only small errors. B is a crude assembly of basic shapes with the wrong outline, missing parts and visibly floating pieces. A is better on every criterion.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-haiku-5-5_high_1",
      "second": "ours",
      "winner": "ours",
-     "reason": "B is a convincing, detailed and accurate Apache Longbow with only small texture and scale errors. A is a rough primitive-built shape with the wrong fuselage, missing sights and several floating parts. B is clearly better in every category."
+     "reason": "B is a convincing, detailed and accurate Apache Longbow with only small texture and scale errors. A is a rough primitive-built shape with the wrong fuselage, missing sights and several floating parts. B is clearly better in every category.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B is a recognisable and well-detailed AH-64D with correct proportions, parts and finish. A is a rough placeholder-level shape with wrong fuselage, canopy and nose, and visible floating parts.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "ours",
+     "reason": "A is clearly recognisable as an AH-64D, with correct major forms, far more of the real parts properly placed, and a credible finish that would hold up in a first-person shooter. B is a rough blockout with wrong fuselage and canopy shapes and visibly floating and intersecting parts.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B gets the proportions, outline and nearly every signature part of the Apache right, with a believable game-ready finish. A is a crude stand-in with a wrong fuselage, canopy and nose, missing sights and several disconnected parts. A player would identify B as an Apache at once, both up close and at a distance.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -995,19 +1019,43 @@
      "first": "ours",
      "second": "claude-haiku-5-5_medium_1",
      "winner": "ours",
-     "reason": "A is a convincing, recognisable AH-64D with accurate proportions, detailed parts and a coherent finish. B is a rough primitive shape with the wrong outline, missing Apache features and visibly floating parts. A is better in every category."
+     "reason": "A is a convincing, recognisable AH-64D with accurate proportions, detailed parts and a coherent finish. B is a rough primitive shape with the wrong outline, missing Apache features and visibly floating parts. A is better in every category.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-haiku-5-5_medium_1",
      "second": "ours",
      "winner": "ours",
-     "reason": "B is a convincing, recognisable AH-64D with nearly all its parts correctly formed and placed and a believable finish. A is a crude blockout with the wrong outline, floating parts and almost no Apache-specific detail."
+     "reason": "B is a convincing, recognisable AH-64D with nearly all its parts correctly formed and placed and a believable finish. A is a crude blockout with the wrong outline, floating parts and almost no Apache-specific detail.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "ours",
      "second": "claude-haiku-5-5_medium_1",
      "winner": "ours",
-     "reason": "A is a convincing, detailed and recognisable AH-64D with only minor errors. B is a rough blockout with the wrong body shape, missing key parts and several floating pieces. A is better on every criterion."
+     "reason": "A is a convincing, detailed and recognisable AH-64D with only minor errors. B is a rough blockout with the wrong body shape, missing key parts and several floating pieces. A is better on every criterion.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "ours",
+     "reason": "A is better by a very wide margin in shape, parts, finish and soundness. It would pass as an Apache in a first-person shooter, even up close. B looks like an early blockout with floating parts and would not be usable.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B is immediately recognisable as an AH-64D, with correct layout, real parts and a believable finish that would hold up in a first-person shooter. A lacks most of the Apache's defining features and has floating, disconnected parts.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "ours",
+     "reason": "A is clearly better in shape, parts, finish and soundness. It would pass as an AH-64D in a first-person shooter, even close up. B looks like an unfinished placeholder with floating parts and a wrong silhouette.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1022,19 +1070,43 @@
      "first": "claude-opus-5-6_high_1",
      "second": "ours",
      "winner": "claude-opus-5-6_high_1",
-     "reason": "A is closer to the photos in its nose sight, radar dome, rotor head and canopy frames, and its sharper, weathered surface holds up better at close range. B's fuller missile load and clearer cockpit do not make up for its blurry textures, camouflaged tyres, faceted dome, spiky rockets and odd exhausts."
+     "reason": "A is closer to the photos in its nose sight, radar dome, rotor head and canopy frames, and its sharper, weathered surface holds up better at close range. B's fuller missile load and clearer cockpit do not make up for its blurry textures, camouflaged tyres, faceted dome, spiky rockets and odd exhausts.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "ours",
      "second": "claude-opus-5-6_high_1",
      "winner": "claude-opus-5-6_high_1",
-     "reason": "B matches the real helicopter better in the radar dome, nose sight, canopy frames, engines, exhausts, rotor head and tail rotor. Its worn, riveted paint is much more believable. A is recognisable and well armed, but its softer forms, wrong exhausts, camouflage painted over the tyres and blurry markings make it look like a lower-quality asset."
+     "reason": "B matches the real helicopter better in the radar dome, nose sight, canopy frames, engines, exhausts, rotor head and tail rotor. Its worn, riveted paint is much more believable. A is recognisable and well armed, but its softer forms, wrong exhausts, camouflage painted over the tyres and blurry markings make it look like a lower-quality asset.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-opus-5-6_high_1",
      "second": "ours",
      "winner": "claude-opus-5-6_high_1",
-     "reason": "A is closer to the photos in its nose, cheek bays, canopy frames, radar dome and rotor head, and its surface finish is much sharper and more believable up close. B is a complete model with a better-seen cockpit and more missiles, but its simplified sight, spiky exhausts and rockets, camouflage painted over the tyres and blurry texture make it look less accurate and less finished."
+     "reason": "A is closer to the photos in its nose, cheek bays, canopy frames, radar dome and rotor head, and its surface finish is much sharper and more believable up close. B is a complete model with a better-seen cockpit and more missiles, but its simplified sight, spiky exhausts and rockets, camouflage painted over the tyres and blurry texture make it look less accurate and less finished.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "ours",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A is the better model for a player. It holds up much better up close at the nose, canopy, gear, wing stores and tail, with richer and more convincing surface work, and its radome, rocket pods and tail rotor are more faithful to the photos. B's main advantage is the fuller Hellfire load, which does not make up for its flatter, patchy finish and cruder details.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is better where a player would notice most: more faithful paint and surface detail, a far better rotor head, a correct scissor tail rotor, and a more convincing nose and gun. A's advantages, a fuller Hellfire load and slatted exhausts, are small next to these.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "ours",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A is more faithful in the radar dome, nose sensors and engines, and its weathered, panelled finish holds up much better at the close range a first-person player would see. B is solid and carries more missiles, but looks smoother and more toy-like and has more noticeable oddities.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1049,19 +1121,43 @@
      "first": "claude-opus-5-6_medium_1",
      "second": "ours",
      "winner": "claude-opus-5-6_medium_1",
-     "reason": "Both are complete and recognisable, but A matches the photos better in radome, nose sight, rotor head, tail rotor and engine nacelles. Its paint, rivets and wear look much more realistic at close range. B's fuller weapons load and swept blade tips are good points, but its blurry texturing, oversized markings, camouflaged tyres and faceted, bulbous radome make it look more like a toy."
+     "reason": "Both are complete and recognisable, but A matches the photos better in radome, nose sight, rotor head, tail rotor and engine nacelles. Its paint, rivets and wear look much more realistic at close range. B's fuller weapons load and swept blade tips are good points, but its blurry texturing, oversized markings, camouflaged tyres and faceted, bulbous radome make it look more like a toy.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "ours",
      "second": "claude-opus-5-6_medium_1",
      "winner": "claude-opus-5-6_medium_1",
-     "reason": "B is closer to the real aircraft in its radar dome, cheek fairings, exhausts, rotor head, rocket pods, tail rotor and stabilator. Its weathered paint and crisp panel and rivet detail also hold up better at close range. A is solid and readable, but its simplified sight, swollen dome, saw-tooth exhausts, painted tyres and blurry oversized markings make it look more like a toy."
+     "reason": "B is closer to the real aircraft in its radar dome, cheek fairings, exhausts, rotor head, rocket pods, tail rotor and stabilator. Its weathered paint and crisp panel and rivet detail also hold up better at close range. A is solid and readable, but its simplified sight, swollen dome, saw-tooth exhausts, painted tyres and blurry oversized markings make it look more like a toy.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-opus-5-6_medium_1",
      "second": "ours",
      "winner": "claude-opus-5-6_medium_1",
-     "reason": "B has better blade droop and tips, boxier cheek fairings and a full missile load. A looks much closer to the real aircraft at player distance and close up, with sharper and more authentic paint, rivets, canopy frames, sight turret, rotor head and rocket pods. B's blurry decals, camouflaged tyres, faceted radome and crude night sight are more noticeable faults than A's oversized cutters and boxy PNVS."
+     "reason": "B has better blade droop and tips, boxier cheek fairings and a full missile load. A looks much closer to the real aircraft at player distance and close up, with sharper and more authentic paint, rivets, canopy frames, sight turret, rotor head and rocket pods. B's blurry decals, camouflaged tyres, faceted radome and crude night sight are more noticeable faults than A's oversized cutters and boxy PNVS.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "ours",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A would look more like the real Apache to a player. Its surface finish is much richer and more faithful, and its rotor head, canopy framing, rocket pods and tail rotor layout are better. B's fuller Hellfire load and slimmer blades are real advantages, but its drooping blade, banded paint and softer forms count against it more.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B looks much more like the real AH-64D to a player, with a truer paint colour, richer wear and panelling, and better-built canopy, sensors, rotor head, rocket pods and gun. Its weak points, mainly the tail rotor roots and lightly loaded rails, are minor next to A's flatter finish, odd dark banding and simpler parts.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "ours",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A looks more like the real AH-64D, with a sharper outline, a more faithful paint finish, richer surface detail, correct-looking rocket pods and fewer obvious faults. B's fuller Hellfire load does not make up for its drooping rotor, odd rocket pods and inaccurate two-tone paint.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1076,19 +1172,43 @@
      "first": "claude-sonnet-5-6_high_1",
      "second": "ours",
      "winner": "ours",
-     "reason": "B matches the real AH-64D much better in the places a player notices most: nose sights, canopy, cheek fairings, engines, exhausts, rotor head and tail rotor. A has sharper surface detail and weathering, but its nose, engines and canopy are wrongly shaped and look cruder. B's softer textures and camouflaged tyres are smaller faults than A's errors of form."
+     "reason": "B matches the real AH-64D much better in the places a player notices most: nose sights, canopy, cheek fairings, engines, exhausts, rotor head and tail rotor. A has sharper surface detail and weathering, but its nose, engines and canopy are wrongly shaped and look cruder. B's softer textures and camouflaged tyres are smaller faults than A's errors of form.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "ours",
      "second": "claude-sonnet-5-6_high_1",
      "winner": "claude-sonnet-5-6_high_1",
-     "reason": "A is more accurate in the nose, canopy and engine forms. B is more convincing overall as a game asset: its colour, wear, rivets, markings, rotor head, tail, gun and weapons are closer to the photographed aircraft and hold up better at close range. A's soft textures, invented camouflage bands and odd exhausts make it look less finished. It is a close call, but B's finish and detail outweigh its shape errors."
+     "reason": "A is more accurate in the nose, canopy and engine forms. B is more convincing overall as a game asset: its colour, wear, rivets, markings, rotor head, tail, gun and weapons are closer to the photographed aircraft and hold up better at close range. A's soft textures, invented camouflage bands and odd exhausts make it look less finished. It is a close call, but B's finish and detail outweigh its shape errors.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-sonnet-5-6_high_1",
      "second": "ours",
      "winner": "ours",
-     "reason": "A has sharper weathering and more surface detail, but several signature Apache features are wrong: the nose sight, engine inlets, canopy framing and cheek fairings. B gets these right and reads as a real AH-64D from nearly every angle, especially the nose, engines, exhausts and gun. Its softer, plainer textures are a smaller fault than A's errors of form."
+     "reason": "A has sharper weathering and more surface detail, but several signature Apache features are wrong: the nose sight, engine inlets, canopy framing and cheek fairings. B gets these right and reads as a real AH-64D from nearly every angle, especially the nose, engines, exhausts and gun. Its softer, plainer textures are a smaller fault than A's errors of form.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "ours",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A wins on what a player would notice up close: much richer and more accurate paint and surface detail, plus a better gun, weapon pods and engine intakes. B has a somewhat truer canopy, cheek fairings and rotor hub, but its plainer, khaki finish makes it look less like the real aircraft. The margin is moderate.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B looks more like a real AH-64D to a player. Its colour and weathering match the photos, and its sights, gun, engines, rocket pods and rotor head carry more correct detail. A is clean and competent but flatter and more toy-like, with distracting dark paint bands. B's weaknesses are minor by comparison.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "ours",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "It is a close call. B has the more faithful canopy, nose fairings and engine shape. A has a noticeably more convincing finish, a stronger gun, better rocket pods and more markings, which a first-person player would notice up close. A's shape errors are mild, while B's flat paint with dark bands weakens it more. A is slightly better overall.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1103,19 +1223,43 @@
      "first": "claude-sonnet-5-6_medium_1",
      "second": "ours",
      "winner": "ours",
-     "reason": "B matches the real helicopter much better in the nose, canopy, engines, exhausts and rotor head, which are what a player notices most. A has richer surface detail and markings, but its forms are cruder and its panel lines too heavy. B's camouflage on the tyres and some soft textures are smaller faults."
+     "reason": "B matches the real helicopter much better in the nose, canopy, engines, exhausts and rotor head, which are what a player notices most. A has richer surface detail and markings, but its forms are cruder and its panel lines too heavy. B's camouflage on the tyres and some soft textures are smaller faults.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "ours",
      "second": "claude-sonnet-5-6_medium_1",
      "winner": "ours",
-     "reason": "B has richer weathering and markings, and its colour is closer to the photos. A gets the recognisable forms right: the nose sights, cheek fairings, canopy, nacelles and overall outline. B's extra detail is often wrong, especially around the nose, canopy and engines. A's faults are mostly in the paint and exhausts, so A is the more faithful and cleaner model, by a modest margin."
+     "reason": "B has richer weathering and markings, and its colour is closer to the photos. A gets the recognisable forms right: the nose sights, cheek fairings, canopy, nacelles and overall outline. B's extra detail is often wrong, especially around the nose, canopy and engines. A's faults are mostly in the paint and exhausts, so A is the more faithful and cleaner model, by a modest margin.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-sonnet-5-6_medium_1",
      "second": "ours",
      "winner": "ours",
-     "reason": "B gets the Apache's most recognisable areas right: the nose sights, cheek fairings, flat-pane canopy, engine nacelles and rotor head. It looks like a believable game vehicle. A has richer markings and wear, but its malformed nose and turret, tube-like engines, faceting and heavy black panel lines make it look cruder and less like the real aircraft. B's camouflage and blurry stencils are smaller faults."
+     "reason": "B gets the Apache's most recognisable areas right: the nose sights, cheek fairings, flat-pane canopy, engine nacelles and rotor head. It looks like a believable game vehicle. A has richer markings and wear, but its malformed nose and turret, tube-like engines, faceting and heavy black panel lines make it look cruder and less like the real aircraft. B's camouflage and blurry stencils are smaller faults.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B wins narrowly on form. Its canopy, nose, cheek fairings, engines and exhausts look more like the real AH-64D, and these are what a player reads first at gameplay distance and up close. A has clearly better surface detail, markings, rocket pods and gun, but its canopy, exhausts and boxy forms are less convincing.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B matches the real aircraft's dense, weathered, mechanical look much better, both up close and at mid-range, with better weapons, rotor head, markings and surface detail. A is tidy and solid but plain, and its rocket pods are noticeably wrong. B's faults in the canopy frames and exhausts are smaller than its gains.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B gets the features that identify an Apache more nearly right: canopy, nose sensor turret, cheek fairings and engines. It looks more like the real helicopter from the front, side and three-quarter views. A has noticeably better surface detail, gun and rotor head, but its canopy and sight errors are prominent. This is a fairly close call, with B ahead on shape and A ahead on finish.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1130,19 +1274,43 @@
      "first": "claude-haiku-5-5_medium_1",
      "second": "claude-haiku-5-5_high_1",
      "winner": "claude-haiku-5-5_high_1",
-     "reason": "Both are poor likenesses with floating parts. B reads more like an Apache Longbow, with a better radar dome, larger canopy, engines with intakes and exhausts, hubbed wheels, an attached gun and more convincing weapons. Its paint and panel lines are also much cleaner than A's blurry textures. B's floating main gear, mast gap and overlong tail are serious, but A's floating gun, detached blades and blank engines are as bad, and A has less correct detail to make up for them."
+     "reason": "Both are poor likenesses with floating parts. B reads more like an Apache Longbow, with a better radar dome, larger canopy, engines with intakes and exhausts, hubbed wheels, an attached gun and more convincing weapons. Its paint and panel lines are also much cleaner than A's blurry textures. B's floating main gear, mast gap and overlong tail are serious, but A's floating gun, detached blades and blank engines are as bad, and A has less correct detail to make up for them.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-haiku-5-5_high_1",
      "second": "claude-haiku-5-5_medium_1",
      "winner": "claude-haiku-5-5_high_1",
-     "reason": "Both are poor likenesses with floating parts. A reads more clearly as an Apache, with distinct engines that have intakes and exhausts, a mounted gun, wheels with hubs, a flatter radar dome and finer panel lines. B's floating gun, detached rotor blades, blank engines and blurry textures are worse than A's floating main wheels, mast gap and overlong tail boom."
+     "reason": "Both are poor likenesses with floating parts. A reads more clearly as an Apache, with distinct engines that have intakes and exhausts, a mounted gun, wheels with hubs, a flatter radar dome and finer panel lines. B's floating gun, detached rotor blades, blank engines and blurry textures are worse than A's floating main wheels, mast gap and overlong tail boom.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-haiku-5-5_medium_1",
      "second": "claude-haiku-5-5_high_1",
      "winner": "claude-haiku-5-5_high_1",
-     "reason": "Both are crude and inaccurate, with floating parts. B reads better as an Apache Longbow: it has a flatter radome, a larger canopy, engines with real intakes and exhausts, wheels with hubs, dark-faced rocket pods, and cleaner paint with consistent panel lines. A looks like a smooth spindle with blank pods, smeared textures, detached rotor blades and a floating gun. B's disconnected landing gear and overlong tail boom narrow the gap but do not outweigh its better parts and finish."
+     "reason": "Both are crude and inaccurate, with floating parts. B reads better as an Apache Longbow: it has a flatter radome, a larger canopy, engines with real intakes and exhausts, wheels with hubs, dark-faced rocket pods, and cleaner paint with consistent panel lines. A looks like a smooth spindle with blank pods, smeared textures, detached rotor blades and a floating gun. B's disconnected landing gear and overlong tail boom narrow the gap but do not outweigh its better parts and finish.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-haiku-5-5_high_1",
+     "reason": "Both are crude, and the margin is small. B has fewer glaring detachments, above all rotor blades that join the hub, where A's gaps and floating gun would be obvious to a player. B also has better-formed engines, wheels and weapons. This outweighs B's odd nose and the block under its gun, though A's chin sensor ball and slightly smoother tail are points in A's favour.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-haiku-5-5_high_1",
+     "reason": "A is clearly the better of two crude models. It holds together better, with blades that reach the hub and a gun that is mounted. Its radome, engines and wheels are closer to the photos, and its paint is cleaner. B's floating blades, gun and tail wheel would be obvious to a player.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-haiku-5-5_high_1",
+     "reason": "Both are crude and the choice is close. B holds together better where a player would notice most: its main rotor is joined to the hub and its gun is mounted to the airframe, while A's blades and gun visibly float. B also has somewhat better-formed engines, wheels and panel detail. A's better tail layout and nose sensor ball do not make up for its detached parts.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1157,19 +1325,43 @@
      "first": "claude-haiku-5-5_high_1",
      "second": "claude-opus-5-6_high_1",
      "winner": "claude-opus-5-6_high_1",
-     "reason": "B is a convincing, detailed and accurate AH-64D that holds up in close views. A is a rough primitive-shape model with the wrong outline, missing or crude parts, and obvious floating pieces."
+     "reason": "B is a convincing, detailed and accurate AH-64D that holds up in close views. A is a rough primitive-shape model with the wrong outline, missing or crude parts, and obvious floating pieces.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-opus-5-6_high_1",
      "second": "claude-haiku-5-5_high_1",
      "winner": "claude-opus-5-6_high_1",
-     "reason": "A is a convincing, detailed and accurate AH-64D that would hold up close to a player. B is a rough blockout with the wrong shape, missing parts and visibly floating pieces. A is better on every criterion."
+     "reason": "A is a convincing, detailed and accurate AH-64D that would hold up close to a player. B is a rough blockout with the wrong shape, missing parts and visibly floating pieces. A is better on every criterion.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-haiku-5-5_high_1",
      "second": "claude-opus-5-6_high_1",
      "winner": "claude-opus-5-6_high_1",
-     "reason": "B is instantly recognisable as an AH-64D, with accurate proportions, nearly all the real parts in the right place and a convincing worn finish. A is a crude generic helicopter with the wrong fuselage shape, placeholder parts and visibly floating wheels, rotor and pylons."
+     "reason": "B is instantly recognisable as an AH-64D, with accurate proportions, nearly all the real parts in the right place and a convincing worn finish. A is a crude generic helicopter with the wrong fuselage shape, placeholder parts and visibly floating wheels, rotor and pylons.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is a recognisable, detailed AH-64D that would hold up in a first-person shooter, both up close and at a distance. A is a crude placeholder with wrong proportions, missing or primitive parts and visible modelling errors. B wins clearly on shape, parts, finish and flaws.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A is better on every count: accurate proportions and outline, nearly all the real aircraft's parts in the right places, and a believable game-ready finish. B is a rough blockout that lacks the Apache's defining features and has visible modelling errors.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is far more accurate in outline, far more complete in its parts, much better textured and has far fewer visible defects. It would pass as an AH-64D in a first-person shooter, while A looks like an early blockout.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1184,19 +1376,43 @@
      "first": "claude-haiku-5-5_high_1",
      "second": "claude-opus-5-6_medium_1",
      "winner": "claude-opus-5-6_medium_1",
-     "reason": "B is a convincing, detailed and accurate AH-64D with a good finish. A is a crude, generic helicopter with wrong shapes and obvious floating parts."
+     "reason": "B is a convincing, detailed and accurate AH-64D with a good finish. A is a crude, generic helicopter with wrong shapes and obvious floating parts.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-opus-5-6_medium_1",
      "second": "claude-haiku-5-5_high_1",
      "winner": "claude-opus-5-6_medium_1",
-     "reason": "A is a convincing, detailed and accurate AH-64D that would hold up close to a player. B is a crude primitive-based approximation with the wrong outline, missing key parts and visibly disconnected pieces. A wins on every criterion."
+     "reason": "A is a convincing, detailed and accurate AH-64D that would hold up close to a player. B is a crude primitive-based approximation with the wrong outline, missing key parts and visibly disconnected pieces. A wins on every criterion.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-haiku-5-5_high_1",
      "second": "claude-opus-5-6_medium_1",
      "winner": "claude-opus-5-6_medium_1",
-     "reason": "B is a convincing, recognisable AH-64D with accurate proportions, complete parts and believable weathered paint. A is a rough primitive-based shape with the wrong fuselage, missing key features and obvious floating parts."
+     "reason": "B is a convincing, recognisable AH-64D with accurate proportions, complete parts and believable weathered paint. A is a rough primitive-based shape with the wrong fuselage, missing key features and obvious floating parts.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B is better on every count: proportions, outline, completeness of parts and surface finish, with only small flaws. A player would recognise B at once as an Apache Longbow, while A looks like a crude placeholder.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A is better in every respect: its outline is recognisably an AH-64D, its parts are present and well formed, its finish is convincing, and it has far fewer flaws. B is a rough blockout that would not pass as an Apache in a first-person shooter.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B is immediately recognisable as an AH-64D and holds up in close-up views, with correct proportions, nearly all the key parts and a convincing finish. A is a crude placeholder with the wrong fuselage and canopy, missing sights and visibly floating parts. A player would see the difference at any distance.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1211,19 +1427,43 @@
      "first": "claude-sonnet-5-6_high_1",
      "second": "claude-haiku-5-5_high_1",
      "winner": "claude-sonnet-5-6_high_1",
-     "reason": "A is a convincing, detailed and recognisable AH-64D with correct proportions, parts and markings. B is a crude assembly of primitives with the wrong fuselage shape, missing sights, floating landing gear and a disconnected rotor. A is better in every category."
+     "reason": "A is a convincing, detailed and recognisable AH-64D with correct proportions, parts and markings. B is a crude assembly of primitives with the wrong fuselage shape, missing sights, floating landing gear and a disconnected rotor. A is better in every category.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-haiku-5-5_high_1",
      "second": "claude-sonnet-5-6_high_1",
      "winner": "claude-sonnet-5-6_high_1",
-     "reason": "B is instantly recognisable as an AH-64D, with accurate proportions, nearly all the real parts and a convincing worn finish. A is a crude approximation with the wrong nose, canopy and fuselage, and with visibly floating wheels, rotor and weapons."
+     "reason": "B is instantly recognisable as an AH-64D, with accurate proportions, nearly all the real parts and a convincing worn finish. A is a crude approximation with the wrong nose, canopy and fuselage, and with visibly floating wheels, rotor and weapons.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-sonnet-5-6_high_1",
      "second": "claude-haiku-5-5_high_1",
      "winner": "claude-sonnet-5-6_high_1",
-     "reason": "A is a convincing, detailed and recognisable AH-64D with correct parts and a good finish. B is a crude blockout with the wrong shape, missing parts and visibly floating pieces."
+     "reason": "A is a convincing, detailed and recognisable AH-64D with correct parts and a good finish. B is a crude blockout with the wrong shape, missing parts and visibly floating pieces.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A is clearly recognisable as an AH-64D, with correct major forms, nearly all the key parts and a convincing military finish. B is a crude placeholder with a wrong fuselage, missing sights and visible construction errors.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B is recognisably an AH-64D Longbow from every view, with correct major proportions, nearly all the key parts and a convincing game-ready finish. A is a crude placeholder that misses the features that identify the Apache (stepped canopy, nose sensors, cheek fairings, real rotor head) and has visible construction errors. A player would notice the difference immediately.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A is recognisably an AH-64D, with the right outline, nearly all the key parts and a convincing painted finish that would hold up in a first-person view. B is a rough placeholder with the wrong shapes, missing detail and visibly detached parts.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1238,19 +1478,43 @@
      "first": "claude-haiku-5-5_high_1",
      "second": "claude-sonnet-5-6_medium_1",
      "winner": "claude-sonnet-5-6_medium_1",
-     "reason": "B is a convincing, detailed and well-textured AH-64D with accurate proportions and nearly all the key parts. A is a crude assembly of primitives with the wrong fuselage shape, missing parts and obvious floating pieces."
+     "reason": "B is a convincing, detailed and well-textured AH-64D with accurate proportions and nearly all the key parts. A is a crude assembly of primitives with the wrong fuselage shape, missing parts and obvious floating pieces.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-sonnet-5-6_medium_1",
      "second": "claude-haiku-5-5_high_1",
      "winner": "claude-sonnet-5-6_medium_1",
-     "reason": "A is a recognisable, detailed and well-finished AH-64D with only small inaccuracies. B is a rough blockout with the wrong body shape, missing parts and obvious floating pieces."
+     "reason": "A is a recognisable, detailed and well-finished AH-64D with only small inaccuracies. B is a rough blockout with the wrong body shape, missing parts and obvious floating pieces.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-haiku-5-5_high_1",
      "second": "claude-sonnet-5-6_medium_1",
      "winner": "claude-sonnet-5-6_medium_1",
-     "reason": "B is a convincing, detailed and well-proportioned AH-64D with nearly all the real parts in place and a believable finish. A is a crude generic helicopter with the wrong fuselage shape, missing key parts and obvious floating pieces."
+     "reason": "B is a convincing, detailed and well-proportioned AH-64D with nearly all the real parts in place and a believable finish. A is a crude generic helicopter with the wrong fuselage shape, missing key parts and obvious floating pieces.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B is much better in every respect: shape, parts, finish and cleanliness. A player would recognise B at once as an AH-64D Longbow, while A looks like an early blockout with a radome added.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "A is much better in shape, parts, finish and soundness. A player would recognise it at once as an AH-64D, while B looks like an unfinished blockout of a generic helicopter.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B is recognisably an AH-64D from every angle and holds up at close range in a first-person shooter. A is a rough placeholder with wrong proportions, missing or crude parts and visible construction errors. The choice is clear.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1265,19 +1529,43 @@
      "first": "claude-haiku-5-5_medium_1",
      "second": "claude-opus-5-6_high_1",
      "winner": "claude-opus-5-6_high_1",
-     "reason": "B is an accurate, detailed and recognisable AH-64D with coherent parts and good materials. A is a rough blockout with the wrong fuselage and canopy shape, floating parts and almost no detail. B is better on every criterion."
+     "reason": "B is an accurate, detailed and recognisable AH-64D with coherent parts and good materials. A is a rough blockout with the wrong fuselage and canopy shape, floating parts and almost no detail. B is better on every criterion.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-opus-5-6_high_1",
      "second": "claude-haiku-5-5_medium_1",
      "winner": "claude-opus-5-6_high_1",
-     "reason": "A is a convincing, detailed and accurate AH-64D that would hold up close to the player. B is a crude blockout with the wrong shape, floating parts and almost no correct detail. A is better in every category."
+     "reason": "A is a convincing, detailed and accurate AH-64D that would hold up close to the player. B is a crude blockout with the wrong shape, floating parts and almost no correct detail. A is better in every category.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-haiku-5-5_medium_1",
      "second": "claude-opus-5-6_high_1",
      "winner": "claude-opus-5-6_high_1",
-     "reason": "B is a convincing, accurate and well-finished AH-64D with nearly all the real parts in the right places. A is a crude blockout with the wrong outline, missing details and floating parts."
+     "reason": "B is a convincing, accurate and well-finished AH-64D with nearly all the real parts in the right places. A is a crude blockout with the wrong outline, missing details and floating parts.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is clearly better in every respect: it is recognisably an AH-64D, with correct proportions, properly formed parts and a convincing finish that would hold up close in a first-person shooter. A is a crude blockout with floating and disconnected parts.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A is a recognisable, detailed and well-finished AH-64D that would hold up in a first-person shooter. B is a rough placeholder with wrong shapes, missing parts and floating geometry. A is better by a very wide margin in every category.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is immediately recognisable as an AH-64D from every angle and holds up in close-up, with accurate proportions, detailed parts and a convincing finish. A is a rough blockout with a wrong canopy and fuselage, primitive parts and visibly floating pieces that a player would notice.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1292,19 +1580,43 @@
      "first": "claude-opus-5-6_medium_1",
      "second": "claude-haiku-5-5_medium_1",
      "winner": "claude-opus-5-6_medium_1",
-     "reason": "A is an accurate, detailed and well-textured AH-64D that would hold up close to a player. B is a rough primitive-shape helicopter with the wrong outline, missing details and floating parts. A is better in every category."
+     "reason": "A is an accurate, detailed and well-textured AH-64D that would hold up close to a player. B is a rough primitive-shape helicopter with the wrong outline, missing details and floating parts. A is better in every category.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-haiku-5-5_medium_1",
      "second": "claude-opus-5-6_medium_1",
      "winner": "claude-opus-5-6_medium_1",
-     "reason": "B is an accurate, detailed and nearly game-ready AH-64D with correct proportions, parts and markings. A is a crude blockout with the wrong outline, missing parts and several floating pieces."
+     "reason": "B is an accurate, detailed and nearly game-ready AH-64D with correct proportions, parts and markings. A is a crude blockout with the wrong outline, missing parts and several floating pieces.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-opus-5-6_medium_1",
      "second": "claude-haiku-5-5_medium_1",
      "winner": "claude-opus-5-6_medium_1",
-     "reason": "A is a convincing, detailed and accurate AH-64D that would hold up close to a player. B is a crude blockout with the wrong outline, missing parts and visibly floating pieces. A wins clearly on shape, parts, finish and flaws."
+     "reason": "A is a convincing, detailed and accurate AH-64D that would hold up close to a player. B is a crude blockout with the wrong outline, missing parts and visibly floating pieces. A wins clearly on shape, parts, finish and flaws.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A is a recognisable, detailed AH-64D with correct proportions, parts and finish that would hold up in a first-person shooter. B is a rough placeholder with the wrong fuselage and canopy shape and visibly floating parts.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B is far superior in shape, parts, finish and construction. It is a convincing AH-64D suitable for a first-person shooter, while A is a crude placeholder with floating parts and missing features.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A is much better in every respect: shape, parts, finish and lack of defects. A player would recognise it at once as a detailed AH-64D, while B looks like a placeholder with floating, disconnected parts.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1319,19 +1631,43 @@
      "first": "claude-haiku-5-5_medium_1",
      "second": "claude-sonnet-5-6_high_1",
      "winner": "claude-sonnet-5-6_high_1",
-     "reason": "B is a convincing, nearly complete AH-64D with accurate proportions, correct parts and good surface finish. A is a crude blockout with the wrong silhouette, missing parts and obvious floating pieces."
+     "reason": "B is a convincing, nearly complete AH-64D with accurate proportions, correct parts and good surface finish. A is a crude blockout with the wrong silhouette, missing parts and obvious floating pieces.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-sonnet-5-6_high_1",
      "second": "claude-haiku-5-5_medium_1",
      "winner": "claude-sonnet-5-6_high_1",
-     "reason": "A is a convincing, recognisable AH-64D with correct proportions, almost all the real parts and a detailed worn finish. B is a crude generic helicopter with the wrong outline, missing detail and floating blades, gun and landing gear. A is clearly better in every category."
+     "reason": "A is a convincing, recognisable AH-64D with correct proportions, almost all the real parts and a detailed worn finish. B is a crude generic helicopter with the wrong outline, missing detail and floating blades, gun and landing gear. A is clearly better in every category.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-haiku-5-5_medium_1",
      "second": "claude-sonnet-5-6_high_1",
      "winner": "claude-sonnet-5-6_high_1",
-     "reason": "B is a convincing, detailed and nearly complete Apache Longbow with accurate proportions and good materials. A is a crude assembly of primitives with the wrong shape, floating parts and poor textures. B is better in every category."
+     "reason": "B is a convincing, detailed and nearly complete Apache Longbow with accurate proportions and good materials. A is a crude assembly of primitives with the wrong shape, floating parts and poor textures. B is better in every category.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B is recognisably an AH-64D Longbow from every view, with correct parts and a believable game-ready finish. A is a rough placeholder with disconnected parts and the wrong silhouette.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A is recognisably an AH-64D Longbow, with accurate proportions, nearly all the major parts in place and a believable military finish that would hold up in a first-person shooter. B is a rough blockout with wrong shapes, missing features and floating parts that a player would notice at once.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B is far better on shape, parts, finish and soundness. It is recognisably an AH-64D from every view and would hold up in a first-person shooter. A looks like an unfinished placeholder with floating and disconnected parts.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1346,19 +1682,43 @@
      "first": "claude-haiku-5-5_medium_1",
      "second": "claude-sonnet-5-6_medium_1",
      "winner": "claude-sonnet-5-6_medium_1",
-     "reason": "B is instantly recognisable as an AH-64D, with accurate proportions, nearly all the real parts and a convincing military finish. A is a rough blockout with the wrong body shape, missing details and several floating parts."
+     "reason": "B is instantly recognisable as an AH-64D, with accurate proportions, nearly all the real parts and a convincing military finish. A is a rough blockout with the wrong body shape, missing details and several floating parts.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-sonnet-5-6_medium_1",
      "second": "claude-haiku-5-5_medium_1",
      "winner": "claude-sonnet-5-6_medium_1",
-     "reason": "A is a convincing, detailed AH-64D with the right proportions, nearly all the real parts and a believable finish. B is a rough blockout with the wrong shape, missing parts and visibly floating pieces. A is far better in every category."
+     "reason": "A is a convincing, detailed AH-64D with the right proportions, nearly all the real parts and a believable finish. B is a rough blockout with the wrong shape, missing parts and visibly floating pieces. A is far better in every category.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-haiku-5-5_medium_1",
      "second": "claude-sonnet-5-6_medium_1",
      "winner": "claude-sonnet-5-6_medium_1",
-     "reason": "B is a recognisable, detailed and well-textured AH-64D with nearly every major part present and correctly placed. A is a crude blockout with the wrong silhouette, floating parts and missing features. B is far better on every criterion."
+     "reason": "B is a recognisable, detailed and well-textured AH-64D with nearly every major part present and correctly placed. A is a crude blockout with the wrong silhouette, floating parts and missing features. B is far better on every criterion.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B wins clearly on every count: accurate silhouette, nearly all the real aircraft's parts in the right places, a convincing military finish and few defects. It would hold up close to a player in a first-person shooter. A is a rough blockout with wrong shapes, missing key features and obviously floating parts.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "A is recognisably an AH-64D from every angle, with correct proportions, nearly all the major parts and a convincing game-ready finish. B is a rough placeholder with the wrong fuselage, canopy and radome, primitive parts and visibly floating pieces.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B wins clearly on every count. It is a recognisable, well-detailed AH-64D that would hold up in a first-person shooter, including close up. A is a rough blockout with wrong proportions and visibly floating parts.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1373,19 +1733,43 @@
      "first": "claude-opus-5-6_high_1",
      "second": "claude-opus-5-6_medium_1",
      "winner": "claude-opus-5-6_medium_1",
-     "reason": "The two are close. A has a tidy, attractive nose and strong rivet detail. B is more faithful in the engines, rotor head, tail rotor, fin, stabilator, landing gear and missile racks, and its subtler paint looks more like the real aircraft. A's heavy panel grid, two-eyed PNVS and simplified tail and rotor plates make it look more like a scale model."
+     "reason": "The two are close. A has a tidy, attractive nose and strong rivet detail. B is more faithful in the engines, rotor head, tail rotor, fin, stabilator, landing gear and missile racks, and its subtler paint looks more like the real aircraft. A's heavy panel grid, two-eyed PNVS and simplified tail and rotor plates make it look more like a scale model.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-opus-5-6_medium_1",
      "second": "claude-opus-5-6_high_1",
      "winner": "claude-opus-5-6_high_1",
-     "reason": "B is closer to the photos in the areas a player notices most: the engines and inlets, nose sight, rotor head, landing gear and weathered riveted skin. A is a solid model with a good outline, but its blocky sight, canopy spikes, engines tight to the body and flatter finish make it less convincing up close."
+     "reason": "B is closer to the photos in the areas a player notices most: the engines and inlets, nose sight, rotor head, landing gear and weathered riveted skin. A is a solid model with a good outline, but its blocky sight, canopy spikes, engines tight to the body and flatter finish make it less convincing up close.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-opus-5-6_high_1",
      "second": "claude-opus-5-6_medium_1",
      "winner": "claude-opus-5-6_medium_1",
-     "reason": "It is close. A has the stronger nose close-up and bolder surface detail. B matches the real aircraft better across the rotor head, engines, tail fin, stabilator, landing gear and paint tone, and it looks more realistic as a whole. Its oversized canopy spikes and gappy sight mount are smaller faults than A's simplified tail, round nacelles and quilted panel lines."
+     "reason": "It is close. A has the stronger nose close-up and bolder surface detail. B matches the real aircraft better across the rotor head, engines, tail fin, stabilator, landing gear and paint tone, and it looks more realistic as a whole. Its oversized canopy spikes and gappy sight mount are smaller faults than A's simplified tail, round nacelles and quilted panel lines.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "This is a narrow call. B wins on paint tone and the main rotor blade roots and mast. A wins on readable surface detail, a cleaner and better-formed tail rotor and gearbox, and a side fairing line closer to the photos. A player would see A's detail more clearly in most views, and it has fewer visibly awkward parts.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "The overall shape is nearly a tie, but B has better-formed engines, tail gearbox and landing gear, and a noticeably more detailed, convincing surface finish. At first-person distances, especially close up, a player would see B as the more finished asset.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "This is a narrow call. B wins on what a player would notice against the photos: the darker service paint, better-formed main blades and mast, squarer engine nacelles with proper intake hubs, and more convincing nose sensors. A has crisper surface detail, a cleaner tail rotor and nicer gear, but its lighter, busier finish and boxier rotor head look a little less like the real aircraft.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1400,19 +1784,43 @@
      "first": "claude-sonnet-5-6_high_1",
      "second": "claude-opus-5-6_high_1",
      "winner": "claude-opus-5-6_high_1",
-     "reason": "B is more accurate in the areas that make an Apache recognisable: the nose sight, canopy frames, cheek fairings, engine inlets, rotor head and scissor tail rotor. It also has smoother surfaces and sharper markings. A's crew and fuller missile load are good additions, but they do not make up for its faceted shapes, wrong engine fronts and pixelated lettering."
+     "reason": "B is more accurate in the areas that make an Apache recognisable: the nose sight, canopy frames, cheek fairings, engine inlets, rotor head and scissor tail rotor. It also has smoother surfaces and sharper markings. A's crew and fuller missile load are good additions, but they do not make up for its faceted shapes, wrong engine fronts and pixelated lettering.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-opus-5-6_high_1",
      "second": "claude-sonnet-5-6_high_1",
      "winner": "claude-opus-5-6_high_1",
-     "reason": "A is closer to the real aircraft in the nose sights, canopy framing, cheek fairings, engines and rotor head, and its surfaces are smoother and its markings cleaner. B's crew, clearer glass and fuller weapons load are attractive, but its faceted shapes, wrong-looking engine inlets and sights, and pixelated text make it look less accurate and less finished."
+     "reason": "A is closer to the real aircraft in the nose sights, canopy framing, cheek fairings, engines and rotor head, and its surfaces are smoother and its markings cleaner. B's crew, clearer glass and fuller weapons load are attractive, but its faceted shapes, wrong-looking engine inlets and sights, and pixelated text make it look less accurate and less finished.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-sonnet-5-6_high_1",
      "second": "claude-opus-5-6_high_1",
      "winner": "claude-opus-5-6_high_1",
-     "reason": "B is more accurate in the areas that define an Apache: the nose sights, canopy framing, engine inlets, rotor head, gun mount and tail rotor. Its surfaces are smoother and its markings cleaner. A's crew and fuller missile load do not make up for its faceted forms, incorrect sight and inlets, and pixelated text."
+     "reason": "B is more accurate in the areas that define an Apache: the nose sights, canopy framing, engine inlets, rotor head, gun mount and tail rotor. Its surfaces are smoother and its markings cleaner. A's crew and fuller missile load do not make up for its faceted forms, incorrect sight and inlets, and pixelated text.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is more faithful to the real Apache in the areas a player notices most: the canopy, nose sensors, engines and rotor head. It also has clearly richer and more convincing materials and wear. A is a solid model and shows more missiles, but it is simpler and blockier.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A looks more like the real Apache, especially in the canopy, nose and fuselage surfaces, and its paint and panel detail are clearly richer at first-person distances. B's extra missiles and crew do not make up for its more faceted shapes and flatter finish.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is the more faithful and better finished model. Its canopy, nose sensors, cheek fairings, engines, rotor head and weathered paint all match the photos more closely, and a player would notice this both up close and at a distance. A is a competent model but looks more simplified and angular. A's fuller missile load does not make up the difference.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1427,19 +1835,43 @@
      "first": "claude-sonnet-5-6_medium_1",
      "second": "claude-opus-5-6_high_1",
      "winner": "claude-opus-5-6_high_1",
-     "reason": "B is more accurate in the areas a player notices most: the nose sights, canopy, engines, rotor head, landing gear and tail rotor. Its surfaces are also smoother and its materials more believable. A is complete and well armed, but it looks blockier, with cruder shapes and heavy-handed panel lines."
+     "reason": "B is more accurate in the areas a player notices most: the nose sights, canopy, engines, rotor head, landing gear and tail rotor. Its surfaces are also smoother and its materials more believable. A is complete and well armed, but it looks blockier, with cruder shapes and heavy-handed panel lines.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-opus-5-6_high_1",
      "second": "claude-sonnet-5-6_medium_1",
      "winner": "claude-opus-5-6_high_1",
-     "reason": "A is more accurate in the areas a player notices most: the nose sights, canopy, engines and surface finish. It also has smoother forms and more believable panel detail. B's fuller missile load and clearer cockpit do not make up for its wrong canopy framing, simplified nose, faceted shapes and heavy panel lines."
+     "reason": "A is more accurate in the areas a player notices most: the nose sights, canopy, engines and surface finish. It also has smoother forms and more believable panel detail. B's fuller missile load and clearer cockpit do not make up for its wrong canopy framing, simplified nose, faceted shapes and heavy panel lines.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-sonnet-5-6_medium_1",
      "second": "claude-opus-5-6_high_1",
      "winner": "claude-opus-5-6_high_1",
-     "reason": "B is more accurate in the nose, canopy, engines, rotor head and tail, and its surfaces are smoother and more realistic. A's fuller missile load and closer badge do not make up for its faceted shapes, wrong canopy framing and heavy panel lines."
+     "reason": "B is more accurate in the nose, canopy, engines, rotor head and tail, and its surfaces are smoother and more realistic. A's fuller missile load and closer badge do not make up for its faceted shapes, wrong canopy framing and heavy panel lines.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B matches the photos better where a player would notice most: the nose sensors, the canopy, the engines, the wheels and the weathered military finish. A is solid and complete, with a fuller missile load and clearer markings, but its cage-like canopy, simplified sensor turret and flatter, heavily outlined surfaces make it look less like the real aircraft.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A is the more faithful and cleaner model, especially the canopy, nose sight assembly, exhausts and paint, which are what a player sees up close. B's advantages are a heavier missile load and more small detail, but these don't make up for its less accurate canopy and nose and its rougher-looking parts.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is better where a player would notice most: the canopy, the nose sensors, the landing gear and the weathered paint all look much more like a real AH-64D. A is competent and carries more missiles, but its canopy and sensor head are less faithful and its finish is flatter.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1454,19 +1886,43 @@
      "first": "claude-sonnet-5-6_high_1",
      "second": "claude-opus-5-6_medium_1",
      "winner": "claude-opus-5-6_medium_1",
-     "reason": "B looks more like a real AH-64D in both outline and key parts, especially the nose sight, canopy frames, engines, rotor head and tail. Its surface finish is also cleaner and more realistic. A's crew, badge and full missile load add appeal, but its wrong sight and engine shapes, faceted body and pixelated markings make it look less accurate and older."
+     "reason": "B looks more like a real AH-64D in both outline and key parts, especially the nose sight, canopy frames, engines, rotor head and tail. Its surface finish is also cleaner and more realistic. A's crew, badge and full missile load add appeal, but its wrong sight and engine shapes, faceted body and pixelated markings make it look less accurate and older.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-opus-5-6_medium_1",
      "second": "claude-sonnet-5-6_high_1",
      "winner": "claude-opus-5-6_medium_1",
-     "reason": "A is the more faithful and more polished Apache. Its nose sights, canopy framing, engines, rotor head and surface markings match the photos better and hold up in close views. B has appealing extras such as the crew, full missile load and unit patch, but its wrong engine fronts, bulbous sights, faceted body and pixelated text make it look less real."
+     "reason": "A is the more faithful and more polished Apache. Its nose sights, canopy framing, engines, rotor head and surface markings match the photos better and hold up in close views. B has appealing extras such as the crew, full missile load and unit patch, but its wrong engine fronts, bulbous sights, faceted body and pixelated text make it look less real.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-sonnet-5-6_high_1",
      "second": "claude-opus-5-6_medium_1",
      "winner": "claude-opus-5-6_medium_1",
-     "reason": "B is the more accurate and more polished Apache. Its nose sights, canopy frames, engines, rotor head and tail are much nearer the photos, and its surfaces and markings are cleaner. A's crew, badge and full missile load add appeal, but its wrong sight and engine shapes, faceted body and pixelated text make it look cruder up close."
+     "reason": "B is the more accurate and more polished Apache. Its nose sights, canopy frames, engines, rotor head and tail are much nearer the photos, and its surfaces and markings are cleaner. A's crew, badge and full missile load add appeal, but its wrong sight and engine shapes, faceted body and pixelated text make it look cruder up close.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B looks more like the real AH-64D where a player would notice most: the nose sensors, canopy, cheek fairings, rotor head and weathered paint. A is competent and has a fuller weapons load, but its canopy, nose and surfaces look more simplified and toy-like. B's flaws at the tail rotor are minor by comparison.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A wins on the things a player notices first: outline, canopy shape, nose sensors and a believable military finish. B's extra missiles, crew and markings don't make up for its less accurate canopy and cruder details.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B is better where a player would notice most: the nose, sights, canopy, fuselage sculpting, rotor head and weathered finish all sit closer to the real AH-64D. A is complete and readable, with a fuller missile load, but looks more blocky and toy-like up close.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1481,19 +1937,43 @@
      "first": "claude-opus-5-6_medium_1",
      "second": "claude-sonnet-5-6_medium_1",
      "winner": "claude-opus-5-6_medium_1",
-     "reason": "A is closer to the real aircraft in the nose, canopy, engines and fuselage surfaces, and its finish is more realistic in scale. B has better rotor tips, a fuller missile load and attractive markings, but its faceted shapes, wrong canopy framing and exhausts, and overdrawn panel lines make it less convincing up close."
+     "reason": "A is closer to the real aircraft in the nose, canopy, engines and fuselage surfaces, and its finish is more realistic in scale. B has better rotor tips, a fuller missile load and attractive markings, but its faceted shapes, wrong canopy framing and exhausts, and overdrawn panel lines make it less convincing up close.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-sonnet-5-6_medium_1",
      "second": "claude-opus-5-6_medium_1",
      "winner": "claude-opus-5-6_medium_1",
-     "reason": "B is more accurate in outline and in key areas such as the nose sights, canopy, engines, rotor head and wheels, and its surface finish is more realistic. A is complete and readable, but it looks low-poly and heavy-handed up close."
+     "reason": "B is more accurate in outline and in key areas such as the nose sights, canopy, engines, rotor head and wheels, and its surface finish is more realistic. A is complete and readable, but it looks low-poly and heavy-handed up close.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-opus-5-6_medium_1",
      "second": "claude-sonnet-5-6_medium_1",
      "winner": "claude-opus-5-6_medium_1",
-     "reason": "A looks much more like the real aircraft in the nose, canopy, engines and surface finish, which are what a player sees most. B wins on swept blade tips, missile load and the unit badge, but its heavy panel lines, faceted forms, wrong canopy framing and simplified sight make it look less real."
+     "reason": "A looks much more like the real aircraft in the nose, canopy, engines and surface finish, which are what a player sees most. B wins on swept blade tips, missile load and the unit badge, but its heavy panel lines, faceted forms, wrong canopy framing and simplified sight make it look less real.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A wins on what a player notices first: a more faithful canopy, nose and overall silhouette, and a more believable military finish. B's fuller missile load and extra small details do not make up for its cage-like canopy and heavy-handed panel lines.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B matches the real Apache's proportions, canopy, nose sensors and rotor head noticeably better, and has a more believable military finish. A is detailed and clean, but its greenhouse canopy, simplified sights and heavy panel outlining make it less convincing to a player.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A is the more faithful and cleaner Apache. Its canopy, nose sights and paint are clearly closer to the real aircraft, and these are what a player notices first, especially up close. B's advantages are a fuller missile load, swept blade tips and more markings. They don't make up for its cage-like canopy, simpler sensor turret and heavy-handed panel lines.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   },
@@ -1508,19 +1988,43 @@
      "first": "claude-sonnet-5-6_medium_1",
      "second": "claude-sonnet-5-6_high_1",
      "winner": "claude-sonnet-5-6_high_1",
-     "reason": "B is closer to the photos in the areas a player notices most: the nose sights, canopy, engines, weapons and rotor head. Its materials and panel lines are also more believable. A is detailed, but its nose and canopy are less accurate and its heavy broken panel lines look artificial."
+     "reason": "B is closer to the photos in the areas a player notices most: the nose sights, canopy, engines, weapons and rotor head. Its materials and panel lines are also more believable. A is detailed, but its nose and canopy are less accurate and its heavy broken panel lines look artificial.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-sonnet-5-6_high_1",
      "second": "claude-sonnet-5-6_medium_1",
      "winner": "claude-sonnet-5-6_high_1",
-     "reason": "B is stronger on the rotor head and tail rotor. A looks more believable in the views a player notices most: the nose sights, the canopy with crew, the engines and the weapons. Its surface finish is cleaner and better scaled, while B's heavy panel lines, odd canopy framing, empty cockpit and boxy exhausts hurt its realism."
+     "reason": "B is stronger on the rotor head and tail rotor. A looks more believable in the views a player notices most: the nose sights, the canopy with crew, the engines and the weapons. Its surface finish is cleaner and better scaled, while B's heavy panel lines, odd canopy framing, empty cockpit and boxy exhausts hurt its realism.",
+     "model": "claude-opus-5-6"
     },
     {
      "first": "claude-sonnet-5-6_medium_1",
      "second": "claude-sonnet-5-6_high_1",
      "winner": "claude-sonnet-5-6_high_1",
-     "reason": "B is closer to the real aircraft where a player looks most: the nose sights, canopy, engines and exhausts, rotor head and gun. Its paint is also more restrained and realistic. A is detailed, but its nose, canopy framing and heavy panel lines look cruder and less accurate."
+     "reason": "B is closer to the real aircraft where a player looks most: the nose sights, canopy, engines and exhausts, rotor head and gun. Its paint is also more restrained and realistic. A is detailed, but its nose, canopy framing and heavy panel lines look cruder and less accurate.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B wins narrowly. Its rotor head and mast, exhausts, nose sensors and crewed cockpit are more faithful to the photos, and these are things a player would notice. A's sharper paint and panel work does not make up for its weaker mechanical forms.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B is better by a moderate margin. Its overall shape is about on par with A's, but it has a clearly more convincing rotor head and mast, more correct small fittings, and richer surface detail and wear, all of which a first-person player would notice up close. Its flaws (the exhaust frames, the odd tail rod and the heavy panel lines) are minor and do not outweigh those gains.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B is better by a modest margin. Its nose sensor turret, rotor mast and head, engine intakes and exhausts, crewed cockpit and darker paint are all more convincing against the photos, and these are things a player would notice. A's extra rivets and stronger panel detail do not make up for its weaker nose sensors and exhausts.",
+     "model": "claude-sonnet-5-6"
     }
    ]
   }

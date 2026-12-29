@@ -14,7 +14,7 @@ export async function load(folder) {
 	const agents = task.contestants.map((c) => {
 		const passed = c.checks.filter((check) => check.passed).length;
 		const score = { human: won(c.id, winners.human), judges: won(c.id, winners.judges), checks: { points: passed, count: c.checks.length, share: passed / c.checks.length } };
-		return { ...c, ...named(c), score, has_no_picture: task.views.every((v) => v.kind === "sound" || v.kind === "text") };
+		return { ...c, ...named(c), score, has_no_picture: task.views.some((v) => v.kind === "sound") || task.views.every((v) => v.kind === "text") };
 	});
 	const several = agents.some((a) => a.run > 1);
 	for (const a of agents) if (several && a.run) for (const key of ["label", "short"]) a[key] += `, run ${a.run}`;
@@ -27,11 +27,16 @@ export async function load(folder) {
 
 export const inWords = (count) => ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve"][count] ?? String(count);
 
-function named({ id, model, effort }) {
-	if (id === "ours") return { isOurs: true, setup: "ours", family: "ours", label: "Our own work", short: "Our own", color: "var(--ours)" };
+/** "claude-opus-5-6" as "Opus", "Opus 5.6" and "opus". */
+export function modelNames(model) {
 	const [, family, major, minor] = model.match(/claude-(\w+)-(\d+)-?(\d+)?/);
 	const name = family[0].toUpperCase() + family.slice(1);
-	const model_label = `${name} ${major}${minor ? `.${minor}` : ""}`;
+	return { family, name, model_label: `${name} ${major}${minor ? `.${minor}` : ""}` };
+}
+
+function named({ id, model, effort }) {
+	if (id === "ours") return { isOurs: true, setup: "ours", family: "ours", label: "Our own work", short: "Our own", color: "var(--ours)" };
+	const { family, name, model_label } = modelNames(model);
 	return { setup: `${model} ${effort}`, run: Number(id.split("_").at(-1)), family, model_label, label: `${model_label} ${effort}`, short: `${name} ${effort}`, color: `var(--${family}, var(--ours))` };
 }
 
@@ -70,3 +75,8 @@ export function majority({ pair: [a, b], judges }) {
 	const count = (id) => judges.filter((j) => j.winner === id).length;
 	return count(a) === count(b) ? "same" : count(a) > count(b) ? a : b;
 }
+
+/** The models that judged a test. */
+export const judgeModels = (task) => [...new Set(task.pairs.flatMap((p) => p.judges.map((j) => j.model)))];
+/** Of how many pairs most judges of every model picked the same. */
+export const agreed = (task) => task.pairs.filter((p) => new Set(judgeModels(task).map((model) => majority({ pair: p.pair, judges: p.judges.filter((j) => j.model === model) }))).size === 1).length;

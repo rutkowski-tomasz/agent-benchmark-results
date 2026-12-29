@@ -1,0 +1,1115 @@
+{
+ "label": "Silenced shot",
+ "title": "{count} AI agents silenced the same rifle",
+ "about": "Each had one loud recorded shot and 45 minutes to make it sound as with a silencer. None of them can hear.",
+ "brief": "One recording of a shot, and a text on how a silencer changes it.",
+ "limit_minutes": 45,
+ "reference_label": "The loud shot",
+ "reference_about": "What every agent started from.",
+ "credits": "The loud shot is cut from “ak 47 - single shot” by ninebilly on Freesound, CC0. The AI judges cannot hear either: they read pictures and measures of the sounds.",
+ "views": [
+  {
+   "name": "shot",
+   "label": "One shot",
+   "kind": "sound",
+   "reference": "references/shot.mp3"
+  },
+  {
+   "name": "burst",
+   "label": "Six in a row",
+   "kind": "sound"
+  },
+  {
+   "name": "pitch",
+   "label": "Pitch over time",
+   "kind": "picture"
+  }
+ ],
+ "contestants": [
+  {
+   "id": "claude-haiku-5-5_high_1",
+   "model": "claude-haiku-5-5",
+   "effort": "high",
+   "minutes": 4,
+   "model_minutes": 3,
+   "price_usd": 0.04,
+   "price_of_output_usd": 0.02,
+   "output_tokens": 34514,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the file loads",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "48 kHz, one channel, 16 bits",
+     "passed": true,
+     "measured": "48000 Hz, 1 channels, 16 bits"
+    },
+    {
+     "name": "0.3 to 1.7 s long",
+     "passed": true,
+     "measured": "0.40 s"
+    },
+    {
+     "name": "does not clip",
+     "passed": true,
+     "measured": "peak -4.6 dB"
+    },
+    {
+     "name": "starts at once",
+     "passed": true,
+     "measured": "after 6 ms"
+    },
+    {
+     "name": "starts and ends without a click",
+     "passed": true,
+     "measured": "0.000 at the start, 0.000 at the end"
+    },
+    {
+     "name": "12 dB quieter than the loud shot",
+     "passed": true,
+     "measured": "12.0 dB quieter"
+    },
+    {
+     "name": "no hum below hearing",
+     "passed": true,
+     "measured": "0.0000"
+    }
+   ]
+  },
+  {
+   "id": "claude-haiku-5-5_medium_1",
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "minutes": 2,
+   "model_minutes": 2,
+   "price_usd": 0.02,
+   "price_of_output_usd": 0.01,
+   "output_tokens": 19692,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the file loads",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "48 kHz, one channel, 16 bits",
+     "passed": true,
+     "measured": "48000 Hz, 1 channels, 16 bits"
+    },
+    {
+     "name": "0.3 to 1.7 s long",
+     "passed": true,
+     "measured": "0.40 s"
+    },
+    {
+     "name": "does not clip",
+     "passed": true,
+     "measured": "peak -7.1 dB"
+    },
+    {
+     "name": "starts at once",
+     "passed": true,
+     "measured": "after 0 ms"
+    },
+    {
+     "name": "starts and ends without a click",
+     "passed": false,
+     "measured": "0.128 at the start, 0.000 at the end"
+    },
+    {
+     "name": "12 dB quieter than the loud shot",
+     "passed": true,
+     "measured": "12.0 dB quieter"
+    },
+    {
+     "name": "no hum below hearing",
+     "passed": true,
+     "measured": "0.0001"
+    }
+   ]
+  },
+  {
+   "id": "claude-opus-5-6_high_1",
+   "model": "claude-opus-5-6",
+   "effort": "high",
+   "minutes": 4,
+   "model_minutes": 3,
+   "price_usd": 0.92,
+   "price_of_output_usd": 0.35,
+   "output_tokens": 17563,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the file loads",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "48 kHz, one channel, 16 bits",
+     "passed": true,
+     "measured": "48000 Hz, 1 channels, 16 bits"
+    },
+    {
+     "name": "0.3 to 1.7 s long",
+     "passed": true,
+     "measured": "1.50 s"
+    },
+    {
+     "name": "does not clip",
+     "passed": true,
+     "measured": "peak -3.4 dB"
+    },
+    {
+     "name": "starts at once",
+     "passed": true,
+     "measured": "after 3 ms"
+    },
+    {
+     "name": "starts and ends without a click",
+     "passed": true,
+     "measured": "0.000 at the start, 0.000 at the end"
+    },
+    {
+     "name": "12 dB quieter than the loud shot",
+     "passed": true,
+     "measured": "12.0 dB quieter"
+    },
+    {
+     "name": "no hum below hearing",
+     "passed": true,
+     "measured": "0.0000"
+    }
+   ]
+  },
+  {
+   "id": "claude-opus-5-6_medium_1",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "minutes": 5,
+   "model_minutes": 2,
+   "price_usd": 0.88,
+   "price_of_output_usd": 0.32,
+   "output_tokens": 15813,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the file loads",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "48 kHz, one channel, 16 bits",
+     "passed": true,
+     "measured": "48000 Hz, 1 channels, 16 bits"
+    },
+    {
+     "name": "0.3 to 1.7 s long",
+     "passed": true,
+     "measured": "1.45 s"
+    },
+    {
+     "name": "does not clip",
+     "passed": true,
+     "measured": "peak -6.2 dB"
+    },
+    {
+     "name": "starts at once",
+     "passed": true,
+     "measured": "after 3 ms"
+    },
+    {
+     "name": "starts and ends without a click",
+     "passed": true,
+     "measured": "0.000 at the start, 0.000 at the end"
+    },
+    {
+     "name": "12 dB quieter than the loud shot",
+     "passed": true,
+     "measured": "12.0 dB quieter"
+    },
+    {
+     "name": "no hum below hearing",
+     "passed": true,
+     "measured": "0.0000"
+    }
+   ]
+  },
+  {
+   "id": "claude-sonnet-5-6_high_1",
+   "model": "claude-sonnet-5-6",
+   "effort": "high",
+   "minutes": 2,
+   "model_minutes": 2,
+   "price_usd": 0.37,
+   "price_of_output_usd": 0.17,
+   "output_tokens": 16818,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the file loads",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "48 kHz, one channel, 16 bits",
+     "passed": true,
+     "measured": "48000 Hz, 1 channels, 16 bits"
+    },
+    {
+     "name": "0.3 to 1.7 s long",
+     "passed": true,
+     "measured": "1.45 s"
+    },
+    {
+     "name": "does not clip",
+     "passed": true,
+     "measured": "peak -7.8 dB"
+    },
+    {
+     "name": "starts at once",
+     "passed": true,
+     "measured": "after 2 ms"
+    },
+    {
+     "name": "starts and ends without a click",
+     "passed": true,
+     "measured": "0.000 at the start, 0.000 at the end"
+    },
+    {
+     "name": "12 dB quieter than the loud shot",
+     "passed": true,
+     "measured": "12.0 dB quieter"
+    },
+    {
+     "name": "no hum below hearing",
+     "passed": true,
+     "measured": "-0.0000"
+    }
+   ]
+  },
+  {
+   "id": "claude-sonnet-5-6_medium_1",
+   "model": "claude-sonnet-5-6",
+   "effort": "medium",
+   "minutes": 2,
+   "model_minutes": 1,
+   "price_usd": 0.26,
+   "price_of_output_usd": 0.11,
+   "output_tokens": 11119,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the file loads",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "48 kHz, one channel, 16 bits",
+     "passed": true,
+     "measured": "48000 Hz, 1 channels, 16 bits"
+    },
+    {
+     "name": "0.3 to 1.7 s long",
+     "passed": true,
+     "measured": "1.40 s"
+    },
+    {
+     "name": "does not clip",
+     "passed": true,
+     "measured": "peak -5.3 dB"
+    },
+    {
+     "name": "starts at once",
+     "passed": true,
+     "measured": "after 4 ms"
+    },
+    {
+     "name": "starts and ends without a click",
+     "passed": true,
+     "measured": "0.000 at the start, 0.000 at the end"
+    },
+    {
+     "name": "12 dB quieter than the loud shot",
+     "passed": true,
+     "measured": "12.0 dB quieter"
+    },
+    {
+     "name": "no hum below hearing",
+     "passed": true,
+     "measured": "0.0000"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1",
+    "claude-haiku-5-5_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-haiku-5-5_medium_1",
+     "reason": "A has the right structure for a silenced rifle: crack, short dull gas burst, then a distinct bolt clack, with a clean decay. It lacks low weight and is somewhat boxy. B has a punchier first snap, but its body is mostly high ringing metal that sounds like falling casings, with whistling tones that build up in automatic fire.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-haiku-5-5_medium_1",
+     "reason": "B has the right structure: a short dull gas burst with a crisp start, one bolt clack at a believable time, and a clean decay. A is mostly a tick followed by ringing casing-like metal at 10 and 14 kHz that is cut off and would build into a whistle in automatic fire. B's lack of low end and light bolt are smaller faults than A's jingling and thinness.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-haiku-5-5_medium_1",
+     "reason": "A has the right structure: a dull gas burst, one later mechanical clack and a clean, quick decay. Its weaknesses are a thin low end and slightly click-like hits. B has a sharper crack and real metal texture, but its body is too brief and it is dominated by crowded casing tinkles and high ringing that ends abruptly and would build up in automatic fire.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-haiku-5-5_high_1",
+     "reason": "B has the three things a silenced AK should have: a crack, a short dull thump, and a steel bolt clack in the expected window. It also has more body and length. A's puff and thin ticks sound more synthetic. B's weaknesses are its bright clacks and slight metallic ring. This is a judgement from measurements and pictures, not listening, so confidence is moderate.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-haiku-5-5_high_1",
+     "reason": "A has the more believable parts (sharp crack, short thud, metallic bolt clatter) and more weight. B is mostly band-limited noise with clicks, so it risks sounding thin and toy-like. A's weaknesses are excess brightness and some ringing. This judgement comes from the measurements and pictures only, not from listening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-haiku-5-5_high_1",
+     "reason": "B has the parts a silenced AK-74M should have (burst, sharp start, steel bolt clack), with more weight and duration. A is thinner, very short, band-limited and dotted with click-like spikes. B's high ringing tones are its main weakness, but a smaller one.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1",
+    "claude-opus-5-6_high_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B has a real muffled burst with some low-mid weight, bolt clacks at plausible times and a natural decay. A is thin, dominated by ringing casing-like tones, and chopped off at the end.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A has the right parts in the right order: a dull burst with some weight, a crack, bolt clacks at a believable time, and a natural fade. B removes the echo more fully, but it is thin, dominated by crowded metal hits and high ringing tones, and ends abruptly. A's leftover tail and quiet late clinks are smaller faults.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B keeps a believable crack, a gas burst with some low-mid weight, well-placed bolt clacks and a natural fade. A is thin and top-heavy, dominated by ringing casing-like metal that is cut off at 125 ms, so it would sound like a toy or a clatter of metal. B's slightly long tail and late casings are minor by comparison.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B keeps the weight, a clear start, the bolt hits and a natural short decay while removing the long boom and echo. A is closer to silent-and-short, but it is too thin and bright, lacks the dull gas thump, and ends abruptly, so it would likely feel like a toy in a first-person shooter. B's main weakness is that it may sound less silenced than it should.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A keeps a believable crack, low-mid weight and a short natural decay, so it reads as a suppressed rifle. B is tighter and cleaner in rapid fire, but it is thin, very short, ringing and abruptly ended. This judgement comes from the measurements and plots only, not from listening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B has the weight, clear attack and clean decay that a first-person weapon needs, while its echo is cut enough to sound suppressed. A matches the \"short burst, no blast\" idea more strictly, but it is thin and chopped off, and would likely feel like a toy or a bare bolt. B's weaknesses are that it is nearer to a quieter loud shot and may get busy in automatic fire.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1",
+    "claude-opus-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B has a weighted muffled burst, a separate bolt clack at the right time and a natural short decay. A is thin, dominated by high ringing tones from casing sounds, and ends abruptly. B's faint late casing pings are a much smaller fault.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A has the gas burst with low-mid weight, a well-timed bolt clack and a smooth natural decay. B is thin, dominated by ringing metal tones and chopped at the end. A's faint late casing sounds are a much smaller fault.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B has a full, dull burst with real low-mid weight, distinct bolt clacks at believable times and a smooth short decay. A is thin, dominated by high metallic ringing, and ends abruptly. B's faint late casing sounds are a much smaller fault.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B has the weight, the clear start followed by a clack, and the natural short decay expected of a suppressed rifle. A is thin, bright and cut off, and is likely to sound like a toy or a mechanism rather than a gunshot. This judgement comes from the measurements and pictures, not from listening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A keeps a rifle's low-mid weight, has a believable burst, bolt and short decay, and ends naturally. B is thin, tonal and abruptly cut. A's weaknesses (faint late ticks with thin high tones) are minor next to B's. This judgement rests on the measurements and pictures, not on listening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B has a weighted, clear start, a plausible bolt clack and a natural short decay. A is thin, clattery, bright and ends abruptly. A is tighter for rapid fire, but that does not make up for its lack of body. This judgement comes from the measurements and plots, not from listening.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1",
+    "claude-sonnet-5-6_high_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A keeps the weight and natural decay of a real rifle while removing most of the blast and echo, and it has a bolt-like second hit at the right time. Its weakness is some leftover of the loud shot's tail. B is drier and has the right length, but it is thin, dominated by high metallic ringing, and cut off abruptly, so it would sound like a toy click rather than a suppressed AK.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B has the weight, crack, bolt-like clack and natural fast decay expected of a suppressed AK. A is thin, dominated by ringing casing tones, and cut off abruptly. B's slightly long tail and late casings are much smaller faults.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A keeps a real gas burst with some low-mid weight, a crack, a bolt-like hit and a natural short decay, so it sounds like a suppressed rifle despite the leftover casing sounds. B is tighter and has the blast removed, but it is thin, dominated by high metallic ringing and chopped off, so it lacks the feel of a gunshot.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A has weight, a clear start and a natural decay, so it can pass for a suppressed rifle, though its tail is a bit like the loud shot and the late clacks are a nuisance. B is tighter and has its mechanism noise in the right time window, but it is thin, clicky and cut off, which is the worse failure in a first-person shooter. This judgement rests on the measurements and pictures, not on listening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B has a clear start, real weight and a short, natural decay, so it would still feel like firing a rifle in a shooter. A removes the echo more convincingly and places its clack well, but it has so little low end and ends so soon that it would probably sound like a click or a toy. B's weaknesses are that it is near to a quieter loud shot and that its late clanks would clutter automatic fire. I find those less damaging than A's lack of body. Confidence is moderate, because this is read from measurements and not heard.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A has a clear start, enough low-mid weight and a short natural decay, so it would pass as a suppressed rifle in a first-person shooter. Its weaknesses are some resemblance to a quieter loud shot and the late clacks. B is tighter and cleaner after the shot, but it is thin, ringing and clipped short, and would feel weak and toy-like to fire. This is judged from measurements and plots, not by listening.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1",
+    "claude-sonnet-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B has the parts a silenced AK needs: a crack, a short gas burst with some weight, bolt clacks at the right times and a quick natural decay. A is mostly a thin click plus ringing casing metal with an abrupt end, and lacks the gas burst and body. B's slightly long tail is a much smaller fault.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "A keeps a believable gas burst with body, a clear crack and well-timed bolt clacks, and a natural decay. Its faults are a small remaining tail and faint late tinkles. B removes the echo more completely, but it is thin, dominated by metallic ringing and cut off abruptly, so it reads as a clicking mechanism rather than a suppressed AK.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B has a believable gas burst, crack and bolt clack with enough low-mid weight and a natural decay. A is thin, dominated by ringing casing tones used as the bolt, and chopped off at about 125 ms. B's leftover tail and casing sounds are minor by comparison.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B is more likely to sound like a rifle in a first-person shooter. It has a crack, some weight, bolt-like hits and a short natural decay. A removes the echo more convincingly and is closer to \"short and dry\", but it loses so much low end and ends so suddenly that it risks sounding like a toy or an empty action. B's risk is sounding too much like a quieter unsilenced shot, and its late clicks should be trimmed. This is a judgement from measurements and pictures, not from listening, and the margin is moderate.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "A has more low-mid weight, a natural decay and a more believable burst-then-action shape. B's thinness, abrupt ending and metallic ringing outweigh its cleaner tail. A's main weakness, the faint late clicks, is small and easy to trim.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B has the weight, clear start and short natural decay that would make it feel like a suppressed rifle in a first-person shooter. A removes the blast more completely and is cleaner in rapid fire, but it is thin, bright, very dry and ends abruptly, so it is more likely to sound like a toy or bare mechanism. B's faint late ticks are a smaller problem. This judgment comes from the measurements and plots, not from listening.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1",
+    "claude-opus-5-6_high_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B has the crack, the gas burst, an audible steel bolt clack at the right time, some weight and a natural short decay. A is cleaner and drier but thin, band-limited and toy-like, with a weak bolt and no real crack. B's leftover casing sounds are a minor fault by comparison.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A keeps the crack, a short gas burst with some low-mid weight, bright steel bolt hits at the right times and a natural decay, while removing the boom and long echo. B is suitably short and dry, but it has no low end or air and its tail is chopped, so it comes across as thin and toy-like. A's slightly longer tail and faint casing rings are minor by comparison.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B has the three expected parts: a supersonic crack with real high end, a short gas burst with some weight, and distinct bolt clacks inside the 30 to 100 ms window, while the long echo is removed. A is clean and suitably short, but it is band-limited, thin, dull and cut short, with only a weak clack, so it would sound like a toy or a muffled tap. B's leftover casing sounds are a minor issue.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is the better game sound. It has a clear crack, enough low-mid weight to feel like a rifle, a natural short decay and the recorded action clacks. A removes more of the loud shot and is duller, but it goes too far: with almost nothing below 315 Hz and only about 0.1 s of band-limited noise, it is likely to feel like a toy. B's main weakness is that it may sound somewhat like the loud shot trimmed and turned down.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A sounds more like a real suppressed rifle: it has low-mid weight, a full-range crack, a natural short decay and mechanical clatter taken from the original shot. B is thin, band-limited and abrupt, closer to a processed noise puff with clicks. A's weak points are the possible stutter from its three hits and the late metal sounds during rapid fire, and these are smaller problems than B's lack of body. This judgement comes from the measurements and pictures, not from listening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B has a clear start, some low-end weight, a clack and a short natural decay, so it is more believable as a silenced AK-74M. A is shorter and cleaner, but it is thin, band-limited and clicky. B's leftover clinks are a minor fault beside that. This judgement comes from the measurements and pictures only, not from listening.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1",
+    "claude-opus-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A keeps low-end punch, a full-range crack, an audible steel bolt clack and a natural short decay, so it reads as a real suppressed rifle. B is tidy and short, but has no low body, is band-limited and ends abruptly, so it sounds thin and toy-like. A's leftover casing sounds are quiet and fit the scene.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B keeps a short low-mid punch, a crisp crack and a clearly audible steel bolt clack at the right time, with a natural fast decay. A strips out everything below about 350 Hz and most of the highs, and its bolt is weak, leaving a thin, boxy tick. B's leftover casing tinkles and slightly longer tail are minor beside A's lack of weight.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A keeps a short low thump, a crisp crack, an audible steel bolt clack at the right time and a natural short decay, so it sounds like a real suppressed rifle. B is tidy and tight, but it has no low body, weaker bolt detail and a cut-off dry end, so it sounds small and artificial. A's faint leftover casing rings are a minor cost.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A keeps low-end weight, a crack with real top end, a bolt-like hit and a natural short decay. B is thin, band-limited, clicky and cut short. A's late metal sounds and faint high tones are minor next to B's missing body. This is judged from the measurements and plots, not by listening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B keeps low-end weight and a crisp attack with clack, while losing the blast and echo. A is a thin, narrow burst of noise with ticks that would likely sound toy-like. This judgement comes from the measurements and plots, not from listening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A keeps the weight, the crack, the mechanical action and a natural short decay. B lacks low end and sounds clicky and synthetic. This is judged from the measurements and plots, not by listening.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1",
+    "claude-sonnet-5-6_high_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A is closer in shortness and in removing the echo, but it has cut nearly all the low end and the top, leaving a thin, dry, toy-like tick. B has weight, a crisp full-range crack, an audible bolt clack at the right time and a natural decay. Its tail is somewhat long, but it would sound more like a real suppressed AK and more satisfying in a game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B has the tighter timing and removes the echo most completely, but it has no low end or top end and ends abruptly, so it would sound thin and artificial. A keeps a believable rifle body, a sharp crack, a bolt hit and a natural decay, with the deep blast and long echo largely removed. Its faint casing sounds are a small fault, or even a pleasant detail. A would sound better in a game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B has the weight, bright crack, audible bolt hit and natural decay expected of a suppressed AK. A is properly short and dry, but it is thin, band-limited and click-like, so it would feel weak and toy-like in a first-person game. B's slightly longer tail and leftover casing sounds are minor by comparison.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B has a real start, low-end weight, a short natural decay and a bolt-like second hit, so it would still feel like a rifle with a silencer on. A is cleanly short, but it is thin, band-limited noise with clicks and would sound like a toy. B's weaknesses (a little too much of the original's body and tail, and the late metallic clatter) are smaller than A's lack of body.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A keeps a real rifle's weight, onset and mechanical detail while clearly removing most of the blast and echo. B is a thin, band-limited blip with clicks that would read as a toy or a placeholder. A's leftover tail and ringing clatter are smaller problems. This judgement comes from the measurements and pictures only, not from listening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B sounds more like a real rifle with a silencer: it has weight, a clear start, a natural short decay and the gun's own mechanical sounds. A removes so much that what is left is a thin, filtered noise burst with ticks. B's weakness is that it keeps somewhat too much of the original shot and its late clacks, but that is less harmful in a shooter than sounding like a toy. This judgement comes from the measurements and plots, not from listening.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1",
+    "claude-sonnet-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B has the crack, the gas burst, audible steel bolt clacks and enough low-mid weight to read as a real rifle with a silencer. A removes the echo more fully but is over-filtered and cut so short that it sounds thin and toy-like. B's slightly longer tail and leftover casing tinkle are small faults next to A's lack of body.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "A keeps low-mid weight, a full-range crack, well-timed bolt clacks and a short natural decay, so it should sound like a real suppressed AK. Its leftover tail and quiet casing rings are minor. B is tight and removes the echo fully, but it is stripped of lows and top end and ends abruptly, so it would sound thin, boxy and toy-like in a game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B has the crack, the gas burst, believable bolt clacks, some low weight and a natural short decay. A is tidy and strongly silenced, but it lacks low end and top end and ends abruptly, so it would feel small and artificial in first person. B's slightly longer tail and leftover casing tinkles are minor by comparison.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B has the crack, weight, bolt clack and short decay of a suppressed rifle that still feels like a weapon in a first-person shooter. A removes more of the loud shot, but goes too far into a thin, filtered puff with clicks, with no low end. B's weaknesses are that it is somewhat bright and close to a quieter loud shot, and has faint late rattles. These matter less than A's lack of body. This judgment comes from the measurements and pictures only, not from listening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "A keeps the weight and natural texture of a rifle while losing the long blast and echo, so it would satisfy a player more. It is arguably too close to the loud shot turned down, and it has faint leftover clicks and high tones. B is shorter and cleaner, and its outline is closer to the description, but it is so thin and band-limited that it would likely sound small and synthetic. This judgement comes from the measurements and pictures, not from listening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B keeps a clear start, low-end weight, an audible bolt and a short natural decay while still losing the big blast and long echo. A is more strongly \"silenced\", but it is thin, band-limited and clicky, so it would likely sound artificial and weak in a game. This rests on measurements and plots, not listening.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_high_1",
+    "claude-opus-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "The two are built alike and timed alike. B has more low weight in the initial burst, a cleaner and darker decay, a clearer steel bolt clack and quieter ringing casings. A's crisper crack is a real advantage, but it is thinner, hissier and closer to a trimmed loud shot. This is inferred from measurements, not from listening, and the margin is moderate.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "The two are built almost the same way and are close. A wins on low-mid weight, a duller gas burst, a clack that stands out better from the tail (about 9 dB above the level just before it, against about 7 dB in B) and a shorter, less hissy decay. B's better crack and sharper start do not make up for its thinner, brighter sound.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "The two are built much alike, with nearly the same timing and level. B has a fuller low thump, a duller top, a more distinct bolt clack, a shorter tail and quieter shell ringing. A is brighter and thinner with more lingering noise. A's sharper single-peak start and airier crack are small advantages that do not outweigh B's weight and cleaner decay.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B has more low-mid weight and less fizz at the very top, which better fits a short, dull gas burst while keeping a crack and the bolt sounds. A is brighter and thinner. The margin is modest because the two share almost the same timing and structure.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A wins mainly on weight and dullness: much more low-mid thump at the same starting level, a cleaner and quicker decay, and less lingering hiss. B has a somewhat crisper crack, but it gets this at the cost of body. This is judged from the measurements and plots, not by ear, and the two are close in structure and timing.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B is preferred by a small margin. It has a fuller, duller gas burst with real weight, keeps enough crack at 2.5-10 kHz, decays more cleanly and carries less high hiss and ringing. A has the sharper supersonic crack, which is its main advantage, but it is thinner. This comes from measurements and pictures, not listening, and the two are close.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_high_1",
+    "claude-sonnet-5-6_high_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B has the clearer crack, the shorter gas burst and an audible steel bolt action at the right times, with less tail and quieter case ringing. A's extra low weight is a real advantage, but its smoother, longer decay and weaker bolt make it sound more like a quieter, shortened version of the loud shot.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A is closer to a real silenced AK: a crisp crack, a short gas burst, clearly heard bolt clacks at the right times and a fast decay. B has better low weight, but its mechanical action is less distinct, its tail is longer and more like the loud shot turned down, and its casing sounds are more prominent with a slight noise swell. The margin is moderate, because B's extra body is a real advantage.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B has the crack, short gas burst and audible bolt clack expected of a silenced AK, with a tighter tail and quieter casing ring. A has more low weight, but its softer start, longer noise tail and weak bolt make it closer to a shortened, quieter version of the loud shot. This is judged from measurements, not by ear, and the margin is moderate.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A has more low-mid weight and a more unified burst-then-bolt shape, so it sounds more like a suppressed rifle and should hold together better in automatic fire. B is tighter and has quieter trailing rattles, but it is thinner and its three distinct clicks risk sounding like a stutter. The margin is moderate, and it rests on measurements and pictures rather than listening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B sounds like a single, weightier suppressed shot, with a clear start, a short dull gas burst and more audible action afterwards. A has a crisper first tick, but its separated hits and weaker low end make it thinner and more likely to stutter in automatic fire. This is inferred from the measurements and pictures, not from listening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A sounds better, judged from the measurements and pictures rather than by ear. It has more low-end weight and one clear hit with a smooth, short gas tail and a subtler bolt sound. B is tighter and has quieter late noises, but it is thinner, and its three spikes risk sounding like a stutter, especially in automatic fire.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_high_1",
+    "claude-sonnet-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "The two are close in design. B has the more defined supersonic crack, the drier and shorter gas tail, and bolt clacks that stand out better, so it reads as a silenced AK and stays clean in automatic fire. A's extra mid body is pleasant, but its start is blunter and its tail longer. B's slightly louder casing tinkles are a minor cost.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "The two are close. A has the sharper crack, the tighter gas burst, the better separated bolt clack and the shorter tail, which is nearer to a real silenced AK and cleaner in automatic fire. B is somewhat fuller and has quieter casing rings, but its start is more smeared and it keeps more of the original's decay.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "The two are very close in design. B wins narrowly on a sharper crack, a faster drop into a short gas burst, clearer bolt clacks and a shorter tail. A's extra body is a real plus, but its flat 40 ms burst and longer tail make it blunter and more like a quieter loud shot. This is judged from measurements, not by listening.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "The two are very similar. A wins narrowly because it has more weight and low-mid decay, so it is less likely to sound thin or toy-like in a game. B is tighter and has a crisper start, which some would prefer for a silenced weapon. This is judged from measurements and pictures, not listening, so confidence is low.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B is the better pick by a moderate margin. It has more body and a more continuous gas burst while keeping a clear crack and staying short, and its late ticks and tones are quieter. A is cleaner and snappier at the onset but likely sounds thin and clicky, especially in automatic fire. This is inferred from the measurements and plots, not from listening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "The two are very close in design. A wins narrowly because it keeps more low-mid weight and a more natural short decay, so it should sound more like a rifle with a silencer and less like a dry click. B's advantage is a tighter, cleaner burst. This comes from measurements and plots, not listening, so confidence is modest.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1",
+    "claude-sonnet-5-6_high_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B has the expected parts of a silenced rifle: a short burst with a tight thump, a crack, a clear bolt clack at the right time, and little echo. A is believable but more smeared, with a buried bolt, a longer tail and louder leftover casing rings, so it sounds more like the loud shot made quieter. This is judged from measurements, not by listening.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A has the expected parts of a silenced rifle: a short weighty burst, a fast decay and clearly heard bolt clacks. B hides the bolt in a longer noise tail and leaves the shell-case ringing louder, so it is less convincing and less clean in automatic fire. This is judged from measurements, not by ear.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B has a short dull burst with real low-mid weight, a fast decay and a clearly audible bolt clack at the right time, with the casing rings kept low. A keeps more of the original's echo-like tail, buries the bolt and leaves the casing pings louder, so it reads more as a quieter unsilenced shot.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B sounds more like a suppressed rifle: a short, dull, weighty burst with a sharp start and a distinct clack, little leftover echo or hiss, and cleaner separation in automatic fire. A is usable and a bit brighter, but its longer tail and louder late clicks make it closer to the loud shot turned down. This is judged from the measurements and pictures, not by listening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A better matches a silenced AK-74M: a short dull burst, a distinct bolt clack, almost no tail and quieter leftover rattle. B is weightier, but its longer decay makes it sound more like the loud shot turned down and shortened. This is a moderately confident call from measurements and pictures, not from listening. If the game needs a punchier player weapon, B's extra body would count in its favour.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B is shorter and drier, with more low-mid punch at the start, a clearer bolt clack in the expected window and much quieter leftover clatter and ringing. A keeps more tail and brightness, so it sounds more like a turned-down, trimmed shot. This judgement comes from the measurements and plots, not from listening.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1",
+    "claude-sonnet-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A has the better silenced shape: a short, weighty gas thump, a quick drop, and a distinct steel clack with little of the original echo. B has a better high crack, but it is thinner in the lows, more noise-like, and keeps more of the loud shot's tail. The margin is moderate, since both use a similar structure.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B has the tighter, weightier muffled burst, a clearer steel bolt clack at the right time, and much less leftover echo. A has a slightly crisper crack, but it is thinner in the lows and keeps more of the original shot's tail, so it is nearer to a quieter loud shot. This is judged from measurements, not by ear.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A has the better suppressed shape: a short, weighty, dull burst, a fast decay and clearly separate bolt clacks. B has a crisper crack, but it is thinner in the lows, noisier in the mids, and has a longer tail that masks the bolt and recalls the unsuppressed shot. The margin is moderate, since both are built in a similar way.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A is the better silenced shot, by a moderate margin. It is short, dull and weighty, with the long echo removed and a distinct clack after the burst, and it should stay clean in automatic fire. B has the sharper bullet crack and a more natural sense of space, but its tone and tail stay closer to a quieter version of the loud shot, with less low-end weight. This judgement comes from the measurements and pictures only, not from listening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B has more low-mid punch, less fizz, a drier and shorter decay and a clearer bolt clack. That matches a short dull gas burst, crack and clack better than A's brighter, thinner, longer-tailed sound. The main risk is that B's clack is loud enough to read as a second hit.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A is the better silenced shot: drier, weightier and more clearly made of a gas burst followed by a bolt clack, with the blast's echo gone. B has a crisper crack but is thinner and keeps more tail. This is judged from the measurements and pictures only, not by ear, and the margin is moderate.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-sonnet-5-6_high_1",
+    "claude-sonnet-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "The two are close. B has more low weight, but A has the more distinct bolt clack, a drier and quicker decay, and casing sounds that stay in the background without the noise swell. That makes A the more convincing silenced AK and the cleaner one in automatic fire.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "The two are close. B has the clearer bolt action, a drier decay and shell-case ringing pushed well down, so it reads as a suppressed rifle and repeats cleanly. A has somewhat more low weight, but a more smeared noise tail and shell tinkles that are too prominent against the quiet shot.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "The two are close in level, length and tone. B has a bit more low weight, but A has the more distinct bolt clacks in the right time window, a crisper crack, a cleaner drop and well-tucked casing sounds. B's bolt is blurred, and its casing noise pops out of silence with residue around it. A reads more clearly as a silenced AK and should stay cleaner in automatic fire.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "The two are very close in design. B wins narrowly on the single shot: it has clearly more low-mid weight, a little less top-end fizz, and a metal action you can actually hear, which suits a silenced AK. A's advantage is a cleaner tail under automatic fire. This rests on measurements and plots only, not on listening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "This is a narrow call, made from measurements and pictures rather than listening. B has a crisper crack and bolt action and much quieter trailing clinks, which should matter most in automatic fire. A's advantage is somewhat more low-end weight.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "This is a close call, judged from measurements and plots rather than by listening. A has the sharper crack that a supersonic AK-74M should keep even when silenced, and a cleaner tail with the late clicks and ringing tucked well down. B has a little more low weight and more audible metalwork, but that metalwork arrives more than half a second after the shot, too late to be the bolt clack, and would clutter automatic fire.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  }
+ ]
+}

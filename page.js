@@ -1,5 +1,5 @@
 // The results page: one test, or all of them together once there are several.
-import { SOURCES, duelOf, inWords, load, majority, names, setups } from "./data.js";
+import { SOURCES, agreed, duelOf, inWords, judgeModels, load, majority, modelNames, names, setups } from "./data.js";
 import { bars, dollars, minutes, percent, plot, slopes, unbeaten } from "./charts.js";
 import { Viewer, decode, drawSound, fades, make } from "./viewer.js";
 
@@ -13,6 +13,12 @@ const inPoints = (value) => `${Math.floor(value) || (value % 1 ? "" : 0)}${value
 const inText = (a) => (a.isOurs ? "our own work" : a.short);
 const list = (words) => (words.length < 2 ? words.join("") : `${words.slice(0, -1).join(", ")} and ${words.at(-1)}`);
 const capital = (text) => text.replace(/^./, (letter) => letter.toUpperCase());
+
+/** The agent that scored highest in a test, or all that share its first place. */
+function bestOf({ agents }, who) {
+	const top = Math.max(...agents.filter((a) => !a.isOurs).map((a) => a.score[who].share));
+	return agents.filter((a) => !a.isOurs && a.score[who].share === top);
+}
 
 /** A part of the page, with its link at the top. */
 function section(id, link, title, ...children) {
@@ -54,16 +60,16 @@ function shape(address) {
 }
 /** How one looks in a row: its picture, its sound's shape, or its checks. */
 function mark(t, a) {
-	if (t.views.some((v) => v.kind !== "sound" && v.kind !== "text")) return make("img", { src: `${t.folder}/${a.id}/mark.webp`, alt: "", loading: "lazy" });
 	const sound = t.views.find((v) => v.kind === "sound");
 	if (sound) return shape(`${t.folder}/${a.id}/${sound.name}.mp3`);
+	if (t.views.some((v) => v.kind !== "text")) return make("img", { src: `${t.folder}/${a.id}/mark.webp`, alt: "", loading: "lazy" });
 	return make("span", { className: "count" }, `${a.score.checks.points}`, make("small", {}, ` of ${a.score.checks.count} checks`));
 }
 
 function showTest() {
 	document.title = `${task.label} – Agent benchmark`;
 	const { agents, by, sources } = task;
-	const best = (who) => agents.filter((a) => !a.isOurs).toSorted((a, b) => b.score[who].share - a.score[who].share)[0];
+	const best = (who) => list(bestOf(task, who).map((a) => a.label));
 
 	// The stage: two results at once. The address holds what is on it, so that a comparison can be sent.
 	const asked = new URLSearchParams(location.search);
@@ -77,7 +83,7 @@ function showTest() {
 	};
 	if (stage.left === stage.right) stage.right = agents.find((a) => a.id !== stage.left).id;
 	const sideName = (id) => (id === "reference" ? (task.reference_label ?? "What to match") : by[id].label);
-	const winner = sources.length > 1 && sources[0] === "human" && best("human") !== best("judges") ? `A person liked ${best("human").label} best, AI judges ${best("judges").label}.` : sources[0] === "checks" ? `${best("checks").label} passed the most checks.` : `${sources.length > 1 && sources[0] === "human" ? "A person and AI judges" : sources[0] === "human" ? "A person" : "AI judges"} liked ${best(sources[0]).label} best.`;
+	const winner = sources.length > 1 && sources[0] === "human" && best("human") !== best("judges") ? `A person liked ${best("human")} best, AI judges ${best("judges")}.` : sources[0] === "checks" ? `${best("checks")} passed the most checks.` : `${sources.length > 1 && sources[0] === "human" ? "A person and AI judges" : sources[0] === "human" ? "A person" : "AI judges"} liked ${best(sources[0])} best.`;
 	const box = make("div", { tabIndex: 0, ariaLabel: "The two results" });
 	const viewer = new Viewer(box, (side, view) => (side === "reference" ? `${task.folder}/${view.reference}` : `${task.folder}/${side}/${view.name}.${{ sound: "mp3", video: "mp4", text: "txt" }[view.kind] ?? "webp"}`));
 	const left = make("div", { className: "side" }), right = make("div", { className: "side" }), verdict = make("p", { className: "verdict" }), row = make("div", { className: "row" });
@@ -145,7 +151,7 @@ function showTest() {
 	if (sources.includes("human") && sources.includes("judges")) {
 		const apart = agents.toSorted((a, b) => Math.abs(b.score.human.share - b.score.judges.share) - Math.abs(a.score.human.share - a.score.judges.share)).slice(0, 2);
 		const chart = make("div", { className: "chart" });
-		section("judges", "Judges", "The person and the AI judges", lead(`They differ most on ${list(apart.map((a) => `${inText(a)} (${percent(a.score.human.share)} against ${percent(a.score.judges.share)})`))}. The AI judges are Opus 5.6, which may like work of its own kind.`), make("div", { className: "ends" }, make("h3", {}, "Person"), make("h3", {}, "AI judges")), chart);
+		section("judges", "Judges", "The person and the AI judges", lead(`They differ most on ${list(apart.map((a) => `${inText(a)} (${percent(a.score.human.share)} against ${percent(a.score.judges.share)})`))}. ${judgeModels(task).length > 1 ? `The AI judges are ${list(judgeModels(task).map((m) => modelNames(m).model_label))}, as one alone may like work of its own kind. They agree with each other on ${agreed(task)} of ${task.pairs.length} pairs.` : `The AI judges are ${modelNames(judgeModels(task)[0]).model_label}, which may like work of its own kind.`}`), make("div", { className: "ends" }, make("h3", {}, "Person"), make("h3", {}, "AI judges")), chart);
 		drawn(() => slopes(chart, agents));
 	}
 
@@ -159,16 +165,16 @@ function showTest() {
 			if (r === c || !duel) return make("td");
 			const count = duel.judges.filter((j) => j.winner === r.id).length;
 			const is_apart = duel.human && duel.judges.length && duel.human !== majority(duel);
-			const button = make("button", { className: `${duel.human === r.id ? "won" : ""} ${is_apart ? "apart" : ""}`, ariaLabel: `${r.label} against ${c.label}: ${duel.human === r.id ? "" : "not "}picked by the person, by ${count} of ${duel.judges.length} AI judges${is_apart ? ", who do not agree with the person" : ""}`, onclick: () => put({ left: r.id, right: c.id }) }, ...duel.judges.map((_, i) => make("i", { className: i < count ? "on" : "" })));
+			const button = make("button", { className: `${duel.human === r.id ? "won" : ""} ${is_apart ? "apart" : ""}`, ariaLabel: `${r.label} against ${c.label}: ${duel.human === r.id ? "" : "not "}picked by the person, by ${count} of ${duel.judges.length} AI judges${is_apart ? ", who do not agree with the person" : ""}`, onclick: () => put({ left: r.id, right: c.id }) }, make("span", {}, ...duel.judges.map((j) => make("i", { className: j.winner === r.id ? "on" : "" }))));
 			Object.assign(button.dataset, { row: r.id, column: c.id });
 			return make("td", {}, button);
 		})))));
-		section("duels", "Who beat whom", "Who beat whom", lead(`Read a row: how that one did against each column. Pick a square to see the two and read why.${both.length ? ` The person and most AI judges agree on ${both.filter((p) => p.human === majority(p)).length} of ${both.length} pairs.` : ""}`), make("div", { className: "key squares" }, ...[...(both.length ? [["won", "The person picked it"]] : []), ["dot", "One AI judge picked it"], ...(both.length ? [["apart", "The person and the AI judges differ"]] : [])].map(([kind, text]) => make("span", {}, make("i", { className: kind }), text))), make("div", { className: "duels" }, make("div", { className: "scroll" }, table), words));
+		section("duels", "Who beat whom", "Who beat whom", lead(`Read a row: how that one did against each column. Pick a square to see the two and read why.${both.length ? ` The person and most AI judges agree on ${both.filter((p) => p.human === majority(p)).length} of ${both.length} pairs.` : ""}`), make("div", { className: "key squares" }, ...[...(both.length ? [["won", "The person picked it"]] : []), ["dot", judgeModels(task).length > 1 ? `One AI judge picked it, a row for ${list(judgeModels(task).map((m) => modelNames(m).name))}` : "One AI judge picked it"], ...(both.length ? [["apart", "The person and the AI judges differ"]] : [])].map(([kind, text]) => make("span", {}, make("i", { className: kind }), text))), make("div", { className: "duels" }, make("div", { className: "scroll" }, table), words));
 		return () => {
 			const { left: a, right: b } = stage, duel = duelOf(task, a, b);
 			for (const button of table.querySelectorAll("button")) button.ariaPressed = String(button.dataset.row === a && button.dataset.column === b);
 			if (!duel) return words.replaceChildren(make("p", {}, "Pick a square to read what the judges said."));
-			words.replaceChildren(make("h3", {}, `${capital(inText(by[a]))} against ${inText(by[b])}`), make("p", { className: "verdict" }, ...saying(duel)), ...duel.judges.map((j, i) => make("blockquote", {}, make("strong", {}, `Judge ${i + 1} picked ${j.winner === "same" ? "neither" : inText(by[j.winner])}`), make("p", {}, named(j)))), make("button", { className: "plain", textContent: "See them on the stage", onclick: () => document.querySelector("#stage").scrollIntoView() }));
+			words.replaceChildren(make("h3", {}, `${capital(inText(by[a]))} against ${inText(by[b])}`), make("p", { className: "verdict" }, ...saying(duel)), ...duel.judges.map((j, i) => make("blockquote", {}, make("strong", {}, `${modelNames(j.model).name} judge ${duel.judges.slice(0, i + 1).filter((o) => o.model === j.model).length} picked ${j.winner === "same" ? "neither" : inText(by[j.winner])}`), make("p", {}, named(j)))), make("button", { className: "plain", textContent: "See them on the stage", onclick: () => document.querySelector("#stage").scrollIntoView() }));
 		};
 	}
 	/** A judge's words with names in place of its A and B: "A" before a verb, or as "A's", is always the one shown first. */
@@ -187,7 +193,7 @@ function showTest() {
 		const show = (name) => {
 			const view = shown.find((v) => v.name === name);
 			wall.className = `wall ${view.kind}`;
-			const fill = (src) => (view.kind === "video" ? make("video", { src, muted: true, loop: true, playsInline: true, preload: "metadata", onpointerenter: (e) => e.target.play(), onpointerleave: (e) => e.target.pause() }) : make("img", { src, alt: "", loading: "lazy" }));
+			const fill = (src) => (view.kind === "video" ? make("video", { src, muted: true, loop: true, playsInline: true, preload: "metadata", onloadedmetadata: (e) => { e.target.currentTime = e.target.duration * 0.4; }, onpointerenter: (e) => e.target.play(), onpointerleave: (e) => e.target.pause() }) : make("img", { src, alt: "", loading: "lazy" }));
 			wall.replaceChildren(...[...agents.map((a) => [a.id, viewer.addressOf(a.id, view)]), ...(view.reference ? [["reference", `${task.folder}/${view.reference}`]] : [])].map(([id, src]) => make("button", { className: id === "reference" ? "photo" : "", onclick: () => put({ view, right: id }, true) }, fill(src), make("span", {}, sideName(id)))));
 		};
 		section("wall", "All of them", "All of them at once", lead("Pick one to put it on the stage."), choice("View", shown.map((v) => [v.name, v.label]), shown[0].name, show), wall);
@@ -198,17 +204,18 @@ function showTest() {
 }
 
 function showAll() {
-	const all = setups(tasks);
+	const who = Object.keys(SOURCES).find((who) => tasks.every((t) => t.sources.includes(who))); // One that every test has, so that their scores can be averaged.
+	const all = setups(tasks, who);
 	const best = all.toSorted((a, b) => b.score - a.score)[0];
 	page.append(make("section", { className: "stage all", id: "stage" }, make("h1", {}, `${inWords(all.length)} AI agents, ${inWords(tasks.length).toLowerCase()} hard tests`),
-		make("p", { className: "lead" }, make("strong", {}, `${best.label} did best over all of them, with ${percent(best.score)}.`), " Each works alone, with the same files and time. Pick a test to compare the work."),
+		make("p", { className: "lead" }, make("strong", {}, `${who === "judges" ? `AI judges liked ${best.label} best` : `${best.label} did best`} over all of them, with ${percent(best.score)}.`), " Each works alone, with the same files and time. Pick a test to compare the work."),
 		make("div", { className: "tests", style: `--columns: ${Math.ceil(tasks.length / Math.ceil(tasks.length / 4))}` }, ...tasks.map((t) => {
-			const first = t.agents.find((a) => !a.isOurs);
-			return make("a", { href: `?test=${encodeURIComponent(t.folder)}` }, mark(t, first), make("h2", {}, t.label), make("p", {}, `${first.short} did best`));
+			const firsts = bestOf(t, who);
+			return make("a", { href: `?test=${encodeURIComponent(t.folder)}` }, mark(t, firsts[0]), make("h2", {}, t.label), make("p", {}, `${list(firsts.map((a) => a.short))} did best`));
 		}))));
 	showWorth(tasks);
 	const cell = (share) => (share === undefined ? make("td", {}, "–") : make("td", { style: `--share: ${share}` }, percent(share)));
-	section("tests-table", "Every test", "Who is good at what", lead("Each agent's score in each test: by a person's votes, by AI judges where no person voted, or by checks where neither did."), make("div", { className: "scroll" }, make("table", { className: "scores" },
+	section("tests-table", "Every test", "Who is good at what", lead(`Each agent's score in each test, by ${{ human: "a person's votes", judges: "the AI judges", checks: "the checks passed" }[who]}.${who === "judges" ? " A person has not voted on every test yet; each test's own page shows the votes it has." : ""}`), make("div", { className: "scroll" }, make("table", { className: "scores" },
 		make("thead", {}, make("tr", {}, make("td"), make("th", { scope: "col" }, "All tests"), ...tasks.map((t) => make("th", { scope: "col" }, make("a", { href: `?test=${encodeURIComponent(t.folder)}` }, t.label))))),
 		make("tbody", {}, ...all.toSorted((a, b) => b.score - a.score).map((s) => make("tr", {}, make("th", { scope: "row" }, s.label), cell(s.score), ...tasks.map((t) => cell(s.by_test[t.folder]))))))));
 	showMethod(tasks);
@@ -241,7 +248,8 @@ function showWorth(some, pick) {
 			const line = found.filter((s) => s.model === model);
 			if (line.length < 2) return [];
 			const [low, high] = [line[0], line.at(-1)], gained = Math.round((high.score - low.score) * 100);
-			return make("p", { style: `--color: ${high.color}` }, make("strong", {}, `${high.model_label}, from ${low.effort} to ${high.effort} effort`), `${gained === 0 ? "The same score" : `${Math.abs(gained)} points ${gained > 0 ? "more" : "less"}`} for ${dollars(high.price_usd - low.price_usd)} and ${Math.round(high.minutes - low.minutes)} minutes more.`);
+			const longer = Math.round(high.minutes - low.minutes);
+			return make("p", { style: `--color: ${high.color}` }, make("strong", {}, `${high.model_label}, from ${low.effort} to ${high.effort} effort`), `${gained === 0 ? "The same score" : `${Math.abs(gained)} points ${gained > 0 ? "more" : "less"}`} for ${dollars(high.price_usd - low.price_usd)} more, in ${longer ? `${Math.abs(longer)} minute${Math.abs(longer) === 1 ? "" : "s"} ${longer > 0 ? "more" : "less"}` : "the same time"}.`);
 		}));
 		table.replaceChildren(make("thead", {}, make("tr", {}, ...["", "Score", "Price", "Minutes", "Thinking", "Tokens written"].map((h) => make("th", { scope: "col" }, h)))), make("tbody", {}, ...order.map((s) => make("tr", {}, make("th", { scope: "row" }, s.label), ...[percent(s.score), dollars(s.price_usd), Math.round(s.minutes), Math.round(s.model_minutes), s.output_tokens ? `${Math.round(s.output_tokens / 1000)}K` : "–"].map((v) => make("td", {}, String(v)))))));
 	};
@@ -258,10 +266,11 @@ function showMethod(some) {
 	section("method", "How it works", "How it works", make("dl", {}, ...[
 		["Everyone gets the same", `${one ? `${one.brief} ` : ""}No internet, no memory of earlier work, no help.${checks}`],
 		["Time has a limit", `${one ? `${one.limit_minutes} minutes` : "Each test has its own"}, and the agent is told so. What it has by then counts.`],
-		some.some((t) => t.sources[0] !== "checks") ? ["Comparisons are blind", "A person and three AI judges each see two results without names and pick the better one. The score is the share of comparisons won."] : ["A program decides", "The score is the share of its checks a result passed. Nobody votes on this test."],
+		some.some((t) => t.sources[0] !== "checks") ? ["Comparisons are blind", `A person and ${inWords(Math.max(...some.flatMap((t) => t.pairs.map((p) => p.judges.length)))).toLowerCase()} AI judges (${list([...new Set(some.flatMap(judgeModels))].map((m) => modelNames(m).model_label))}) each see two results without names and pick the better one. The score is the share of comparisons won.`] : ["A program decides", "The score is the share of its checks a result passed. Nobody votes on this test."],
 		["Effort is how hard it may think", "Each model can run at several efforts. At a higher one it thinks longer before it acts, and checks its work more."],
 		["Price is what the API would charge", "Every token of the run at the public list price. Judging is not in it. The runs themselves used a subscription."],
 		[repeats > 1 ? `${inWords(repeats)} runs each` : "One run each, so far", `A small difference can be luck.${votes ? ` One person made ${votes} choices.` : ""} Up to three agents ran at once on one computer, which slows their commands a little.`],
-		["“Our own work”", "What we made for our game before this test, with an AI and over many rounds. It shows how far one run gets."],
+		...(some.some((t) => t.by.ours) ? [["“Our own work”", "What we made for our game before this test, with an AI and over many rounds. It shows how far one run gets."]] : []),
+		...(one?.credits ? [["Sources", one.credits]] : []),
 	].map(([term, text]) => make("div", {}, make("dt", {}, term), make("dd", {}, text)))));
 }

@@ -1,0 +1,1604 @@
+{
+ "label": "Rifle reload",
+ "title": "{count} AI agents animated the same reload",
+ "about": "Each had to make a rifle's reload by writing its keys as text, timed to the game's sounds, in 90 minutes.",
+ "brief": "The rifle, its sounds' times, the game's guides and its tool to draw the animation.",
+ "limit_minutes": 90,
+ "credits": "The rifle is “AK-74M Animations (BLENDER)” by LokitoBlu, its mesh by @FJH, CC BY 4.0, moved here by each agent's own animation. The AI judges see 60 moments of each reload, not the video.",
+ "views": [
+  {
+   "name": "first",
+   "label": "As the player sees it",
+   "kind": "video",
+   "has_sound": true
+  },
+  {
+   "name": "third",
+   "label": "As others see it",
+   "kind": "video"
+  },
+  {
+   "name": "moments",
+   "label": "Twelve moments",
+   "kind": "picture"
+  }
+ ],
+ "contestants": [
+  {
+   "id": "ours",
+   "checks": [
+    {
+     "name": "the game reads the file",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "2.8333 s long",
+     "passed": true,
+     "measured": "2.8333 s"
+    },
+    {
+     "name": "starts and ends as the rifle is held",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "the arms reach what the hands hold",
+     "passed": true,
+     "measured": "101 mm past the arm's reach at worst"
+    },
+    {
+     "name": "the old magazine comes out with its sound, at 0.36 s",
+     "passed": true,
+     "measured": "at 0.47 s"
+    },
+    {
+     "name": "the old magazine is taken away",
+     "passed": true,
+     "measured": "49 cm at most"
+    },
+    {
+     "name": "the new magazine is in by its click, at 1.43 s",
+     "passed": true,
+     "measured": "at 1.42 s"
+    },
+    {
+     "name": "the bolt is pulled between its sounds, 1.89 and 2.13 s",
+     "passed": true,
+     "measured": "9 cm at 2.10 s"
+    },
+    {
+     "name": "the bolt is home again by 2.35 s",
+     "passed": true,
+     "measured": "0.0 cm open after it"
+    },
+    {
+     "name": "the left hand is on the magazine as it leaves and as it comes",
+     "passed": true,
+     "measured": "4 cm from it"
+    },
+    {
+     "name": "a hand pulls the bolt",
+     "passed": true,
+     "measured": "8 cm from it"
+    },
+    {
+     "name": "the rifle does not jump",
+     "passed": true,
+     "measured": "1.5 cm in a 60th of a second at most"
+    }
+   ]
+  },
+  {
+   "id": "claude-haiku-5-5_high_1",
+   "model": "claude-haiku-5-5",
+   "effort": "high",
+   "minutes": 9,
+   "model_minutes": 8,
+   "price_usd": 0.33,
+   "price_of_output_usd": 0.1,
+   "output_tokens": 100025,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the game reads the file",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "2.8333 s long",
+     "passed": true,
+     "measured": "2.8333 s"
+    },
+    {
+     "name": "starts and ends as the rifle is held",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "the arms reach what the hands hold",
+     "passed": true,
+     "measured": "64 mm past the arm's reach at worst"
+    },
+    {
+     "name": "the old magazine comes out with its sound, at 0.36 s",
+     "passed": true,
+     "measured": "at 0.38 s"
+    },
+    {
+     "name": "the old magazine is taken away",
+     "passed": true,
+     "measured": "24 cm at most"
+    },
+    {
+     "name": "the new magazine is in by its click, at 1.43 s",
+     "passed": true,
+     "measured": "at 1.43 s"
+    },
+    {
+     "name": "the bolt is pulled between its sounds, 1.89 and 2.13 s",
+     "passed": true,
+     "measured": "8 cm at 1.95 s"
+    },
+    {
+     "name": "the bolt is home again by 2.35 s",
+     "passed": true,
+     "measured": "0.0 cm open after it"
+    },
+    {
+     "name": "the left hand is on the magazine as it leaves and as it comes",
+     "passed": true,
+     "measured": "4 cm from it"
+    },
+    {
+     "name": "a hand pulls the bolt",
+     "passed": true,
+     "measured": "8 cm from it"
+    },
+    {
+     "name": "the rifle does not jump",
+     "passed": true,
+     "measured": "0.1 cm in a 60th of a second at most"
+    }
+   ]
+  },
+  {
+   "id": "claude-haiku-5-5_medium_1",
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "minutes": 7,
+   "model_minutes": 6,
+   "price_usd": 0.22,
+   "price_of_output_usd": 0.07,
+   "output_tokens": 81710,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the game reads the file",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "2.8333 s long",
+     "passed": true,
+     "measured": "2.8333 s"
+    },
+    {
+     "name": "starts and ends as the rifle is held",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "the arms reach what the hands hold",
+     "passed": true,
+     "measured": "0 mm past the arm's reach at worst"
+    },
+    {
+     "name": "the old magazine comes out with its sound, at 0.36 s",
+     "passed": true,
+     "measured": "at 0.47 s"
+    },
+    {
+     "name": "the old magazine is taken away",
+     "passed": true,
+     "measured": "21 cm at most"
+    },
+    {
+     "name": "the new magazine is in by its click, at 1.43 s",
+     "passed": true,
+     "measured": "at 1.42 s"
+    },
+    {
+     "name": "the bolt is pulled between its sounds, 1.89 and 2.13 s",
+     "passed": true,
+     "measured": "8 cm at 1.88 s"
+    },
+    {
+     "name": "the bolt is home again by 2.35 s",
+     "passed": true,
+     "measured": "0.0 cm open after it"
+    },
+    {
+     "name": "the left hand is on the magazine as it leaves and as it comes",
+     "passed": true,
+     "measured": "4 cm from it"
+    },
+    {
+     "name": "a hand pulls the bolt",
+     "passed": true,
+     "measured": "9 cm from it"
+    },
+    {
+     "name": "the rifle does not jump",
+     "passed": true,
+     "measured": "0.1 cm in a 60th of a second at most"
+    }
+   ]
+  },
+  {
+   "id": "claude-opus-5-6_high_1",
+   "model": "claude-opus-5-6",
+   "effort": "high",
+   "minutes": 36,
+   "model_minutes": 14,
+   "price_usd": 6.02,
+   "price_of_output_usd": 1.88,
+   "output_tokens": 86230,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the game reads the file",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "2.8333 s long",
+     "passed": true,
+     "measured": "2.8333 s"
+    },
+    {
+     "name": "starts and ends as the rifle is held",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "the arms reach what the hands hold",
+     "passed": true,
+     "measured": "14 mm past the arm's reach at worst"
+    },
+    {
+     "name": "the old magazine comes out with its sound, at 0.36 s",
+     "passed": true,
+     "measured": "at 0.42 s"
+    },
+    {
+     "name": "the old magazine is taken away",
+     "passed": true,
+     "measured": "43 cm at most"
+    },
+    {
+     "name": "the new magazine is in by its click, at 1.43 s",
+     "passed": true,
+     "measured": "at 1.42 s"
+    },
+    {
+     "name": "the bolt is pulled between its sounds, 1.89 and 2.13 s",
+     "passed": true,
+     "measured": "8 cm at 2.05 s"
+    },
+    {
+     "name": "the bolt is home again by 2.35 s",
+     "passed": true,
+     "measured": "0.0 cm open after it"
+    },
+    {
+     "name": "the left hand is on the magazine as it leaves and as it comes",
+     "passed": true,
+     "measured": "4 cm from it"
+    },
+    {
+     "name": "a hand pulls the bolt",
+     "passed": true,
+     "measured": "8 cm from it"
+    },
+    {
+     "name": "the rifle does not jump",
+     "passed": true,
+     "measured": "0.7 cm in a 60th of a second at most"
+    }
+   ]
+  },
+  {
+   "id": "claude-opus-5-6_medium_1",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "minutes": 37,
+   "model_minutes": 12,
+   "price_usd": 5.09,
+   "price_of_output_usd": 1.65,
+   "output_tokens": 78493,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the game reads the file",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "2.8333 s long",
+     "passed": true,
+     "measured": "2.8333 s"
+    },
+    {
+     "name": "starts and ends as the rifle is held",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "the arms reach what the hands hold",
+     "passed": true,
+     "measured": "0 mm past the arm's reach at worst"
+    },
+    {
+     "name": "the old magazine comes out with its sound, at 0.36 s",
+     "passed": true,
+     "measured": "at 0.40 s"
+    },
+    {
+     "name": "the old magazine is taken away",
+     "passed": true,
+     "measured": "49 cm at most"
+    },
+    {
+     "name": "the new magazine is in by its click, at 1.43 s",
+     "passed": true,
+     "measured": "at 1.42 s"
+    },
+    {
+     "name": "the bolt is pulled between its sounds, 1.89 and 2.13 s",
+     "passed": true,
+     "measured": "8 cm at 2.10 s"
+    },
+    {
+     "name": "the bolt is home again by 2.35 s",
+     "passed": true,
+     "measured": "0.0 cm open after it"
+    },
+    {
+     "name": "the left hand is on the magazine as it leaves and as it comes",
+     "passed": true,
+     "measured": "3 cm from it"
+    },
+    {
+     "name": "a hand pulls the bolt",
+     "passed": true,
+     "measured": "9 cm from it"
+    },
+    {
+     "name": "the rifle does not jump",
+     "passed": true,
+     "measured": "0.7 cm in a 60th of a second at most"
+    }
+   ]
+  },
+  {
+   "id": "claude-sonnet-5-6_high_1",
+   "model": "claude-sonnet-5-6",
+   "effort": "high",
+   "minutes": 56,
+   "model_minutes": 17,
+   "price_usd": 3.98,
+   "price_of_output_usd": 1.49,
+   "output_tokens": 135988,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the game reads the file",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "2.8333 s long",
+     "passed": true,
+     "measured": "2.8333 s"
+    },
+    {
+     "name": "starts and ends as the rifle is held",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "the arms reach what the hands hold",
+     "passed": true,
+     "measured": "0 mm past the arm's reach at worst"
+    },
+    {
+     "name": "the old magazine comes out with its sound, at 0.36 s",
+     "passed": true,
+     "measured": "at 0.40 s"
+    },
+    {
+     "name": "the old magazine is taken away",
+     "passed": true,
+     "measured": "36 cm at most"
+    },
+    {
+     "name": "the new magazine is in by its click, at 1.43 s",
+     "passed": true,
+     "measured": "at 1.43 s"
+    },
+    {
+     "name": "the bolt is pulled between its sounds, 1.89 and 2.13 s",
+     "passed": true,
+     "measured": "8 cm at 2.03 s"
+    },
+    {
+     "name": "the bolt is home again by 2.35 s",
+     "passed": true,
+     "measured": "0.0 cm open after it"
+    },
+    {
+     "name": "the left hand is on the magazine as it leaves and as it comes",
+     "passed": true,
+     "measured": "2 cm from it"
+    },
+    {
+     "name": "a hand pulls the bolt",
+     "passed": true,
+     "measured": "8 cm from it"
+    },
+    {
+     "name": "the rifle does not jump",
+     "passed": true,
+     "measured": "1.3 cm in a 60th of a second at most"
+    }
+   ]
+  },
+  {
+   "id": "claude-sonnet-5-6_medium_1",
+   "model": "claude-sonnet-5-6",
+   "effort": "medium",
+   "minutes": 14,
+   "model_minutes": 7,
+   "price_usd": 1.79,
+   "price_of_output_usd": 0.6,
+   "output_tokens": 56289,
+   "is_out_of_time": false,
+   "checks": [
+    {
+     "name": "the game reads the file",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "2.8333 s long",
+     "passed": true,
+     "measured": "2.8333 s"
+    },
+    {
+     "name": "starts and ends as the rifle is held",
+     "passed": true,
+     "measured": ""
+    },
+    {
+     "name": "the arms reach what the hands hold",
+     "passed": true,
+     "measured": "24 mm past the arm's reach at worst"
+    },
+    {
+     "name": "the old magazine comes out with its sound, at 0.36 s",
+     "passed": true,
+     "measured": "at 0.43 s"
+    },
+    {
+     "name": "the old magazine is taken away",
+     "passed": true,
+     "measured": "41 cm at most"
+    },
+    {
+     "name": "the new magazine is in by its click, at 1.43 s",
+     "passed": true,
+     "measured": "at 1.43 s"
+    },
+    {
+     "name": "the bolt is pulled between its sounds, 1.89 and 2.13 s",
+     "passed": true,
+     "measured": "9 cm at 2.12 s"
+    },
+    {
+     "name": "the bolt is home again by 2.35 s",
+     "passed": true,
+     "measured": "0.0 cm open after it"
+    },
+    {
+     "name": "the left hand is on the magazine as it leaves and as it comes",
+     "passed": true,
+     "measured": "6 cm from it"
+    },
+    {
+     "name": "a hand pulls the bolt",
+     "passed": true,
+     "measured": "9 cm from it"
+    },
+    {
+     "name": "the rifle does not jump",
+     "passed": true,
+     "measured": "1.6 cm in a 60th of a second at most"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": [
+    "ours",
+    "claude-haiku-5-5_high_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B shows a complete, readable AK reload with believable grips on the magazine and charging handle and a rifle that moves with weight. A hides nearly all of the action below the frame or behind the rifle, keeps the gun nearly still, and leaves stray finger pieces visible. B's flaws are minor by comparison.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "ours",
+     "reason": "A shows a clear, readable AK reload with believable grips, a visible rock out and in, a visible bolt pull and a rifle that moves with weight. B hides nearly all the action below the frame, keeps the rifle nearly static, and has a stiff thumb and fingers showing at the receiver.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B shows every step clearly in first person, with believable grips on the magazine and charging handle and a rifle that moves with the hands. A hides nearly the whole reload below the frame, shows stray fingers, and keeps the rifle stiff. B's flaws are minor by comparison.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B lets the player see and understand every step, with the rifle reacting to the hands. Its grip problems are noticeable but minor next to A, where the main part of the reload is out of view and the rifle is almost motionless.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "ours",
+     "reason": "A is clearly better. The player can see the magazine taken out, a new one rocked in and the charging handle worked, with the rifle moving to support each step. B keeps nearly all of this below the screen or behind the rifle, so it barely reads as a reload in first person. A's grip flaws are real but much less serious.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B shows the whole reload to the player: magazine out, new magazine in and the charging handle pulled, with a rifle that moves along with the hands. A hides nearly all of the magazine change below the screen and barely shows the handle pull, so it fails the main job of a first-person reload. B's flaws in finger contact and pose are real but much smaller.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "ours",
+    "claude-haiku-5-5_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "ours",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "ours",
+     "reason": "A shows a clear, complete and convincing AK reload, with the hands on the magazine and handle and a rifle that moves with the work. B hides most of the action, has fingers clipping visibly through the receiver, leaves the rifle unsupported and barely moves it.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B shows a complete, readable AK reload with believable contact on the magazine and handle and a rifle that moves with the hands. A hides the swap, does not show a readable charging pull, clips fingers through the receiver and leaves the rifle static and unsupported.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "ours",
+     "reason": "A shows a clear, readable AK reload with convincing magazine contact, a visible bolt pull and a rifle that moves with the work. B hides nearly all the action, keeps the rifle stiff, and has obvious fingers clipping through the receiver with the rifle left unsupported.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "ours",
+     "reason": "A shows the player each step of the reload: magazine out, new magazine in, charging handle pulled, return to ready, with the rifle moving along with the hands. B keeps nearly all of the action off screen or behind the gun, shows clipping fragments and hardly moves the rifle. A has grip weaknesses, but it is clearly the better first-person reload.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B shows every step of the reload clearly, with the hands following the magazine and a readable change to the charging handle, and the rifle moves with those actions. B's grips are imperfect. A hides almost everything below and behind a nearly static rifle, has bits of hand showing through it, and the player could not tell that a magazine was changed or the bolt charged.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "ours",
+     "reason": "A shows the player a readable AK reload: magazine out, new magazine in, then the charging handle, with the rifle moving along with the hands. It has visible grip weaknesses, especially at the charging handle. B hides nearly the whole action from the player, shows hand pieces through the receiver and barely moves the rifle, which is a much more serious failure in a first-person reload.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "ours",
+    "claude-opus-5-6_high_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "The magazine changes are close in quality, with B's a little clearer. The charging handle decides it: B turns the rifle so the player sees the hand hook the handle, the bolt open on a round and snap shut, while A hides this behind a bulky hand with an unclear grip. B's bent left arm is a real but smaller flaw.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "ours",
+     "reason": "The magazine change is about equal in both, with A's grip slightly tidier. The charging stroke decides it: A shows the handle being pulled, the bolt opening with a round visible, and the snap forward, with a weighty roll of the rifle. B hides that step almost entirely. A's bent left wrist is a smaller fault than B's unreadable charging stroke.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "The magazine changes are close in quality, so the charging handle decides it. B shows a hooked grip, a visible pull, the open bolt with a round, and the release, with a purposeful cant of the rifle. A hides that step behind a loosely posed hand that barely moves. B's bent left wrist and bulky forearm are smaller faults than that.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "The magazine changes are close, with B slightly smoother on the insertion. B is clearly better at the charging handle: the hooked hand, the visible pull and the open port make the step readable, while in A it looks like open fingers fumbling beside the rifle. B's foreground arm and possible clipping are smaller problems than a charge that hardly shows.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "ours",
+     "reason": "A is better mainly because both of its key actions read. The magazine is held more convincingly, and the right hand visibly takes the charging handle and pulls it back, with the action seen open. B's charging step looks like an open hand waving beside the rifle, and its magazine grip is flatter and stiffer. The two are otherwise very similar in timing and rifle movement.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B is better mainly because its charging handle step is clearly visible and reads as a real AK rack, with the bolt opening and the hand pulling well back. A's version is muddy and easy to miss. B also has slightly better magazine insertion and more rifle movement. The magazine change is otherwise close between the two.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "ours",
+    "claude-opus-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B shows the magazine change and the charging handle pull clearly, with convincing grips and a rifle that reacts to the hands. A hides its key actions, has a flat open hand on the charge and overlapping fingers at the magazine. B's flaws are minor by comparison.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "ours",
+     "reason": "A shows both the magazine change and the charging handle clearly, with more convincing grips and a rifle that moves with the work. B is calmer, but its hands overlap at the magazine, its charging hand is a stiff open paddle, and the bolt pull is hardly visible.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B shows both the magazine change and the charging handle clearly, with hands that really grip and a rifle that moves with the work. A hides the bolt pull, has flat, unconvincing fingers and lets the hands overlap at the magazine. B's bent left wrist and crowded hands are smaller faults.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B is better mainly because each step is clearer, above all the charging handle: the right hand hooks it, visibly pulls it back and releases it. A's right hand only hovers with open fingers. B also presents the magazine swap more openly and moves the rifle with more intent. Its flaws, the pinch grip and large forearm, matter less than A's missing-looking charge.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "ours",
+     "reason": "A shows all the steps clearly, especially the charging handle pull and the bolt opening, with hands that mostly hold what they move and a rifle that reacts to the handling. B's charging is a flat hand waving near the receiver, its magazine change is harder to see and its rifle is stiffer. A has flaws, but they are much less serious.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B is better mainly because the charging-handle pull is actually visible and gripped, with the rifle rolling to present it and the bolt opening. Its magazine swap is also framed more clearly, and the rifle moves with more weight. A's charging step looks like a flat hand waving beside a nearly motionless gun.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "ours",
+    "claude-sonnet-5-6_high_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B shows the magazine rocking and the bolt cycling much more clearly, with cleaner hand contact and a more natural rifle roll. A hides the charging action behind the hand, has hands and fingers intersecting, and swings the rifle awkwardly.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "ours",
+     "reason": "A is cleaner and more readable. Its magazine change has no obvious finger collisions, and its charging pull clearly shows the handle, open bolt and cartridge. B has more energy and a good magazine grip, but its splayed right hand, overlapping fingers, oversized rifle swing and hidden charging handle are faults a player would notice.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B shows the magazine rock and especially the charging handle stroke clearly, with the bolt opening and a round visible, and its hands are cleaner. A hides the charge behind the hand and has the left hand colliding with the right hand's fingers during the magazine change.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B shows the AK reload more clearly. The curved magazine can be seen rocking out and in, and the charging handle gets a visible pull, with the port opening and then closing. A has livelier rifle movement and a somewhat firmer magazine grip, but its charging step, a key part of the reload, barely reads and its magazine is often hidden or looks like a box. The margin is moderate.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "ours",
+     "reason": "A is better. Its hands are tidier, the right hand does not clutter or clash with the magazine work, and the charging-handle pull and release can actually be seen. B has a livelier rifle, but the splayed right hand, the finger overlaps and the oversized roll that hides the charging step outweigh that.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B is better mainly because the two key actions read clearly: the curved magazine rocking out and in, and a visible charging pull with the port opening and the handle snapping forward. Its right hand also looks more like it is holding the grip. A has livelier rifle movement, but it hides much of the charging stroke and has looser, splayed hands. The margin is moderate.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "ours",
+    "claude-sonnet-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B presents the magazine change and the charging handle much more clearly, with the bolt visibly opening and closing, a more convincing grip on the magazine and handle, and a rifle that reacts to the hands. A is complete but its hands are stiffer and overlap, and its charging step is muddled. B's bent left wrist and large forearm are smaller faults than these.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "ours",
+     "reason": "A has the more believable magazine grip and a much clearer charging action, with the bolt visibly opening and snapping shut while the hand follows through. Its rifle poses are also cleaner. B's swap is readable, but its hands collide, its grip is stiff and splayed, and its charging is cluttered and largely hidden.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B presents the reload more clearly, with a visible magazine well, a believable wrapped grip on the magazine, and a charging pull where the handle, open port and round can be seen. A's steps are correct, but its hands clamp and overlap, and its charging is mostly hidden. B's bent left wrist and large forearm are smaller faults than these.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B is better mainly for readability and cleaner hands. The magazine rock out and in can be followed, the left hand clearly supports the rifle while the right charges it, and the handle pull is visible. A's right-hand clutter, abrupt mid-reload swing and obscured charge are more noticeable to a player. The margin is moderate, since both are stiff and share a weak pinch grip on the magazine.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "ours",
+     "reason": "A is better mainly because its hands look like they are holding things: the fingers curl around the magazine and handguard, and the charge can be seen happening with the bolt opening. B's flat, spread fingers make the magazine look unheld, and its charging-handle pull is weak and partly hidden. A still has a loose right hand at the charging handle, but it has fewer obvious faults overall.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B is better mainly because its actions are easier to read. The magazine swap is less obstructed, and the charging handle pull is clearly visible, with the bolt opening and closing. A's right-hand clutter and muddy charging action would be more noticeable to a player. B still has stiff moments and an odd right-hand shape, so the margin is moderate.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1",
+    "claude-haiku-5-5_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-haiku-5-5_high_1",
+     "reason": "B keeps the firing hand on the grip during the magazine change and moves it only to work the handle, so the rifle stays supported and the sequence is believable. A releases the grip far too early, leaves the rifle floating, and pushes the right hand visibly through the receiver twice. B's stiff thumb and small clips are lesser faults.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-haiku-5-5_high_1",
+     "reason": "B has the better left-hand grip on the magazine and shows it slightly more. Its right hand abandons the rifle too early, leaves it floating, and clips through the receiver in plain view twice. A's faults, the stiff thumb and small clipping patches, are less serious, and its order of actions, rifle support and handle contact are more believable.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-haiku-5-5_high_1",
+     "reason": "B keeps the right hand on the grip during the magazine change and moves it to the handle only when needed, with smaller clipping and a rifle that responds to the actions. A leaves the rifle floating with no hand on it and pushes the right hand through the receiver in plain view twice. A's closer magazine grip does not make up for that.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-haiku-5-5_high_1",
+     "reason": "B is cleaner. Its right hand stays properly on the grip, it has far less hand passing through the rifle in the player's view, and its magazine swap is much clearer as other players see it. Its drawback is a first-person view that shows very little of the swap, but A shows little more of the magazine itself and adds noticeable clipping. The margin is moderate, since the timing, rifle motion and charging handle are nearly the same.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-haiku-5-5_high_1",
+     "reason": "A is better, though not by a wide margin. Its first-person view, which matters most to the player, is much cleaner and has a more convincing hand on the charging handle. B shows the magazine a bit better to other players, but its visible clipping through the receiver and odd right-hand placement would be noticed as broken. A's fault is that the magazine swap is mostly off screen, and B does not really show it in first person either.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-haiku-5-5_high_1",
+     "reason": "B is cleaner: the right hand stays put on the grip and the rifle is largely free of hands clipping through it. A shows a little more action, but that extra includes visible clipping through the receiver, which is worse than B's sparse view. The margin is modest, because both hide the magazine change from the player and have similar weight and timing.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1",
+    "claude-opus-5-6_high_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B shows every step clearly, with believable hand contact and a rifle that moves with weight. A hides the magazine change below the screen, shows stray fingers clipping through the rifle and barely moves the weapon.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A shows a complete, readable AK reload with convincing magazine handling and a rifle that moves with the work. B hides the magazine change below the screen, barely moves the rifle, and shows stray finger pieces at the receiver.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B shows every step clearly in first person, with the hand really holding the magazine, a visible rock out and in, a readable charging handle pull and a rifle that reacts with weight. A hides nearly the whole reload below the screen, leaves a floating thumb and clipping finger pieces, and keeps the rifle almost still.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is clearly better because the player can actually see and follow the magazine swap and the move to the charging handle, and the rifle moves with the hands. Its grips and charging pull are imperfect. A hides nearly the whole reload off screen and feels static, which is a far bigger failure in a first-person shooter.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A is better because the player can actually see the reload: the old magazine leaving, the new one rocking in, and the right hand going to the charging handle. Its hands and handle pull have real faults. B may be tidier in third person, but in first person, which matters most for this task, its steps are essentially invisible.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B shows the player a recognisable AK reload: magazine out, new magazine in, then a right-hand action at the charging handle, with a rifle that moves along with it. A hides nearly all of it below and behind the view with an almost static gun. B's hand poses have real faults, especially at the charging handle, but they are far less damaging than A's reload being unreadable.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1",
+    "claude-opus-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B shows every step clearly with a believable magazine hold and a rifle that responds to the hands. A hides nearly the whole magazine change off screen, leaving a floating thumb and a near-static rifle. B's loose right-hand grip and slight finger crowding are smaller faults than A's unreadable reload.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A shows the whole reload to the player, with a canted rifle, a visible magazine rock out and in, and a readable charging handle pull. Its hand flaws are noticeable but do not break the action. B has a tidier charging hand, but hides the magazine change below the view, keeps the rifle nearly static and shows stray fingertips at the receiver, so it hardly reads as a reload in first person.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B shows every step clearly to the player, with a real magazine grip, a readable rock out and in, a visible charging-handle pull and a rifle that moves with the work. A hides the magazine change below the screen, leaves stray finger tips visible and keeps the rifle nearly static. B's finger overlaps and loose right-hand grip are minor by comparison.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B shows the player the whole reload: the rifle cants, the old magazine comes out, a new one goes in and the right hand goes to the charging handle. A keeps the magazine swap almost entirely below the screen and barely moves the rifle, so the main action cannot be seen. B has real hand-pose problems, especially the flat fingers at the handle and the loose right hand, but it is still much more readable and has more weight.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A shows the player the key steps of an AK reload: the old magazine rocking out, the new one rocking in, and the right hand going to the charging handle, with the rifle tilting to support them. A's charging grip is weak, but B's main actions happen out of view, which is a much more serious failure in a first-person reload.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B shows the whole reload to the player, with a readable rock-out, a new magazine rocked in and a charging handle action, plus a rifle that moves with the hands. A may have fewer visible hand-pose problems, but mainly because its key actions are off screen or hidden. In a first-person shooter that is the bigger failure. B's open right hand at the handle is a real defect but does not outweigh this.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1",
+    "claude-sonnet-5-6_high_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A shows the whole reload clearly, with a believable magazine grip, a visible rock out and in, a visible charging pull and a rifle that moves with weight. Its loose right-hand fingers are a noticeable but smaller flaw. B hides nearly everything from the player, looks static and has fingers clipping through the receiver.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B shows every step clearly in first person, with believable grips on the magazine and handle and a rifle that moves with the work. A hides the magazine change off screen, keeps the rifle nearly static, and shows a stray thumb and fingers clipping through the gun. B's loose right-hand grip and slight finger overlap are much smaller problems.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A shows the whole AK reload clearly, with a convincing magazine grip, a visible rock out and in, a readable charging-handle pull and a rifle that moves with the hands. Its loose right-hand fingers are a noticeable but smaller fault. B is calmer but hides nearly all the action below the frame, keeps the rifle stiff and still has fingers clipping through the receiver.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A shows each step of an AK reload where the player can see it, with a rifle that moves along with the hands. It has real problems with finger posing and a muddy charging stroke. B may have fewer visible hand errors, but only because nearly everything happens off screen or behind the gun, which fails the main job of a first-person reload.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B shows every step to the player with visible magazine handling, a rifle that moves with the hands and a readable trip to the charging handle. It has real faults in the finger grips and the handle pull. A hides nearly the whole reload off screen and keeps the rifle stiff, so it fails the basic job of a first-person reload even though its third-person version is passable.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A shows the player the magazine coming out, a full one going in and the charging handle being worked, and the rifle moves with those actions. It has rough spots in finger posing and in the clarity of the handle pull. B's reload happens almost entirely off screen or behind the rifle in first person, which fails the main job of a first-person reload even though its third-person magazine change is reasonable.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1",
+    "claude-sonnet-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B shows a complete, readable AK reload with believable grips on the magazine and charging handle and a rifle that moves with the hands. A hides nearly the whole reload below the view, leaves stray fingers visible and barely moves the rifle.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "A shows the whole reload clearly, with the magazine held in the hand, rocked out and in, and a readable charging handle pull, with the rifle moving to suit each action. Its faults are minor finger posing and crowding. B hides the main action below the screen, keeps the rifle nearly still, and has fingers clipping at the receiver, so it barely reads as a reload to the player.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B shows every step clearly to the player, with hands that hold the magazine and handle and a rifle that moves with the work. A hides nearly the whole reload below the screen, leaves the rifle almost static and shows stray finger clipping. B's minor grip and speed flaws are far smaller than A's unreadable reload.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B shows the whole reload to the player: old magazine out, new one in, charging handle pulled and released, with a rifle that moves along with the hands. Its hand contact is imperfect, but A fails at the main job of a first-person reload because the magazine change is hidden below the screen and the rifle barely reacts. A has fewer visible errors largely because so little of it can be seen.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-haiku-5-5_high_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "A is much better for a first-person game because the player can actually see the magazine come out, the new one go in and the handle being pulled, with the rifle moving along with the hands. A has visible hand-pose flaws, but B fails the basic job of showing the reload to the player.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B is clearly better because the player can see and understand every step: magazine out, new magazine in, and the charging handle pulled and released, with a rifle that moves with the hands. B's finger poses and grips are imperfect. A has fewer visible errors mainly because it hides nearly the whole reload below the screen and behind the rifle, which is a much bigger failure in a first-person shooter.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1",
+    "claude-opus-5-6_high_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B shows every step clearly, with believable hand contact and a rifle that moves with the hands. A hides the reload off screen, keeps the rifle nearly static, and has obvious finger clipping and a floating right hand.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A shows a clear, readable AK reload with believable magazine handling and a rifle that moves with the action. B hides the key actions, leaves the rifle nearly still and unsupported, and has fingers visibly passing through the receiver.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B shows a complete, readable AK reload with believable hand contact and a rifle that reacts to the hands. A hides the magazine change, has fingers clipping through the rifle, leaves the rifle floating without a grip and barely moves it.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is clearly better. A player can follow every step: magazine out, new magazine in, rocked home, handle worked, and back to ready. The rifle also moves with those actions. B has imperfect grips and a soft charging stroke, but A hides almost the whole reload behind a nearly static rifle and shows hand parts clipping through it.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A shows the whole reload to the player: magazine out, hand down out of view, new magazine in, charging handle, return to the start pose. Its hand poses are imperfect, but B hides nearly every action behind or below the rifle, barely moves the weapon, and has hand parts showing through the receiver. For a first-person reload, A is clearly better.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B shows every step to the player: magazine out, new magazine in, then the charging handle, with a rifle that moves with the actions. A hides nearly the whole reload behind the gun, barely moves and has visible clipping. B's finger poses are imperfect, but it is clearly the more usable and readable reload.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1",
+    "claude-opus-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A shows a readable AK reload with a visible rock-out and rock-in, a believable magazine grip, a clear charging pull and a rifle that moves with the work. B hides the main action from the player, leaves the rifle unsupported, and has obvious fingers clipping through the receiver. A's hand flaws are minor by comparison.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B shows a clear, readable AK reload with a canted rifle, a visible magazine rock-out and rock-in, and a visible charging handle pull, and its rifle moves with the hands. A hides nearly all the action, keeps the rifle static, and has the right hand leaving the grip and its fingers clipping through the receiver. B's finger overlaps are minor by comparison.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A shows a clear, readable AK reload with believable magazine handling and a rifle that moves with the hands. B hides the main action, holds the rifle nearly static, leaves it unsupported and has obvious fingers clipping through the receiver.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A is clearly better. In the player's view it shows every step: magazine out, taken away, new one rocked in, handle pulled and released. B hides the whole magazine change behind the rifle, barely shows the charging, and has hand parts poking through the receiver. A's weak charging-hand pose and soft impacts are much smaller problems.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "B shows the whole reload to the player: old magazine out, new one rocked in, then the right hand going to the charging handle, with the rifle turning to support each step. A hides nearly all of it behind an almost motionless rifle and has hand parts clipping through the receiver. B's finger posing, especially on the charging handle, is weak, but it is clearly the better reload.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-opus-5-6_medium_1",
+     "reason": "A is clearly better because the player can see the magazine taken out, a new one brought in and seated, and the right hand going to the charging handle. Its charging-handle grip is poor, but B hides nearly the whole reload behind the rifle and also has hand parts clipping through it.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1",
+    "claude-sonnet-5-6_high_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B shows a clear, complete AK reload with believable contact on the magazine and handle and a rifle that moves with the work. A hides nearly every step, keeps the rifle static, and has obvious clipping and a floating rifle. B's loose right-hand grip is a small fault by comparison.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A shows a complete, readable AK reload with believable magazine handling, a visible charging handle pull and a rifle that moves with weight. Its faults are limited to a loose right hand and small clipping. B hides the key actions, keeps the rifle nearly static, and has obvious fingers passing through the receiver in first person.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B shows a complete, readable AK reload with believable magazine handling, a visible charging-handle pull and a rifle that moves with the work. A hides nearly everything, keeps the rifle static and has obvious hand clipping through the gun. B's loose right-hand fingers are minor by comparison.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B shows every step of the reload to the player, with the magazine visibly held and a rifle that moves with the hands. A hides almost everything, stays stiff and has hand parts poking through the receiver. B has grip and finger flaws, but it is clearly the more usable and convincing animation.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A shows the whole reload to the player: magazine out, new magazine in, handle worked, with a rifle that moves along with the hands. It has finger and grip faults, but B hides nearly every step off screen or behind the rifle, barely moves the weapon and shows clipping. For a first-person reload that is a far bigger failure.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B shows the whole reload clearly: the magazine comes out, goes away, a new one is seated, and the charging handle is worked, with the rifle moving along with the hands. It has visible hand and finger faults, but A hides nearly every action from the player, shows clipping and barely moves, so it does not work as a first-person reload.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1",
+    "claude-sonnet-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B shows a complete, readable AK reload with believable holds on the magazine and handle and a rifle that moves with the hands. A hides the magazine change, keeps the rifle nearly static, and has the right hand floating and clipping through the receiver.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "A shows a complete, readable AK reload with believable contact and a rifle that moves with the hands. B hides the main action, keeps the rifle nearly still, and has obvious fingers passing through the receiver. A's faults are minor by comparison.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B shows every step clearly, with hands that plausibly hold the magazine and work the handle, and a rifle that moves with the action. A hides the reload, leaves the rifle nearly static, and has the right hand floating and clipping through the receiver.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B shows every step of an AK reload where the player can read it, with the rifle moving in support of the hands. It has finger and grip faults, but A hides nearly the whole reload, barely moves the rifle and shows clipping through the receiver.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-haiku-5-5_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "A shows the whole reload to the player: magazine out, magazine in and charging handle, with a rifle that moves along with the hands. Its hand posing is rough, but B hides almost every step behind a nearly motionless rifle and also shows clipping. A is clearly the better reload.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B shows every step of the reload where the player can see it: magazine out, new magazine in, then the right hand at the charging handle, with the rifle moving to match. Its finger poses are imperfect. A hides nearly the whole action off-screen or behind the receiver, shows clipping and has little weight.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_high_1",
+    "claude-opus-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "The two are close in structure and timing. A keeps the hands apart, shows the magazine swap more clearly, and has a more convincing grip and rifle roll on the charging handle. B's hands collide during the magazine work, and its charging hand looks stiff and bent at the wrist.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B shows the magazine change and the charging handle more clearly, its hands hold the parts more believably without running into each other, and the rifle's roll gives it more weight. A's hands collide around the magazine and its charging stroke is hard to read.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "The two are close in structure and timing, but A has cleaner contacts. Its hands stay separate at the magazine, the grip on the magazine and handle is more convincing, and the rifle's roll presents the charging action better. B's overlapping hands at the magazine well and its flat-fingered, bent-wrist pull are flaws a player would notice.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "The two are nearly alike. A is slightly better because the magazine swap, the longest and most important part of the reload, is clearly visible and reads well, with a somewhat more natural left wrist and grip. B's small advantage in showing the charging handle does not make up for its low, partly hidden magazine handling.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is slightly better. Its magazine swap is easier to follow, with a visible forward tilt on removal and magazines clearly seen in the hand. Its rifle also stays in the reload pose through the charge before settling, which reads more like one continuous AK reload. A's grip on the magazine is a little tighter, but that does not make up for its weaker rock-out and flatter final third. The margin is small.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "A is modestly better. The two share timing, structure and the same weak charging handle action. A shows the magazine leaving and arriving more clearly, and its left hand looks more like it is actually holding the magazine. B's lower framing and flat-handed grip make the key part of the reload read worse.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_high_1",
+    "claude-sonnet-5-6_high_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B has cleaner, more believable hand contact on the magazine, grip and handguard, a more readable magazine rock, and a controlled rifle movement. A shows more of the right side when charging, but it suffers from colliding fingers, a loose right hand and an overly violent swing.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B has a more convincing magazine grip, a charging action that can clearly be seen and read as an AK's, and livelier, weightier rifle movement. Its loose right hand on the grip is a real flaw, and A is cleaner there, but A's charging is largely hidden and its handling is stiffer. Overall B is the better reload, by a moderate margin.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B has the cleaner hand contact: a more believable firing grip, no collision between the hands, a visible magazine rock and a quick, supported transition to the handguard before charging. A shows the charging side better and is more dynamic, but its open, floating right hand and overlapping fingers are in plain view for over a second, and its roll is excessive.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A is better on the two things that matter most here. Its left hand actually holds the magazine, where B's is mostly flat with a finger stretched into the receiver. Its charging handle pull is also far easier to see, because the rifle rolls to show it and the fingers curl on the handle. The rest of the two reloads is nearly the same.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "The two are close and share the same structure and weaknesses. B has more movement and weight in the rifle, but it comes with visible errors: the right hand looks open and not gripping during the whole magazine change, the left hand floats during the swing, and the rifle roll crowds the screen without showing the charging pull any better. A is plainer and stiffer, but it is cleaner, keeps the rifle better supported and framed, and has fewer things a player would notice as wrong.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A is better mainly because its hands actually hold the magazine and its charging-handle action can be seen and understood. B's extended fingers on the magazine and vague, mostly hidden right-hand action are more noticeable faults to a player. The third-person views are nearly the same and do not change the verdict.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_high_1",
+    "claude-sonnet-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B has the more believable magazine grip, cleaner wrists and arms, a visible supporting hand during the charge and a smoother return. A shows the handle pull more clearly, but its pinched magazine grip, the thumb colliding with the right hand and the awkward elbow are more noticeable faults. The margin is moderate.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B presents the magazine and the charging handle more clearly. A has the cleaner, more believable hands: a firmer magazine grip, straighter wrists, no collision between the hands, and the left hand supporting the rifle before the right lets go. B's thumb overlap, bent wrist and momentarily floating rifle are more noticeable faults than A's partly hidden handle. The margin is moderate.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "Both complete the reload with the right timing. B has the more convincing magazine grip, straighter wrists, a visible supporting hand while charging and a smoother flow between poses. A shows the handle slightly better, but its pinched grip, the thumb colliding with the trigger hand and the abrupt rifle swing are more noticeable faults.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "The two are very close and share most of the choreography. B wins narrowly because its magazine grip is more convincing, its left hand returns to the handguard without the loose moment A has, and it keeps the rifle up in view through the charging step before settling smoothly. A's slightly clearer view of the charging handle does not make up for these.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "The two are close through the magazine change, where A's grip is perhaps slightly tidier. B is clearly better at the charging handle: the player can see the handle, the fingers on it and the pull and release. In A this step looks like the right hand hovering over the rifle. That makes B the more readable and believable AK reload.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_high_1",
+     "winner": "claude-opus-5-6_high_1",
+     "reason": "B is better by a modest margin. The rifle stays supported and moves with the hands, the magazine is gripped more believably, and the return to the ready pose is smoother. A's main advantage is a clearer charging handle pull, which does not make up for the unsupported moment and looser magazine handling.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1",
+    "claude-sonnet-5-6_high_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "The magazine changes are of similar quality, with loose right-hand fingers in both. A is clearly better at the charging handle: it turns the rifle to show it, grips it convincingly and moves the rifle with weight. B's rack is mostly hidden and done with a flat hand that hardly holds the handle.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B presents both the magazine change and the charging far more clearly, with a believable grip on the magazine and fingers that really curl around the handle, and its rifle moves with the hands. A is calmer, but its charging is a stiff flat hand mostly hidden behind the rifle. B's loose right-hand grip is a visible flaw, but A has a similar one.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "Both do the magazine change properly and share the loose right hand at the grip. A shows the magazine more clearly and turns the rifle so the player sees a hand really working the charging handle, with more weight in the rifle. B's charging is mostly hidden and done with a flat, unconvincing hand. A's fast roll and small clipping cost less than that.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A is better mainly because its charging-handle step is visible and reads properly: the rifle rolls to show the handle and the right hand closes on it. In B that step is nearly lost, with an open hand that holds nothing. A also grips the magazine more convincingly and moves the rifle with more weight. B's slightly smoother magazine drop does not make up for these problems.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B is better. Its magazine exchange is easier to follow, and its charging stroke can actually be seen, with fingers curled on the handle and the rifle turned to show it. The rifle also has more weight and reaction. A is calmer and has less camera crowding, but its right hand does not convincingly grip the handle, and the last third reads as almost nothing happening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A is better because both of its key contacts are more believable. The magazine is actually gripped, and the charging handle is visibly hooked, pulled and released, with the rifle turning to show it. B's magazine change is acceptable, but its charging step is hard to see and the right hand does not appear to hold the handle, which a player would notice. A has some busy transitions and minor finger issues, but these are smaller problems.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1",
+    "claude-sonnet-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B presents both the magazine change and the charging handle clearly, with more convincing grips and a rifle that moves with purpose. A is cleaner in its small motions, but it hides the charge, uses a flat open hand on the handle and crowds the two hands together at the magazine. B's fast roll and flared elbow are smaller faults.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "A presents both key actions more readably, with a clear magazine path and a rifle roll that exposes the charging handle and moves with the pull. B is smooth and has a calmer arm in third person, but its hands collide around the magazine and its charging pull is largely hidden and weakly gripped.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B shows the magazine change and the charging handle clearly, with more believable grips and a rifle that moves with the work. A hides the key actions and has more hand overlap and a stiff charging hand. B's flaws are smaller and brief.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B is better on what a player most needs to read: the magazine leaving, the new one arriving and rocking in, and especially a visible charging handle pull with fingers on the handle. Its rifle also moves with more weight. A is cleaner in the handover around 1.6–1.7 s, where B has its worst flaw. A's static magazine phase and vague, barely visible charging action count for more against it. The margin is moderate.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-opus-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "A is better by a moderate margin. Its magazine removal and charging-handle pull are easier to see and read as an AK reload, its right fingers engage the handle more convincingly, and the rifle responds more to the hands. B is clean but flatter, and its charge looks weak.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "B reads more clearly as an AK reload. The magazine rocks out and in, the charging handle pull is visible, and the rifle moves with more weight. Its open left hand around 1.65 s is a real flaw, but it is brief. A's weak charge and static rifle hurt it more.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-sonnet-5-6_high_1",
+    "claude-sonnet-5-6_medium_1"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B has the firmer magazine grip, a charging pull that is clearly shown and really held, and a rifle that moves with weight. A is clean and restrained, but its handle pull is hard to read and looks barely gripped, and the rifle is stiffer. B's fast roll and wide right-hand return are smaller faults than these.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_medium_1",
+     "reason": "A has the firmer magazine grip and more energy, but its rifle swings too far and the charging action is hidden behind the hand. B keeps the magazine rock and the handle pull readable, with a steadier rifle and a more believable right hand on the handle. Its flaws are smaller, so it is moderately better.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B holds the magazine more solidly, shows the charging handle action from a readable angle with a hand that really seems to grip it, and gives the rifle more weight and reaction. A is clean and restrained, but its stiff fingers and unconvincing, poorly visible handle pull make it weaker. B's flaws are brief and less noticeable.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B is better mainly because the left hand visibly grips the magazine and the rifle reacts to what the hands do, giving it more weight and a clearer seating and charging beat. B has its own blemishes, namely the open hand in transit and the rifle crowding the camera during the charge, but these matter less than A's loose magazine hold and stiffer rifle.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1",
+     "second": "claude-sonnet-5-6_medium_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "A wins mainly on contact and readability. Its left hand actually grips the magazine, its right hand hooks the charging handle, and the charge is staged high and side-on so the player can see it. B follows almost the same sequence and timing, but its flat fingers make the magazine look loosely balanced, and its charge is low, cramped and harder to read.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1",
+     "second": "claude-sonnet-5-6_high_1",
+     "winner": "claude-sonnet-5-6_high_1",
+     "reason": "B wins mainly on the more believable grip on the magazine and the livelier, weightier handling of the rifle, including a clear roll for charging. A shows the handle's travel slightly better and removes the old magazine more smoothly, but its loose-looking fingers and stiffer rifle are more noticeable. The margin is moderate.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  }
+ ]
+}
