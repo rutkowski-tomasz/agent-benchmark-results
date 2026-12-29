@@ -9,7 +9,8 @@ export function make(tag, properties = {}, ...children) {
 
 const FRAMES = 72;
 const IN_FRONT = 8; // The frame from the front left.
-const SAYS = { turn: "Drag to turn both. Click to zoom.", cutout: "Click to zoom both.", picture: "Click to zoom both." };
+const CLICK = matchMedia("(hover: none)").matches ? "Tap" : "Click";
+export const SAYS = { turn: `Drag to turn both. ${CLICK} to zoom.`, cutout: `${CLICK} to zoom both.`, picture: `${CLICK} to zoom both.` };
 const CAN_LIE_OVER = ["turn", "cutout", "picture", "video"];
 const seconds = (time) => `${time.toFixed(1)} s`;
 
@@ -82,7 +83,7 @@ export function drawSound(canvas, buffer, { time = -1, whole = buffer.duration, 
 		let most = 0;
 		for (let i = from; i < Math.min(from + per, samples.length); i++) most = Math.max(most, Math.abs(samples[i]));
 		const tall = Math.max(2, (most / peak) * height * 0.92);
-		pen.fillStyle = (x / width) * whole <= time ? "#ffc58a" : is_heard ? "#e9e7e2" : "#85837d";
+		pen.fillStyle = is_heard && (x / width) * whole <= time ? "#ffc58a" : is_heard ? "#e9e7e2" : "#85837d";
 		if (from < samples.length) pen.fillRect(x, (height - tall) / 2, 3, tall);
 	}
 }

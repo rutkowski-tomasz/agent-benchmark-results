@@ -8,7 +8,8 @@ const tasks = await Promise.all(names.map(load));
 const wanted = new URLSearchParams(location.search).get("test");
 const task = tasks.length === 1 ? tasks[0] : tasks.find((t) => t.folder === wanted);
 const is_narrow = matchMedia("(max-width: 760px)").matches; // There the two stand one above the other.
-const isPoint = (value) => Number.isInteger(value);
+/** Comparisons won, one that both won as a half. */
+const inPoints = (value) => `${Math.floor(value) || (value % 1 ? "" : 0)}${value % 1 ? "½" : ""}`;
 const inText = (a) => (a.isOurs ? "our own work" : a.short);
 const list = (words) => (words.length < 2 ? words.join("") : `${words.slice(0, -1).join(", ")} and ${words.at(-1)}`);
 const capital = (text) => text.replace(/^./, (letter) => letter.toUpperCase());
@@ -40,6 +41,10 @@ document.querySelector("[aria-current]")?.scrollIntoView({ block: "nearest", inl
 fades(document.querySelector("#tests"), document.querySelector("#sections"));
 if (task) showTest();
 else showAll();
+document.querySelector("main").style.setProperty("--top", `${document.querySelector(".top").offsetHeight}px`);
+const links = [...document.querySelectorAll("#sections a")];
+const watcher = new IntersectionObserver((seen) => { for (const { target, isIntersecting } of seen) links.find((a) => a.hash === `#${target.id}`)?.classList.toggle("here", isIntersecting); }, { rootMargin: "-40% 0px -59% 0px" }); // What crosses a line in the window's upper half.
+for (const part of page.children) watcher.observe(part);
 if (location.hash.length > 1) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 
 function shape(address) {
@@ -81,13 +86,13 @@ function showTest() {
 	const over = choice("How to compare", [["", "Side by side"], ["over", "One over the other"]], stage.is_over ? "over" : "", (value) => put({ is_over: Boolean(value) }));
 	page.append(make("section", { className: "stage", id: "stage" },
 		make("h1", {}, task.title), make("p", { className: "lead" }, make("strong", {}, winner), ` ${task.about}`),
-		make("div", { className: "tools" }, views, over), box, make("div", { className: "sides" }, left, verdict, right), make("p", { className: "order" }, `Best first, by ${{ human: "the person's votes", judges: "the AI judges", checks: "the checks passed" }[sources[0]]}`), row));
+		make("div", { className: "tools" }, views, over), make("div", { className: "floor" }, box, make("div", { className: "sides" }, left, verdict, right)), make("p", { className: "order" }, `Best first, by ${{ human: "the person's votes", judges: "the AI judges", checks: "the checks passed" }[sources[0]]}${sources[0] === "checks" ? "" : ". 5/6: won 5 of its 6 comparisons"}`), row));
 	fades(row);
 
 	function facts(id) {
-		if (id === "reference") return ["This is what every agent had to match."];
+		if (id === "reference") return [task.reference_about ?? "This is what every agent had to match."];
 		const a = by[id];
-		const said = sources.map((who) => { const { points, count, share } = a.score[who]; return who === "checks" ? `passed ${points} of ${count} checks` : `${isPoint(points) ? `${points} of ${count}` : percent(share)} by ${who === "human" ? "the person" : "AI judges"}`; });
+		const said = sources.map((who) => { const { points, count } = a.score[who]; return who === "checks" ? `passed ${points} of ${count} checks` : `${inPoints(points)} of ${count} by ${who === "human" ? "the person" : "AI judges"}`; });
 		return [a.isOurs ? "Made by us before, over many rounds" : `${dollars(a.price_usd)}, ${a.minutes} minutes${a.is_out_of_time ? ", stopped by the time limit" : ""}`, `${sources[0] === "checks" ? "" : "Won "}${said.join(", ")}`.replace(/^passed/, "Passed")];
 	}
 	/** Puts something else on the stage. One already on the other side changes places with it. */
@@ -99,6 +104,7 @@ function showTest() {
 		for (const button of views.children) button.ariaPressed = String(button.value === stage.view.name);
 		over.hidden = !["turn", "cutout", "picture", "video"].includes(stage.view.kind) || [stage.left, stage.right].includes("reference");
 		const { left: a, right: b } = stage;
+		page.querySelector("#stage").classList.toggle("laid", ["turn", "cutout"].includes(stage.view.kind) && a !== "reference" && b !== "reference"); // The names lie on the dark floor.
 		const duel = duelOf(task, a, b);
 		for (const [where, id] of [[left, a], [right, b]]) {
 			const side = where === left ? "left" : "right";
@@ -108,7 +114,7 @@ function showTest() {
 			where.replaceChildren(select, ...facts(id).map((text) => make("p", {}, text)));
 			where.classList.toggle("picked", duel?.human === id);
 		}
-		verdict.replaceChildren(...(duel ? saying(duel) : []));
+		verdict.replaceChildren(...(duel ? saying(duel) : []), ...(duel?.judges.length ? [make("a", { href: "#duels" }, "Read why")] : []));
 		for (const tile of row.children) for (const button of tile.querySelectorAll("button")) button.ariaPressed = String(stage[button.value] === tile.dataset.id);
 		viewer.show(stage.view, [a, b], stage.is_over && !over.hidden).then(() => { for (const [i, pane] of box.querySelectorAll(".pane").entries()) pane.classList.toggle("picked", duel?.human === [a, b][i]); });
 		const address = new URLSearchParams({ ...(tasks.length > 1 ? { test: task.folder } : {}), left: a, right: b, view: stage.view.name, ...(stage.is_over ? { over: "" } : {}) });
@@ -126,7 +132,7 @@ function showTest() {
 		return said;
 	}
 	const tile = (id, picture) => {
-		const made = make("div", { className: "tile" }, picture, make("span", { className: "name" }, ...(id === "reference" ? [sideName(id)] : [make("b", {}, `${by[id].place}`), by[id].short])), make("span", { className: "marks" }, id === "reference" ? "What to match" : sources.map((who) => `${{ human: "Person", judges: "AI", checks: "Checks" }[who]} ${percent(by[id].score[who].share)}`).join(", ")), make("span", { className: "where" }, ...["left", "right"].map((side) => make("button", { value: side, textContent: is_narrow ? { left: "Top", right: "Bottom" }[side] : capital(side), ariaLabel: `Put ${sideName(id)} on the ${side}`, onclick: () => put({ [side]: id }) }))));
+		const made = make("div", { className: "tile" }, picture, make("span", { className: "name" }, ...(id === "reference" ? [sideName(id)] : [make("b", {}, `${by[id].place}`), by[id].short])), make("span", { className: "marks" }, id === "reference" ? (task.reference_about ? "\u00a0" : "What to match") : sources.map((who) => `${{ human: "Person", judges: "AI", checks: "Checks" }[who]} ${inPoints(by[id].score[who].points)}/${by[id].score[who].count}`).join(", ")), make("span", { className: "where" }, ...["left", "right"].map((side) => make("button", { value: side, textContent: is_narrow ? { left: "Top", right: "Bottom" }[side] : capital(side), ariaLabel: `Put ${sideName(id)} on the ${side}`, onclick: () => put({ [side]: id }) }))));
 		made.dataset.id = id;
 		return made;
 	};
@@ -152,11 +158,12 @@ function showTest() {
 			const duel = duelOf(task, r.id, c.id);
 			if (r === c || !duel) return make("td");
 			const count = duel.judges.filter((j) => j.winner === r.id).length;
-			const button = make("button", { className: duel.human === r.id ? "won" : "", ariaLabel: `${r.label} against ${c.label}: ${duel.human === r.id ? "" : "not "}picked by the person, by ${count} of ${duel.judges.length} AI judges`, onclick: () => put({ left: r.id, right: c.id }) }, ...duel.judges.map((_, i) => make("i", { className: i < count ? "on" : "" })));
+			const is_apart = duel.human && duel.judges.length && duel.human !== majority(duel);
+			const button = make("button", { className: `${duel.human === r.id ? "won" : ""} ${is_apart ? "apart" : ""}`, ariaLabel: `${r.label} against ${c.label}: ${duel.human === r.id ? "" : "not "}picked by the person, by ${count} of ${duel.judges.length} AI judges${is_apart ? ", who do not agree with the person" : ""}`, onclick: () => put({ left: r.id, right: c.id }) }, ...duel.judges.map((_, i) => make("i", { className: i < count ? "on" : "" })));
 			Object.assign(button.dataset, { row: r.id, column: c.id });
 			return make("td", {}, button);
 		})))));
-		section("duels", "Who beat whom", "Who beat whom", lead(`Read a row. ${both.length ? "Warm: the person picked it over the one in the column. " : ""}Each full dot: an AI judge who did.${both.length ? ` They agree on ${both.filter((p) => p.human === majority(p)).length} of ${both.length} pairs.` : ""} Pick a square to see the two and read why.`), make("div", { className: "duels" }, make("div", { className: "scroll" }, table), words));
+		section("duels", "Who beat whom", "Who beat whom", lead(`Read a row: how that one did against each column. Pick a square to see the two and read why.${both.length ? ` The person and most AI judges agree on ${both.filter((p) => p.human === majority(p)).length} of ${both.length} pairs.` : ""}`), make("div", { className: "key squares" }, ...[...(both.length ? [["won", "The person picked it"]] : []), ["dot", "One AI judge picked it"], ...(both.length ? [["apart", "The person and the AI judges differ"]] : [])].map(([kind, text]) => make("span", {}, make("i", { className: kind }), text))), make("div", { className: "duels" }, make("div", { className: "scroll" }, table), words));
 		return () => {
 			const { left: a, right: b } = stage, duel = duelOf(task, a, b);
 			for (const button of table.querySelectorAll("button")) button.ariaPressed = String(button.dataset.row === a && button.dataset.column === b);
@@ -214,7 +221,7 @@ function showWorth(some, pick) {
 	const figure = (title, text, chart) => make("figure", {}, make("h3", {}, title), make("p", {}, text), chart);
 	const each = some.length > 1 ? " of a test, on average" : "";
 	const made = section("price", "Price and time", "", words,
-		make("div", { className: "charts" }, figure("Score and price", `At the API's list price${each}. Full dot: the highest effort.`, price), figure("Score and time", `Minutes${each}. Full dot: the highest effort.`, time)),
+		make("div", { className: "charts" }, figure("Score and price", `At the API's price${each}. Full dot: highest effort. Pale band: nothing cheaper is better.`, price), figure("Score and time", `Minutes${each}. Full dot: highest effort. Pale band: nothing quicker is better.`, time)),
 		make("div", { className: "charts" }, figure("Where the money went", "Writing costs five times more a word than reading, but an agent reads its own work again at every step.", price_bars), figure("Where the time went", "It thinks and writes, then waits while a command it started runs, such as drawing a picture.", time_bars)), effort,
 		make("details", {}, make("summary", {}, "All the numbers"), make("div", { className: "scroll" }, table)));
 	const draw = (who) => {
@@ -223,10 +230,10 @@ function showWorth(some, pick) {
 		const how = who === "checks" ? "" : some.length === 1 ? ` Each score is ${some[0].agents[0].score[who].count} comparisons of one run, so a small gap can be luck.` : " A small gap can be luck.";
 		words.textContent = `${best === dearest ? `${best.label} got ${percent(best.score)}.` : `${dearest.label} cost ${dollars(dearest.price_usd)} and got ${percent(dearest.score)}, ${best.label} got ${percent(best.score)}.`}${how}`;
 		const own = some.length === 1 ? some[0].by.ours?.score[who].share : undefined;
-		const lit = { of: found.toSorted((a, b) => b.score - a.score)[0], by: who };
+		const lit = { of: found.toSorted((a, b) => b.score - a.score)[0], by: who ?? "judges" };
 		const most = Math.max(...found.map((s) => s.price_usd ?? 0));
-		plot(price, found, { key: "price_usd", step: most > 10 ? 5 : most > 4 ? 1 : most > 1 ? 0.5 : 0.1, format: (v) => (most > 4 ? `$${v}` : `$${v.toFixed(2)}`), axis: "Price", own, pick, lit, best_label: "Best for the money" });
-		plot(time, found, { key: "minutes", step: Math.max(...found.map((s) => s.minutes)) > 40 ? 15 : 5, format: String, axis: "Minutes", own, pick, lit, best_label: "Best for the time" });
+		plot(price, found, { key: "price_usd", step: most > 10 ? 5 : most > 4 ? 1 : most > 1 ? 0.5 : 0.1, format: (v) => (most > 4 ? `$${v}` : `$${v.toFixed(2)}`), axis: "Price", own, pick, lit });
+		plot(time, found, { key: "minutes", step: Math.max(...found.map((s) => s.minutes)) > 40 ? 15 : 5, format: String, axis: "Minutes", own, pick, lit });
 		const order = found.toSorted((a, b) => b.score - a.score);
 		bars(price_bars, order, { whole: "price_usd", part: "price_of_output_usd", format: dollars, names: ["What it wrote", "What it read"] });
 		bars(time_bars, order, { whole: "minutes", part: "model_minutes", format: minutes, names: ["Thinking and writing", "Waiting for its commands"] });

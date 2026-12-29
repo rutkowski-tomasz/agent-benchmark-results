@@ -39,7 +39,7 @@ export function unbeaten(list, key) {
 /** Where each point's name goes: the place around it that covers the least of the lines, points and other names. */
 function places(points, lines, taken, frame) {
 	const hits = (a, b) => Math.max(0, Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x)) * Math.max(0, Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y));
-	const dots = points.flatMap((p) => [{ x: p.x - 10, y: p.y - 10, w: 20, h: 20 }, ...(p.picture ? [{ x: p.x - 34, y: p.y - 40, w: 68, h: 32 }] : [])]); // Each with its picture, which stands on it.
+	const dots = points.flatMap((p) => [{ x: p.x - 10, y: p.y - 10, w: 20, h: 20 }, ...(p.picture ? [{ x: p.x - 34, y: p.y - 40, w: 68, h: 32 }] : [])]); // The best one with its picture, which stands on it.
 	const onLines = lines.flatMap(([a, b]) => { const count = Math.ceil(Math.hypot(b.x - a.x, b.y - a.y) / 5); return Array.from({ length: count }, (_, i) => ({ x: a.x + ((b.x - a.x) * i) / count - 2, y: a.y + ((b.y - a.y) * i) / count - 2, w: 4, h: 4 })); });
 	for (const point of points) {
 		const w = widthOf(point.name), h = 20;
@@ -53,7 +53,7 @@ function places(points, lines, taken, frame) {
 }
 
 /** Score against price or time: a line from each model's lower to its higher effort, over the band of those that nothing cheaper beats. */
-export function plot(box, list, { key, step, format, axis, own, pick, best_label, lit }) {
+export function plot(box, list, { key, step, format, axis, own, pick, lit }) {
 	const width = Math.max(280, box.clientWidth), height = width < 560 ? 400 : 480, left = 50, right = 44, top = 50, bottom = 58;
 	const known = list.filter((s) => s[key] !== null);
 	const max = Math.ceil(Math.max(...known.map((s) => s[key])) / step) * step;
@@ -74,7 +74,7 @@ export function plot(box, list, { key, step, format, axis, own, pick, best_label
 		lines.push([{ x: left, y: y(own) }, { x: width - right, y: y(own) }]);
 	}
 	const has_pictures = width >= 560 && known.length <= 8;
-	const points = known.map((s) => ({ s, name: s.short, picture: has_pictures ? s.picture : undefined, x: x(s[key]), y: y(s.score) }));
+	const points = known.map((s) => ({ s, name: s.short, picture: has_pictures && s === lit.of ? s.picture : undefined, x: x(s[key]), y: y(s.score) }));
 	for (const model of new Set(known.map((s) => s.model))) {
 		const line = points.filter((p) => p.s.model === model);
 		chart.append(svg("path", { class: "way", style: `--color: ${line[0].s.color}`, d: line.map((p, i) => `${i ? "L" : "M"}${p.x} ${p.y}`).join("") }));
@@ -83,22 +83,13 @@ export function plot(box, list, { key, step, format, axis, own, pick, best_label
 	places(points, lines, taken, { x: left - 4, y: 0, w: width - left + 4, h: height - 50 });
 	for (const { s, name, picture, x: cx, y: cy, at } of points) {
 		const point = svg("g", { class: `point ${isFull(s, list) ? "full" : ""}`, style: `--color: ${s.color}`, tabindex: 0, ...(pick ? { role: "button" } : { role: "img" }), "aria-label": `${s.label}: ${facts(s).join(", ")}` },
-			...(s === lit?.of ? [svg("circle", { class: `lit ${lit.by}`, cx, cy, r: 90 })] : []), svg("circle", { class: "reach", cx, cy, r: 18 }), svg("circle", { cx, cy, r: 7.5 }),
+			...(s === lit.of ? [svg("circle", { class: `lit ${lit.by}`, cx, cy, r: 90 })] : []), svg("circle", { class: "reach", cx, cy, r: 18 }), svg("circle", { cx, cy, r: 7.5 }),
 			...(picture ? [svg("image", { href: picture, x: cx - PICTURE.width / 2, y: cy - PICTURE.height - 5, ...PICTURE })] : []), svg("text", { x: at.x + (at.w - widthOf(name)) / 2, y: at.y + at.h - 5 }, name));
 		hover(point, s.label, ...facts(s));
 		if (pick) { point.addEventListener("click", () => pick(s)); point.addEventListener("keydown", (event) => event.key === "Enter" && pick(s)); }
 		chart.append(point);
 	}
-	// The dots' lamps, and the band's name along a straight part of it where it covers nothing.
 	chart.prepend(svg("defs", {}, ...["human", "judges", "checks"].map((by) => svg("radialGradient", { id: `lit_${by}` }, svg("stop", { offset: 0, class: by }), svg("stop", { offset: 1, class: by, "stop-opacity": 0 })))));
-	const boxes = [...taken, ...points.flatMap((p) => [{ x: p.x - 10, y: p.y - 10, w: 20, h: 20 }, ...(p.picture ? [{ x: p.x - 40, y: p.y - 45, w: 80, h: 38 }] : [])])];
-	const parts = band.slice(1).map((s, i) => ({ from: [x(band[i][key]), y(band[i].score)], to: [x(s[key]), y(s.score)] })).map((p) => ({ ...p, long: Math.hypot(p.to[0] - p.from[0], p.to[1] - p.from[1]) })).filter((p) => p.long > 130).flatMap((p) => [-16, 26].map((off) => {
-		const way = [(p.to[0] - p.from[0]) / p.long, (p.to[1] - p.from[1]) / p.long], middle = [(p.from[0] + p.to[0]) / 2, (p.from[1] + p.to[1]) / 2];
-		const spots = Array.from({ length: 13 }, (_, i) => (i - 6) * 10).map((along) => [middle[0] + way[0] * along - way[1] * (off - 5), middle[1] + way[1] * along + way[0] * (off - 5)]);
-		const hit_count = spots.filter(([sx, sy]) => boxes.some((b) => sx > b.x - 5 && sx < b.x + b.w + 5 && sy > b.y - 5 && sy < b.y + b.h + 5)).length;
-		return { off, middle, turn: (Math.atan2(way[1], way[0]) * 180) / Math.PI, cost: hit_count * 100 - p.long };
-	})).toSorted((a, b) => a.cost - b.cost);
-	if (parts.length) chart.append(svg("text", { class: "tick", "text-anchor": "middle", transform: `translate(${parts[0].middle}) rotate(${parts[0].turn}) translate(0 ${parts[0].off})` }, best_label));
 	box.replaceChildren(chart);
 }
 /** A model's highest effort is a full dot, its others are rings. */
