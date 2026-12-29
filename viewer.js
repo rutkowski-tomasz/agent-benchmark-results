@@ -261,8 +261,8 @@ export class Viewer {
 	}
 }
 
-/** A judge's words with the two results' names for its "A" and "B". */
-export const withNames = (reason, a, b) => reason.replace(/\bA(?='s\b| (?:is|has|had|looks|wins|matches|gets|reads|sounds|feels|and B|or B)\b)/g, a).replace(/\bB\b/g, b);
+/** A judge's words with the two results' names for its "A" and "B". An "A" before another word than a verb is an article. */
+export const withNames = (reason, a, b) => reason.replace(/\bA(?='s\b|,| (?:[a-z]+s|had|may|would|still|also|and B|or B)\b)/g, a).replace(/\bB\b/g, b);
 /** Fades a row at the end where it goes on past its box. */
 export function fades(...boxes) {
 	for (const box of boxes) {

@@ -1,5 +1,5 @@
 // The results page: one test, or all of them together once there are several.
-import { SOURCES, agreed, duelOf, inWords, judgeModels, load, majority, modelNames, names, setups } from "./data.js";
+import { SOURCES, agreed, duelOf, inWords, influenced, judgeModels, load, majority, modelNames, names, setups } from "./data.js";
 import { bars, dollars, minutes, percent, plot, slopes, unbeaten } from "./charts.js";
 import { Viewer, decode, drawSound, fades, make, withNames } from "./viewer.js";
 
@@ -169,7 +169,7 @@ function showTest() {
 			Object.assign(button.dataset, { row: r.id, column: c.id });
 			return make("td", {}, button);
 		})))));
-		section("duels", "Who beat whom", "Who beat whom", lead(`Read a row: how that one did against each column. Pick a square to see the two and read why.${both.length ? ` The person and most AI judges agree on ${both.filter((p) => p.human === majority(p)).length} of ${both.length} pairs.` : ""}`), make("div", { className: "key squares" }, ...[...(both.length ? [["won", "The person picked it"]] : []), ["dot", judgeModels(task).length > 1 ? `One AI judge picked it, a row for ${list(judgeModels(task).map((m) => modelNames(m).name))}` : "One AI judge picked it"], ...(both.length ? [["apart", "The person and the AI judges differ"]] : [])].map(([kind, text]) => make("span", {}, make("i", { className: kind }), text))), make("div", { className: "duels" }, make("div", { className: "scroll" }, table), words));
+		section("duels", "Who beat whom", "Who beat whom", lead(`Read a row: how that one did against each column. Pick a square to see the two and read why.${both.length ? ` The person and most AI judges agree on ${both.filter((p) => p.human === majority(p)).length} of ${both.length} pairs.${influenced([task])}` : ""}`), make("div", { className: "key squares" }, ...[...(both.length ? [["won", "The person picked it"]] : []), ["dot", judgeModels(task).length > 1 ? `One AI judge picked it, a row for ${list(judgeModels(task).map((m) => modelNames(m).name))}` : "One AI judge picked it"], ...(both.length ? [["apart", "The person and the AI judges differ"]] : [])].map(([kind, text]) => make("span", {}, make("i", { className: kind }), text))), make("div", { className: "duels" }, make("div", { className: "scroll" }, table), words));
 		return () => {
 			const { left: a, right: b } = stage, duel = duelOf(task, a, b);
 			for (const button of table.querySelectorAll("button")) button.ariaPressed = String(button.dataset.row === a && button.dataset.column === b);
@@ -266,7 +266,7 @@ function showMethod(some) {
 	section("method", "How it works", "How it works", make("dl", {}, ...[
 		["Everyone gets the same", `${one ? `${one.brief} ` : ""}No internet, no memory of earlier work, no help.${checks}`],
 		["Time has a limit", `${one ? `${one.limit_minutes} minutes` : "Each test has its own"}, and the agent is told so. What it has by then counts.`],
-		some.some((t) => t.sources[0] !== "checks") ? ["Comparisons are blind", `A person and ${inWords(Math.max(...some.flatMap((t) => t.pairs.map((p) => p.judges.length)))).toLowerCase()} AI judges (${list([...new Set(some.flatMap(judgeModels))].map((m) => modelNames(m).model_label))}) each see two results without names and pick the better one. The score is the share of comparisons won.`] : ["A program decides", "The score is the share of its checks a result passed. Nobody votes on this test."],
+		some.some((t) => t.sources[0] !== "checks") ? ["Names are hidden", `A person and ${inWords(Math.max(...some.flatMap((t) => t.pairs.map((p) => p.judges.length)))).toLowerCase()} AI judges (${list([...new Set(some.flatMap(judgeModels))].map((m) => modelNames(m).model_label))}) each see two results without names and pick the better one. The score is the share of comparisons won.${influenced(some)}`] : ["A program decides", "The score is the share of its checks a result passed. Nobody votes on this test."],
 		["Effort is how hard it may think", "Each model can run at several efforts. At a higher one it thinks longer before it acts, and checks its work more."],
 		["Price is what the API would charge", "Every token of the run at the public list price. Judging is not in it. The runs themselves used a subscription."],
 		[repeats > 1 ? `${inWords(repeats)} runs each` : "One run each, so far", `A small difference can be luck.${votes ? ` One person made ${votes} choices.` : ""} Up to three agents ran at once on one computer, which slows their commands a little.`],

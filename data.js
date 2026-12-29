@@ -76,6 +76,12 @@ export function majority({ pair: [a, b], judges }) {
 	return count(a) === count(b) ? "same" : count(a) > count(b) ? a : b;
 }
 
+/** What to know of a person's votes given with the AI judges' picks in sight, or nothing. */
+export function influenced(tasks) {
+	const votes = tasks.flatMap((t) => t.pairs.filter((p) => p.human)), seen = votes.filter((p) => p.saw_judges).length;
+	return seen ? ` The person could see the AI judges' picks for ${seen} of ${votes.length} votes, so the two may agree more than they would alone.` : "";
+}
+
 /** The models that judged a test. */
 export const judgeModels = (task) => [...new Set(task.pairs.flatMap((p) => p.judges.map((j) => j.model)))];
 /** Of how many pairs most judges of every model picked the same. */

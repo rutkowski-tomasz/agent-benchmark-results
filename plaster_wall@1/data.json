@@ -628,7 +628,8 @@
     "claude-haiku-5-5_high_1",
     "claude-haiku-5-5_medium_1"
    ],
-   "human": null,
+   "human": "claude-haiku-5-5_high_1",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-haiku-5-5_medium_1",
@@ -679,7 +680,8 @@
     "claude-haiku-5-5_high_1",
     "claude-opus-5-6_high_1"
    ],
-   "human": null,
+   "human": "claude-opus-5-6_high_1",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-haiku-5-5_high_1",
@@ -730,7 +732,8 @@
     "claude-haiku-5-5_high_1",
     "claude-opus-5-6_medium_1"
    ],
-   "human": null,
+   "human": "claude-opus-5-6_medium_1",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-haiku-5-5_high_1",
@@ -781,7 +784,8 @@
     "claude-haiku-5-5_high_1",
     "claude-sonnet-5-6_high_1"
    ],
-   "human": null,
+   "human": "claude-sonnet-5-6_high_1",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-sonnet-5-6_high_1",
@@ -832,7 +836,8 @@
     "claude-haiku-5-5_high_1",
     "claude-sonnet-5-6_medium_1"
    ],
-   "human": null,
+   "human": "claude-sonnet-5-6_medium_1",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-haiku-5-5_high_1",
@@ -883,7 +888,8 @@
     "claude-haiku-5-5_medium_1",
     "claude-opus-5-6_high_1"
    ],
-   "human": null,
+   "human": "claude-opus-5-6_high_1",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-haiku-5-5_medium_1",
@@ -934,7 +940,8 @@
     "claude-haiku-5-5_medium_1",
     "claude-opus-5-6_medium_1"
    ],
-   "human": null,
+   "human": "claude-opus-5-6_medium_1",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-opus-5-6_medium_1",
@@ -985,7 +992,8 @@
     "claude-haiku-5-5_medium_1",
     "claude-sonnet-5-6_high_1"
    ],
-   "human": null,
+   "human": "claude-sonnet-5-6_high_1",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-haiku-5-5_medium_1",
@@ -1036,7 +1044,8 @@
     "claude-haiku-5-5_medium_1",
     "claude-sonnet-5-6_medium_1"
    ],
-   "human": null,
+   "human": "claude-sonnet-5-6_medium_1",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-haiku-5-5_medium_1",
@@ -1087,7 +1096,8 @@
     "claude-opus-5-6_high_1",
     "claude-opus-5-6_medium_1"
    ],
-   "human": null,
+   "human": "claude-opus-5-6_medium_1",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-opus-5-6_high_1",
@@ -1138,7 +1148,8 @@
     "claude-opus-5-6_high_1",
     "claude-sonnet-5-6_high_1"
    ],
-   "human": null,
+   "human": "claude-opus-5-6_high_1",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-sonnet-5-6_high_1",
@@ -1189,7 +1200,8 @@
     "claude-opus-5-6_high_1",
     "claude-sonnet-5-6_medium_1"
    ],
-   "human": null,
+   "human": "claude-opus-5-6_high_1",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-sonnet-5-6_medium_1",
@@ -1240,7 +1252,8 @@
     "claude-opus-5-6_medium_1",
     "claude-sonnet-5-6_high_1"
    ],
-   "human": null,
+   "human": "claude-opus-5-6_medium_1",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-sonnet-5-6_high_1",
@@ -1291,7 +1304,8 @@
     "claude-opus-5-6_medium_1",
     "claude-sonnet-5-6_medium_1"
    ],
-   "human": null,
+   "human": "claude-opus-5-6_medium_1",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-opus-5-6_medium_1",
@@ -1342,7 +1356,7 @@
     "claude-sonnet-5-6_high_1",
     "claude-sonnet-5-6_medium_1"
    ],
-   "human": null,
+   "human": "same",
    "judges": [
     {
      "first": "claude-sonnet-5-6_medium_1",
