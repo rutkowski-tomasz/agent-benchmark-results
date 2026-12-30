@@ -2,7 +2,7 @@
 const read = async (path) => (await fetch(path)).json();
 export const names = await read("tasks.json");
 const FAMILIES = ["haiku", "sonnet", "opus", "fable"];
-export const EFFORTS = ["low", "medium", "high", "xhigh", "max"];
+const EFFORTS = ["low", "medium", "high", "xhigh", "max"];
 export const SOURCES = { human: "Human votes", judges: "AI judges", checks: "Checks passed" };
 
 export async function load(folder) {
@@ -14,15 +14,16 @@ export async function load(folder) {
 	const agents = task.contestants.map((c) => {
 		const passed = c.checks.filter((check) => check.passed).length;
 		const score = { human: won(c.id, winners.human), judges: won(c.id, winners.judges), checks: { points: passed, count: c.checks.length, share: passed / c.checks.length } };
-		return { ...c, ...named(c), score, has_no_picture: task.views.some((v) => v.kind === "sound") || task.views.every((v) => v.kind === "text") };
+		return { ...c, ...named(c), score };
 	});
 	const several = agents.some((a) => a.run > 1);
 	for (const a of agents) if (several && a.run) for (const key of ["label", "short"]) a[key] += `, run ${a.run}`;
-	const sources = ["human", "judges"].filter((who) => winners[who].length);
+	// The one that saw them all ranks them: a person votes among the final results alone.
+	const sources = ["human", "judges"].filter((who) => winners[who].length).sort((a, b) => agents.filter((o) => o.score[b].count).length - agents.filter((o) => o.score[a].count).length);
 	if (!sources.length || agents.some((a) => a.score.checks.share < 1)) sources.push("checks");
 	agents.sort((a, b) => sources.map((who) => b.score[who].share - a.score[who].share).find(Boolean) ?? 0);
-	agents.forEach((a, i) => { a.place = i && sources.every((who) => agents[i - 1].score[who].share === a.score[who].share) ? agents[i - 1].place : i + 1; });
-	return { ...task, folder, agents, sources, by: Object.fromEntries(agents.map((a) => [a.id, a])), title: task.title.replace("{count}", inWords(new Set(agents.filter((a) => !a.isOurs).map((a) => a.setup)).size)) };
+	agents.forEach((a, i) => { a.place = i && agents[i - 1].score[sources[0]].share === a.score[sources[0]].share ? agents[i - 1].place : i + 1; });
+	return { ...task, folder, agents, sources, by: Object.fromEntries(agents.map((a) => [a.id, a])), title: task.title.replace("{count}", inWords(new Set(agents.filter((a) => !a.isOurs).map((a) => a.way)).size)) };
 }
 
 export const inWords = (count) => ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve"][count] ?? String(count);
@@ -34,10 +35,10 @@ export function modelNames(model) {
 	return { family, name, model_label: `${name} ${major}${minor ? `.${minor}` : ""}` };
 }
 
-function named({ id, model, effort }) {
+function named({ id, model, effort, stage }) {
 	if (id === "ours") return { isOurs: true, setup: "ours", family: "ours", label: "Our own work", short: "Our own", color: "var(--ours)" };
 	const { family, name, model_label } = modelNames(model);
-	return { setup: `${model} ${effort}`, run: Number(id.split("_").at(-1)), family, model_label, label: `${model_label} ${effort}`, short: `${name} ${effort}`, color: `var(--${family}, var(--ours))` };
+	return { setup: `${model} ${effort} ${stage}`, way: `${model} ${effort}`, run: Number(id.split("_").at(-2)), family, model_label, label: `${model_label} ${effort}, ${stage}`, short: `${name} ${effort}, ${stage}`, color: `var(--${family}, var(--ours))` };
 }
 
 /** What one won of the comparisons it was in, a "same" as a half. */
@@ -51,22 +52,21 @@ function won(id, winners) {
 export function setups(tasks, who) {
 	const found = new Map();
 	for (const task of tasks) for (const a of task.agents) if (!a.isOurs) {
-		const { setup, family, model, model_label, effort, color } = a;
-		const picture = tasks.length === 1 && !a.has_no_picture ? `${task.folder}/${a.id}/mark.webp` : undefined;
-		const name = `${family[0].toUpperCase()}${family.slice(1)} ${effort}`;
-		const entry = found.get(setup) ?? found.set(setup, { id: setup, picture, family, model, model_label, effort, color, label: `${model_label} ${effort}`, short: name, tests: new Map() }).get(setup);
+		const { setup, way, stage, family, model, model_label, effort, color } = a;
+		const name = `${family[0].toUpperCase()}${family.slice(1)} ${effort}, ${stage}`;
+		const entry = found.get(setup) ?? found.set(setup, { id: setup, way, stage, family, model, model_label, effort, color, label: `${model_label} ${effort}, ${stage}`, name: `${model_label} ${effort}'s ${stage} result`, short: name, tests: new Map() }).get(setup);
 		entry.tests.set(task, [...(entry.tests.get(task) ?? []), a]);
 	}
 	const mean = (list) => { const known = list.filter((v) => v !== null && v !== undefined); return known.length ? known.reduce((sum, v) => sum + v, 0) / known.length : null; };
 	return [...found.values()].map(({ tests, ...entry }) => {
 		const over = (value) => mean([...tests].map(([task, list]) => mean(list.map((a) => value(a, task)))));
-		const share = (task, a) => a.score[who && task.sources.includes(who) ? who : task.sources[0]].share;
+		const share = (task, a) => { const { share, count } = a.score[who && task.sources.includes(who) ? who : task.sources[0]]; return count ? share : null; };
 		return {
 			...entry, score: over((a, task) => share(task, a)), minutes: over((a) => a.minutes), model_minutes: over((a) => a.model_minutes ?? a.minutes),
 			price_usd: over((a) => a.price_usd), price_of_output_usd: over((a) => a.price_of_output_usd), output_tokens: over((a) => a.output_tokens),
 			by_test: Object.fromEntries([...tests].map(([task, list]) => [task.folder, mean(list.map((a) => share(task, a)))])), test_count: tests.size,
 		};
-	}).sort((a, b) => FAMILIES.indexOf(a.family) - FAMILIES.indexOf(b.family) || a.model.localeCompare(b.model) || EFFORTS.indexOf(a.effort) - EFFORTS.indexOf(b.effort));
+	}).filter((s) => s.score !== null).sort((a, b) => FAMILIES.indexOf(a.family) - FAMILIES.indexOf(b.family) || a.model.localeCompare(b.model) || EFFORTS.indexOf(a.effort) - EFFORTS.indexOf(b.effort) || a.stage.localeCompare(b.stage) * -1);
 }
 
 export const duelOf = (task, a, b) => task.pairs.find((p) => p.pair.includes(a) && p.pair.includes(b));

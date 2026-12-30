@@ -1,5 +1,4 @@
 // The page's charts, drawn at the width they get.
-import { EFFORTS } from "./data.js";
 import { make } from "./viewer.js";
 
 export const percent = (share) => `${Math.round(share * 100)}%`;
@@ -27,7 +26,6 @@ function hover(node, name, ...lines) {
 }
 const pen = document.createElement("canvas").getContext("2d");
 const widthOf = (text) => { pen.font = "15px 'Hanken Grotesk'"; return pen.measureText(text).width; };
-const PICTURE = { width: 80, height: 40 };
 const facts = (s) => [`Score ${percent(s.score)}`, `${dollars(s.price_usd)}, ${minutes(s.minutes)}`];
 
 /** The setups that nothing cheaper (or quicker) beats, from the least of `key` up. */
@@ -39,7 +37,7 @@ export function unbeaten(list, key) {
 /** Where each point's name goes: the place around it that covers the least of the lines, points and other names. */
 function places(points, lines, taken, frame) {
 	const hits = (a, b) => Math.max(0, Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x)) * Math.max(0, Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y));
-	const dots = points.flatMap((p) => [{ x: p.x - 10, y: p.y - 10, w: 20, h: 20 }, ...(p.picture ? [{ x: p.x - 34, y: p.y - 40, w: 68, h: 32 }] : [])]); // The best one with its picture, which stands on it.
+	const dots = points.map((p) => ({ x: p.x - 10, y: p.y - 10, w: 20, h: 20 }));
 	const onLines = lines.flatMap(([a, b]) => { const count = Math.ceil(Math.hypot(b.x - a.x, b.y - a.y) / 5); return Array.from({ length: count }, (_, i) => ({ x: a.x + ((b.x - a.x) * i) / count - 2, y: a.y + ((b.y - a.y) * i) / count - 2, w: 4, h: 4 })); });
 	for (const point of points) {
 		const w = widthOf(point.name), h = 20;
@@ -52,7 +50,7 @@ function places(points, lines, taken, frame) {
 	}
 }
 
-/** Score against price or time: a line from each model's lower to its higher effort, over the band of those that nothing cheaper beats. */
+/** Score against price or time: a line from each agent's first to its final result, over the band of those that nothing cheaper beats. */
 export function plot(box, list, { key, step, format, axis, own, pick, lit }) {
 	const width = Math.max(280, box.clientWidth), height = width < 560 ? 400 : 480, left = 50, right = 44, top = 50, bottom = 58;
 	const known = list.filter((s) => s[key] !== null);
@@ -73,18 +71,18 @@ export function plot(box, list, { key, step, format, axis, own, pick, lit }) {
 		taken.push({ x: at, y: y(own) - 22, w: 96, h: 20 });
 		lines.push([{ x: left, y: y(own) }, { x: width - right, y: y(own) }]);
 	}
-	const has_pictures = width >= 560 && known.length <= 8;
-	const points = known.map((s) => ({ s, name: s.short, picture: has_pictures && s === lit.of ? s.picture : undefined, x: x(s[key]), y: y(s.score) }));
-	for (const model of new Set(known.map((s) => s.model))) {
-		const line = points.filter((p) => p.s.model === model);
+	const has_final = (s) => known.some((o) => o.way === s.way && o.stage === "final");
+	const points = known.map((s) => ({ s, name: s.stage === "final" ? s.short.replace(", final", "") : has_final(s) ? "first" : s.short, x: x(s[key]), y: y(s.score) }));
+	for (const way of new Set(known.map((s) => s.way))) {
+		const line = points.filter((p) => p.s.way === way);
 		chart.append(svg("path", { class: "way", style: `--color: ${line[0].s.color}`, d: line.map((p, i) => `${i ? "L" : "M"}${p.x} ${p.y}`).join("") }));
 		line.slice(1).forEach((p, i) => lines.push([line[i], p]));
 	}
 	places(points, lines, taken, { x: left - 4, y: 0, w: width - left + 4, h: height - 50 });
-	for (const { s, name, picture, x: cx, y: cy, at } of points) {
-		const point = svg("g", { class: `point ${isFull(s, list) ? "full" : ""}`, style: `--color: ${s.color}`, tabindex: 0, ...(pick ? { role: "button" } : { role: "img" }), "aria-label": `${s.label}: ${facts(s).join(", ")}` },
+	for (const { s, name, x: cx, y: cy, at } of points) {
+		const point = svg("g", { class: `point ${s.stage === "final" ? "full" : ""}`, style: `--color: ${s.color}`, tabindex: 0, ...(pick ? { role: "button" } : { role: "img" }), "aria-label": `${s.label}: ${facts(s).join(", ")}` },
 			...(s === lit.of ? [svg("circle", { class: `lit ${lit.by}`, cx, cy, r: 90 })] : []), svg("circle", { class: "reach", cx, cy, r: 18 }), svg("circle", { cx, cy, r: 7.5 }),
-			...(picture ? [svg("image", { href: picture, x: cx - PICTURE.width / 2, y: cy - PICTURE.height - 5, ...PICTURE })] : []), svg("text", { x: at.x + (at.w - widthOf(name)) / 2, y: at.y + at.h - 5 }, name));
+			svg("text", { x: at.x + (at.w - widthOf(name)) / 2, y: at.y + at.h - 5 }, name));
 		hover(point, s.label, ...facts(s));
 		if (pick) { point.addEventListener("click", () => pick(s)); point.addEventListener("keydown", (event) => event.key === "Enter" && pick(s)); }
 		chart.append(point);
@@ -92,8 +90,6 @@ export function plot(box, list, { key, step, format, axis, own, pick, lit }) {
 	chart.prepend(svg("defs", {}, ...["human", "judges", "checks"].map((by) => svg("radialGradient", { id: `lit_${by}` }, svg("stop", { offset: 0, class: by }), svg("stop", { offset: 1, class: by, "stop-opacity": 0 })))));
 	box.replaceChildren(chart);
 }
-/** A model's highest effort is a full dot, its others are rings. */
-const isFull = (s, list) => list.every((o) => o.model !== s.model || EFFORTS.indexOf(o.effort) <= EFFORTS.indexOf(s.effort));
 
 /** Bars of two parts each, on one scale: how much of the whole the first part is stands at the end. */
 export function bars(box, list, { whole, part, format, names }) {
@@ -102,7 +98,7 @@ export function bars(box, list, { whole, part, format, names }) {
 	box.replaceChildren(make("p", { className: "key" }, ...names.map((name) => make("span", {}, make("i"), name))), ...list.map((s) => {
 		const all = s[whole], bright = Math.min(s[part] ?? 0, all ?? 0);
 		const track = make("div", { className: "track" }, make("i", { style: width(bright) }), make("i", { style: width((all ?? 0) - bright) }));
-		const row = make("div", { className: "bar", style: `--color: ${s.color}`, tabIndex: 0 }, make("span", {}, ...(s.picture ? [make("img", { src: s.picture, alt: "" })] : []), s.short), track, make("span", {}, ...(all === null ? ["–"] : [make("b", {}, format(all)), make("small", {}, `${format(bright)} + ${format(all - bright)}`.replace(" min +", " +"))])));
+		const row = make("div", { className: "bar", style: `--color: ${s.color}`, tabIndex: 0 }, make("span", {}, s.short), track, make("span", {}, ...(all === null ? ["–"] : [make("b", {}, format(all)), make("small", {}, `${format(bright)} + ${format(all - bright)}`.replace(" min +", " +"))])));
 		hover(row, s.label, ...facts(s), `${names[0]}: ${format(bright)}`, `${names[1]}: ${format((all ?? 0) - bright)}`);
 		return row;
 	}));
@@ -110,7 +106,7 @@ export function bars(box, list, { whole, part, format, names }) {
 
 /** Each one's score by the person on the left and by the AI judges on the right. */
 export function slopes(box, agents) {
-	const width = box.clientWidth, height = Math.max(380, agents.length * 34 + 60), side = width < 560 ? 140 : 190, top = 16, bottom = 16;
+	const width = box.clientWidth, height = Math.max(260, agents.length * 34 + 60), side = width < 560 ? 140 : 190, top = 16, bottom = 16;
 	const y = (share) => height - bottom - share * (height - top - bottom);
 	const chart = svg("svg", { viewBox: `0 0 ${width} ${height}`, class: "slopes", role: "group", "aria-label": "Score by the person against score by the AI judges" });
 	const heights = (who) => {
@@ -122,9 +118,9 @@ export function slopes(box, agents) {
 	const human = heights("human"), judges = heights("judges");
 	for (const a of agents) {
 		const [from, to] = [y(a.score.human.share), y(a.score.judges.share)];
-		const line = svg("g", { class: `point ${a.isOurs || isFull(a, agents) ? "full" : ""}`, style: `--color: ${a.color}`, tabindex: 0, role: "img", "aria-label": `${a.label}: ${percent(a.score.human.share)} by the person, ${percent(a.score.judges.share)} by the AI judges` },
+		const line = svg("g", { class: "point full", style: `--color: ${a.color}`, tabindex: 0, role: "img", "aria-label": `${a.label}: ${percent(a.score.human.share)} by the person, ${percent(a.score.judges.share)} by the AI judges` },
 			svg("path", { class: "way", d: `M${side} ${from}L${width - side} ${to}` }), svg("circle", { cx: side, cy: from, r: 7.5 }), svg("circle", { cx: width - side, cy: to, r: 7.5 }),
-			svg("text", { x: side - 16, y: human[a.id] + 5, "text-anchor": "end" }, `${a.short} ${percent(a.score.human.share)}`), svg("text", { x: width - side + 16, y: judges[a.id] + 5 }, `${percent(a.score.judges.share)} ${a.short}`));
+			svg("text", { x: side - 16, y: human[a.id] + 5, "text-anchor": "end" }, `${a.short.replace(", final", "")} ${percent(a.score.human.share)}`), svg("text", { x: width - side + 16, y: judges[a.id] + 5 }, `${percent(a.score.judges.share)} ${a.short.replace(", final", "")}`));
 		hover(line, a.label, `${percent(a.score.human.share)} by the person`, `${percent(a.score.judges.share)} by the AI judges`);
 		chart.append(line);
 	}
