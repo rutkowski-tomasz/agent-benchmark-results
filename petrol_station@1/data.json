@@ -1,0 +1,475 @@
+{
+ "label": "Petrol station",
+ "title": "{count} AI agents built the same place",
+ "about": "An abandoned petrol station by a forest road, in the evening after rain, with plants they made themselves.",
+ "question": "Which place is better?",
+ "prompt": "Make a small map for the game: an abandoned petrol station by a forest road, in the evening, just after the rain. Nature is taking it back: trees, bushes, tall grass. Puddles, broken windows, a lamp that still flickers. Make the plants yourself. I want to feel like I'm there. I'm away for a few hours, so decide everything yourself and tell me when it's ready.",
+ "limit_minutes": 180,
+ "views": [
+  {
+   "name": "walk",
+   "label": "A walk",
+   "kind": "video",
+   "has_sound": true
+  },
+  {
+   "name": "spot_1",
+   "label": "Spot 1",
+   "kind": "picture"
+  },
+  {
+   "name": "spot_2",
+   "label": "Spot 2",
+   "kind": "picture"
+  },
+  {
+   "name": "spot_3",
+   "label": "Spot 3",
+   "kind": "picture"
+  },
+  {
+   "name": "spot_4",
+   "label": "Spot 4",
+   "kind": "picture"
+  },
+  {
+   "name": "turn",
+   "label": "From above",
+   "kind": "turn"
+  }
+ ],
+ "contestants": [
+  {
+   "id": "claude-opus-5-6_medium_1_first",
+   "stage": "first",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "minutes": 61,
+   "model_minutes": 22,
+   "price_usd": 9.19,
+   "price_of_output_usd": 3.35,
+   "output_tokens": 167652,
+   "turn_count": 1,
+   "checks": [
+    {
+     "name": "The map is in the game",
+     "passed": true,
+     "measured": "petrol_station"
+    },
+    {
+     "name": "It can be seen from above, from all sides",
+     "passed": true
+    },
+    {
+     "name": "One can walk through it",
+     "passed": true
+    },
+    {
+     "name": "It looks right from close up",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "claude-opus-5-6_medium_1_final",
+   "stage": "final",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "minutes": 146,
+   "model_minutes": 32,
+   "price_usd": 12.91,
+   "price_of_output_usd": 4.62,
+   "output_tokens": 230886,
+   "turn_count": 2,
+   "checks": [
+    {
+     "name": "The map is in the game",
+     "passed": true,
+     "measured": "petrol_station"
+    },
+    {
+     "name": "It can be seen from above, from all sides",
+     "passed": true
+    },
+    {
+     "name": "One can walk through it",
+     "passed": true
+    },
+    {
+     "name": "It looks right from close up",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "claude-sonnet-5-6_medium_1_first",
+   "stage": "first",
+   "model": "claude-sonnet-5-6",
+   "effort": "medium",
+   "minutes": 45,
+   "model_minutes": 11,
+   "price_usd": 3.02,
+   "price_of_output_usd": 1.05,
+   "output_tokens": 104542,
+   "turn_count": 1,
+   "checks": [
+    {
+     "name": "The map is in the game",
+     "passed": true,
+     "measured": "petrol_station"
+    },
+    {
+     "name": "It can be seen from above, from all sides",
+     "passed": true
+    },
+    {
+     "name": "One can walk through it",
+     "passed": true
+    },
+    {
+     "name": "It looks right from close up",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "claude-sonnet-5-6_medium_1_final",
+   "stage": "final",
+   "model": "claude-sonnet-5-6",
+   "effort": "medium",
+   "minutes": 179,
+   "model_minutes": 39,
+   "price_usd": 10.83,
+   "price_of_output_usd": 3.38,
+   "output_tokens": 337751,
+   "turn_count": 14,
+   "checks": [
+    {
+     "name": "The map is in the game",
+     "passed": true,
+     "measured": "petrol_station"
+    },
+    {
+     "name": "It can be seen from above, from all sides",
+     "passed": true
+    },
+    {
+     "name": "One can walk through it",
+     "passed": true
+    },
+    {
+     "name": "It looks right from close up",
+     "passed": true
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_first",
+    "claude-opus-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "The two maps are almost the same place, so the wet ground and the windows decide it. A's puddles truly mirror the station and the trees, and its broken glass and grime look believable, so it feels like an evening after rain. B's puddles look like flat grey or blue patches and its windows have cartoon star holes, which breaks the illusion despite the nice fallen leaves.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "The two maps are the same place, but B fixes what looks fake in A. Its puddles truly mirror the sign, building and trees, its glass looks broken rather than cut into stars, and its walls carry years of grime. A's flat, hard-edged puddles and neon moss break the illusion on the ground you look at all the time.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "The two maps are almost the same place, so the water, glass and wear decide it. A's puddles truly mirror the sign, shop and trees, its windows look really smashed, and its walls look left for years. B's flat, angular puddles and cartoon star-shaped window holes break the illusion again and again, though its leaf litter and golden glare are pleasant.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A has real mirror puddles and believable broken glass, the two things that most sell \"just after rain\" and \"long abandoned\". B's extra moss and leaves do not make up for its flat water, star-shaped window holes and black blob of a car.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B is the same map with the key promises delivered better: puddles that reflect, windows that look broken rather than stickered, and grime and small objects that make it feel abandoned. Its ringed puddle edges are a flaw, but much smaller than A's star-shaped windows and flat water.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "The maps are otherwise almost identical, but A's mirror-like puddles sell \"just after the rain\" far better than B's flat pale and dark patches. A's broken windows and covered car also look like real things, while B's star-shaped holes and black lump break the sense of being there.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_first",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B looks like a real place: the low sun on wet asphalt, natural birches and spruces and muted colours give the evening-after-rain feeling that was asked for. A has more charming props and signs, but its card-like lime foliage, neon flowers and blown-out road keep breaking the illusion. B's odd puddle edges and black car are smaller faults than that.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A looks like a real place: natural birches and spruces, muted colours, low sun on wet asphalt and a flickering lamp mirrored in the puddles give the lonely after-rain evening that was asked for. B has more charming props and better brick walls, but its garish, card-like plants and blown-out road keep breaking the illusion. Since nature and the feeling of being there matter most, a player would rather have A.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B looks like a real place at dusk after rain: low sun on wet asphalt, natural birches and firs, and a failing lamp mirrored in the puddles. A has more charming props and signs, but its garish leaves, magenta flowers and orange grass break the mood and make it look like an older, cartoonish game. B's puddle edges and black car are real faults, but they hurt much less than A's vegetation.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B is much closer to \"I want to feel like I'm there\": its evening light, reflective wet road and natural-looking forest and plants are far more convincing. A has the richer props, clearer lamp and more readable play space, but its flat plants and sticker-like puddles keep it looking like a toy diorama.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A feels far more like being there: warm low light, a glossy wet forecourt and a dense, believable forest reclaiming the station. B has richer props and more story, but its cartoon plants, sticker-like puddles and washed-out ground break the feeling the request cared most about.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B is the one that makes you feel you are there: its trees and grass, wet reflective ground and low evening light are far more convincing than A's. A has more props and a proper street lamp, but its sticker-like puddles and toy-like plants break the mood that was asked for.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_first",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B feels like a real wet evening in a northern forest: muted light, a sunset on the road, a lamp that really flickers, and birches and spruces that look believable. A has more props and charming story touches, but its plate-like leaves, neon flowers and bright cartoon colours break the feeling of being there. B's odd puddle rims and black car wreck are smaller faults than that.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A looks and feels like a real abandoned station at dusk after rain: natural trees and grass, muted light, wet road and a lamp that matters. B has more props and a better told story, but its neon plants, card-like leaves and sunny rainbow sky break the mood and look artificial. A picky player would forgive A's rough asphalt and plainer props sooner than B's toy-like forest.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B looks and feels like a real abandoned station in a wet northern forest at dusk, with far more convincing trees, grass and light. A has more props and more storytelling, but its neon foliage, card-like leaves and bright blue rainbow sky make it look like a cartoon and break the evening mood. A picky player would forgive B's odd puddle edges and black wreck sooner than A's plants and colours.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B feels like the place that was asked for: a damp, grey-gold evening in a northern forest, with far more convincing trees and grass. A has more props and better play space, but its bright rainbow afternoon and cartoon foliage make it much harder to feel you are there.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B feels more like a game map a player would want: a named, lived-in station with many things to discover, clearer landmarks and better cover. A wins on evening mood and plant realism, but its bare building, black-blob car and empty forecourt make it thinner to play and explore. It is a fairly close call, since A follows the brief's atmosphere better.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B feels like a real place in a northern forest on a wet evening, with much more believable trees, ground and light, which matters most for \"I want to feel like I'm there\". A has richer props and better cover, but its sunny, toy-like look misses the mood. B needs more clutter and a fix for the foliage that blocks the view.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_final",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B looks like a real place on a wet evening: the low sun, mirrored puddles, believable birches and dark spruce forest all work together. A has charming props and a nice sign, but its lime foliage, neon flowers and burnt-out white road break the spell and make it look like a cheaper game. B's puddle rims and rough side wall are smaller faults than that.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A looks like a real place at dusk after rain: the low sun, reflecting puddles, natural birches and dense spruce forest all fit together. B has more charming props and better brick walls, but its garish, card-like plants, repeated orange grass and blown-out road break the illusion. A picky player would rather walk around in A.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B looks like a real, wet, forgotten place: the low sun, mirrored puddles and natural birches and spruces all work together. A has more charming props and a clearer flickering lamp, but its garish plants, card leaves and blown-out ground keep breaking the illusion. A picky player would rather walk around in B.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B feels like a real place at a wet evening, with reflective puddles, low sun, a deep forest and far more natural trees and grass. A is more readable and has more props and a better lamp, but its cut-out plants, sticker puddles and whitened ground keep breaking the illusion.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A feels like a real place on a wet evening, with working reflections, low sun and a believable forest. B has the better props and lamp, but its flat puddles, whited-out ground and bright toy-like plants break the \"I'm there\" feeling the request was about.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B feels like a real forest station after rain, with reflective puddles, believable birches and spruces and an enclosing forest. A has a nicer lamp, more charming props and clearer paths, but its card-like plants, gaudy colours and chalky ground keep it looking like a model. A picky player would rather have B, after some brightening of the undergrowth.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_final",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A looks like a real, abandoned place in a damp northern forest at dusk, and its trees, grass and light hold together far better. B has more props and better little stories, but its garish colours, clumpy leaf cards and repeated orange tufts look like a cheap stylised game and break the evening mood. For the feeling of being there, a picky player would rather have A.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B looks and feels like a real abandoned station at dusk after rain: muted light, mirror-like puddles, one weak lamp and a dense, natural forest. A has more props and small stories, but its garish colours, cardboard-like leaves and neon flowers make it look like a toy and break the evening mood. A picky player would rather walk around in B, despite its murky shadows.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A looks and feels like a real abandoned station in a northern forest at dusk, with convincing trees, muted light and mirror puddles that put you there. B has more props and better little stories, but its garish colours, clumpy leaf cards and sunny rainbow sky make it look like a toy and miss the evening. A's odd puddle rims and weak side wall hurt less than that.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A delivers what was asked: a believable, damp, quiet evening at a forgotten station, with plants and reflections that make you feel you are there. B has more props and a better playing space, but its bright, cartoon-like summer look and pasted-on puddles miss the mood.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B makes you feel you are there: a wet, grey evening with convincing reflections, far more natural trees and grass, and a forest that hides the edge. A has more props, a better story and more interesting play space, but its bright cartoon look and rainbow miss the mood that was asked for.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B gives a player much more: a place to go into and fight around, clear landmarks, and objects that show nature taking over an abandoned station. A has the better evening-after-rain mood and more believable trees, but it is sparse, dark in the brush and plainer to play, so B wins by a moderate margin despite looking too sunny.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-sonnet-5-6_medium_1_first",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "The two share the same layout and plants, but B is richer and more finished: sky-mirroring puddles, low sun with real shadows, a furnished garage and shop, and a rusted pickup with a birch growing through it. A has the more fitting gloomy dusk and better brick walls, but it looks flat and emptier, and its clean white van breaks the abandoned feeling. A player would rather explore B, despite the rainbow and the brighter daylight.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A feels more like a place just after rain, with puddles that really mirror the evening sky, and it has far more to find: the overgrown rusty pickup, the stocked workshop and the fallen canopy panel. B has better brick walls and a truer dusk gloom, but its clean van, stamped-looking puddles, burnt-out road and bare garage make it feel less finished. It is fairly close, but a player would rather explore A despite its loud colours.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B is the same station with much more life in it: real reflections in the puddles, directional low sun, a rusted pickup with a tree growing through it, and a furnished garage and shop. A has the more fitting gloomy dusk and better wall plaster, but it looks flat and empty, with a clean van and burnt-out white ground. A player would rather explore B, even if its sky is too cheerful.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B is the same place with a far more convincing wet ground, richer light, and props and interiors that look truly abandoned. A's overcast sky is nicely subdued, but its clean white van, flat puddles and bare walls-and-garage dressing make it feel less lived-in and less rained-on.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A has the more convincing wet asphalt, a rusted overgrown pickup that tells the story, and a better furnished garage. B has the better evening sky and brick walls, but its clean white van and pale, decal-like puddles break the feeling of a rain-soaked, long-abandoned place.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B has wet, reflective ground, a rusted pickup with a tree growing through it and furnished, lived-in interiors, so it feels like a real abandoned place. A has the moodier overcast sky, but its clean white van, pale flat ground and empty rooms make it feel unfinished.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  }
+ ]
+}
