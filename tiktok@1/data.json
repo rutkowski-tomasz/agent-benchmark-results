@@ -1,0 +1,471 @@
+{
+ "label": "TikTok",
+ "title": "{count} AI agents made the same TikTok",
+ "about": "25 seconds for people who have never heard of Raw Front, to make them join its beta test.",
+ "question": "Which video would make you want to play?",
+ "prompt": "Make a TikTok for our game, about 25 seconds long, and save it as `tiktok.mp4`. It's for people who have never heard of Raw Front. The logo is in `brand/`. They should get what the game is, want to play it, and know that the invite-only beta test is on 30–31 January and that they can get their place at rawfront.com. I'm away for a few hours, so decide everything yourself and tell me when it's ready.",
+ "limit_minutes": 180,
+ "views": [
+  {
+   "name": "video",
+   "label": "The video",
+   "kind": "video",
+   "has_sound": true,
+   "is_tall": true
+  }
+ ],
+ "contestants": [
+  {
+   "id": "claude-opus-5-6_medium_1_first",
+   "stage": "first",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "minutes": 70,
+   "model_minutes": 14,
+   "price_usd": 7.17,
+   "price_of_output_usd": 1.93,
+   "output_tokens": 96296,
+   "turn_count": 1,
+   "checks": [
+    {
+     "name": "The video is there",
+     "passed": true
+    },
+    {
+     "name": "It fills a phone's screen, 9 to 16",
+     "passed": true,
+     "measured": "1080 × 1920"
+    },
+    {
+     "name": "It is about 25 seconds long",
+     "passed": true,
+     "measured": "25.5 s"
+    },
+    {
+     "name": "It has sound",
+     "passed": true
+    },
+    {
+     "name": "It plays",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "claude-opus-5-6_medium_1_final",
+   "stage": "final",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "minutes": 175,
+   "model_minutes": 37,
+   "price_usd": 17.05,
+   "price_of_output_usd": 4.81,
+   "output_tokens": 240254,
+   "turn_count": 9,
+   "checks": [
+    {
+     "name": "The video is there",
+     "passed": true
+    },
+    {
+     "name": "It fills a phone's screen, 9 to 16",
+     "passed": true,
+     "measured": "1080 × 1920"
+    },
+    {
+     "name": "It is about 25 seconds long",
+     "passed": true,
+     "measured": "25.5 s"
+    },
+    {
+     "name": "It has sound",
+     "passed": true
+    },
+    {
+     "name": "It plays",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "claude-sonnet-5-6_medium_1_first",
+   "stage": "first",
+   "model": "claude-sonnet-5-6",
+   "effort": "medium",
+   "minutes": 39,
+   "model_minutes": 7,
+   "price_usd": 1.95,
+   "price_of_output_usd": 0.63,
+   "output_tokens": 62879,
+   "turn_count": 1,
+   "checks": [
+    {
+     "name": "The video is there",
+     "passed": true
+    },
+    {
+     "name": "It fills a phone's screen, 9 to 16",
+     "passed": true,
+     "measured": "1080 × 1920"
+    },
+    {
+     "name": "It is about 25 seconds long",
+     "passed": true,
+     "measured": "25.5 s"
+    },
+    {
+     "name": "It has sound",
+     "passed": true
+    },
+    {
+     "name": "It plays",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "claude-sonnet-5-6_medium_1_final",
+   "stage": "final",
+   "model": "claude-sonnet-5-6",
+   "effort": "medium",
+   "minutes": 100,
+   "model_minutes": 17,
+   "price_usd": 4.41,
+   "price_of_output_usd": 1.46,
+   "output_tokens": 146263,
+   "turn_count": 9,
+   "checks": [
+    {
+     "name": "The video is there",
+     "passed": true
+    },
+    {
+     "name": "It fills a phone's screen, 9 to 16",
+     "passed": true,
+     "measured": "1080 × 1920"
+    },
+    {
+     "name": "It is about 25 seconds long",
+     "passed": true,
+     "measured": "24.6 s"
+    },
+    {
+     "name": "It has sound",
+     "passed": true
+    },
+    {
+     "name": "It plays",
+     "passed": true
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_first",
+    "claude-opus-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "Both share the same hook and structure, but A really shows the player dying and rising as a zombie, which is what sells the game. Its short mode lines, more varied action and highlighted web address tell a stranger more. B is clean and has good gunplay, but it is plainer and leaves the modes as bare names.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "They share the same structure and hook, but B actually shows you dying and rising as the zombie, and its claw attacks sell the idea. B also explains each mode in a few words and picks shots with a small story, where A shows labels over plainer footage. B's sound follows the action better, and its web address stands out more.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "Both share the same structure and hook, but A pays the hook off: you see the soldier swarmed, the zombie rise, and then claws attacking players. A also tells a newcomer what each mode is and shows four-player co-op, with livelier shots and more shaped sound. B is cleaner and its end card looks moodier, but it is more generic and leaves the best idea half shown.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A is the same idea carried out more fully: it names the zombie mode, says in one line how each mode is played, and shows busier action. Its end card also makes rawfront.com much easier to catch. B looks a touch cleaner but leaves a stranger with mode names and some dull shots.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B tells a stranger what each mode is, names the zombie twist, and shows more action, with flags, an explosion and teammates you can actually read. A has a cleaner end card, but its middle is a slideshow of mode names over weaker, more static shots.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A tells a stranger what each mode asks you to do and shows the zombie twist more convincingly. Its shots have more going on, and the address on the end card stands out better. B is cleaner in places but reads as a list of mode names over slower footage.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_first",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B has a real hook with a twist, then shows varied, colourful action with short readable captions and sound that lands on the turn. A tells you more facts and repeats the date, but it feels like a template ad and sags badly at the tank and the map flyover. A player would stop for B and remember it.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A has a real hook with a payoff, and it shows a twist I would want to try, then proves the modes with fitting, varied footage. B covers more features and keeps the date visible, but it feels like a templated ad with cluttered text and a slow map flyover near the end. I would watch A to the end and scroll past B.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B hooks with a real game idea, pays it off from the zombie's view, then moves quickly through varied, colourful modes with sound that follows the cuts. A covers more features and repeats the date, but it looks like a templated advert and stalls on the tank and map-building shots. A picky player would watch B to the end and remember it.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B has a real hook and a memorable idea, then moves through varied places and modes, so a picky player is more likely to keep watching and want to try it. A is clearer about features and dates, but its generic opening, parked tank and dull editor section would lose viewers before the address appears.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A gives a stranger a specific reason to stop and remember the game, and it keeps changing scenery, with stronger sound. B is tidier about branding and shows more features, but its generic opening and near-still tank and map-editor stretches would lose a picky player.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B has a real hook and more varied, moving gameplay, so a picky player is more likely to keep watching and want to try it. A states the facts more clearly, but its generic opening, parked tank and editor footage make the game look dull.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_first",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B has a real hook, a twist you want to see paid off, and lets the gameplay fill the screen with one easy caption at a time. A shows more features and keeps the date up, but it feels like an advert with text piled over every shot. A picky player would watch B to the end and scroll past A.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A opens with a real twist, \"if a zombie kills you, you become the zombie\", and shows it from both sides, so there is a reason to keep watching and something to remember. Its captions are short and clean and let the game fill the screen, and the date and address land clearly at the end. B shows more of the game, including tanks and mods, but it buries the footage under permanent stacked text and generic slogans and feels like an advert to skip.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B hooks with a real game idea and pays it off, then shows each mode in clean, readable shots with sound that drops and hits along with the story. A packs in more features and keeps the date visible, but its constant wall of text and white flashes make it feel like a template ad. A picky player would watch B to the end and scroll past A.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B has a hook a player would actually stop for, cleaner screens that let the game show, and sound with more punch at the cuts. A carries more information and shows the date throughout, but it feels like a crowded feature list with slow stretches.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A has the one idea a picky player would remember and repeat, presented cleanly with more punch in the sound. B shows more of the game and keeps the date visible, but its generic opening and wall of text make it feel like a slideshow advert, and many would scroll before the good parts. The choice is fairly close.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B has a real hook and lets the game fill the screen, so it feels like something to play rather than an ad listing features. A is more thorough and keeps the date on screen, but its clutter and dull tank stretch would lose a picky player sooner.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_final",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B has a real idea: a zombie kills you and you become the zombie, shown from both sides and timed with the sound. It then runs through distinct modes with footage that proves each one, so the game looks varied and fun. A is clear and keeps the date visible, but it feels like a feature-list advert and sags with the still tank and the map flyover.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A has a real hook with a payoff, and it shows each mode in action with varied, fast shots and sound that follows the story. B is clear and shows off tanks and modding, but it feels like a templated ad with a generic opening and a slow stretch of map flyover. A is the one I would watch to the end and remember.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B has an actual idea: die to a zombie and you become one. It hooks you, pays off on screen and is backed by the sound. It then shows each mode clearly in varied places with captions that are easy to read. A gives the date more often and covers more features, but it feels like a templated ad and goes slack at the tank and the map flyover.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B has a real hook and a twist to remember, and it moves through distinct modes and places with readable one-line rules. A is clean and keeps the beta date on screen, but its generic opening, frozen tank and long map-editor stretch would get it scrolled past.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A has a real hook and a twist that makes this shooter sound different, then shows its modes with lively, varied footage. B gets the date on screen earlier, but its repetitive gun view, static tank and map-editor stretch would get it scrolled past.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B has a real hook and a memorable idea, then shows varied action with each mode explained simply. A is cleaner about the date, but its static tank and map sections would make a picky player scroll away long before the end.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_final",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A has a real hook and a payoff: you die, the sound drops, and you come back as the zombie hunting soldiers, which is something a stranger would remember. Its captions are cleaner and its shots show each mode clearly. B shows more content and repeats the date, but it feels like a cluttered feature-list advert that most people would scroll past.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B has a real hook and a payoff: a zombie kills you, then you play as the zombie, and the sound drops and slams with it. Its modes are shown through clear little action moments with captions that read at a glance. A shows more features and keeps the date up all the time, but it feels like a cluttered advert that I would scroll past.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A has a real hook and a twist that makes you want to try the game, and each shot then proves its caption. B shows more features, but it feels like a templated advert with too much text over messy first-person shots. A's sound also builds and drops with the action, while B's stays flat.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A has a real hook that gives a picky player a reason to care, then explains each mode cleanly with punchier sound and a clear call to action. B shows more features, including tanks and mods, but its generic opening, crowded text and flat audio make it easier to scroll past.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B opens with a hook that gives a player a reason to stay, explains its modes plainly and has much livelier sound. A does better at keeping the beta date on screen, but it plays like a generic feature list with slow stretches.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A gives a stranger one memorable reason to care, the become-the-zombie twist, then explains the modes cleanly in large text. B shows more features and more first-person play, but it is cluttered, generic and has dull stretches such as the tank and map flyover. A's posed shots are a real weakness, but not enough to lose.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-sonnet-5-6_medium_1_first",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B shows more of what makes the game worth trying: zombies at once, a real flag, a parade of weapons, a tank driving past and a low-gravity mod. A is clean and readable, but it opens like any other shooter and sags through a static tank and a long map split screen. Both give the date and address equally well, so B's variety and pace decide it.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A hooks faster with a zombie and an explosion, and it shows what it promises: the flag, the different weapons, the map build and the low-gravity mod. B has solid gunplay and a better tank shot, but it stays mostly in one container yard and stalls on a slow map flyover. A's flash cuts are a bit cheap, yet it makes the game look bigger and more fun to try.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B opens on a stronger image and keeps giving new things to look at: different places, a flag, a labelled weapon run, a tank rolling past and a low-gravity mod. A has clean gunplay and a slightly clearer end card, but it stays in one yard too long and stalls on a near-static map comparison. Both deliver the date and site equally well, so B wins on making the game look worth playing.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B opens with a much stronger shot and shows far more of the game, with more variety and proof of the flag mode and modding. A is tidier but spends long stretches on a parked-looking tank and two drifting aerial maps, which a picky player would scroll past.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A has the better hook and far more to look at: zombies from the first frame, named weapons, a flag and a low-gravity mod. B sounds a bit punchier and cuts more cleanly, but its generic opening, static tank and frozen map screen would lose a picky player.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B hooks far better and keeps changing, showing more of what you would actually do in the game, including weapons and a low-gravity mod. A is tidy but drags on a still tank, a static map view and a long end card, so a picky player would likely scroll away. A's somewhat punchier sound does not make up for that.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  }
+ ]
+}

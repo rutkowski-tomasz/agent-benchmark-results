@@ -56,7 +56,7 @@ if (location.hash.length > 1) document.getElementById(location.hash.slice(1))?.s
 
 /** How one looks in a row. */
 function mark(t, a) {
-	return make("img", { src: `${t.folder}/${a.id}/mark.webp`, alt: "", loading: "lazy", onerror: (e) => { e.target.style.visibility = "hidden"; } }); // One whose work does not run has none.
+	return make("img", { src: `${t.folder}/${a.id}/mark.webp`, className: t.views[0].is_tall ? "tall" : "", alt: "", loading: "lazy", onerror: (e) => { e.target.style.visibility = "hidden"; } }); // One whose work does not run has none.
 }
 
 function showTest() {
