@@ -495,7 +495,8 @@
     "claude-haiku-5-5_medium_1_final",
     "claude-opus-5-6_medium_1_final"
    ],
-   "human": null,
+   "human": "claude-opus-5-6_medium_1_final",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-opus-5-6_medium_1_final",
@@ -597,7 +598,8 @@
     "claude-haiku-5-5_medium_1_final",
     "claude-sonnet-5-6_medium_1_final"
    ],
-   "human": null,
+   "human": "claude-sonnet-5-6_medium_1_final",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-sonnet-5-6_medium_1_final",
