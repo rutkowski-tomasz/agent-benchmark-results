@@ -16,6 +16,78 @@
  ],
  "contestants": [
   {
+   "id": "claude-haiku-5-5_medium_1_first",
+   "stage": "first",
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "minutes": 9,
+   "model_minutes": 4,
+   "price_usd": 0.07,
+   "price_of_output_usd": 0.03,
+   "output_tokens": 51226,
+   "turn_count": 1,
+   "checks": [
+    {
+     "name": "The video is there",
+     "passed": true
+    },
+    {
+     "name": "It fills a phone's screen, 9 to 16",
+     "passed": true,
+     "measured": "1080 × 1920"
+    },
+    {
+     "name": "It is about 25 seconds long",
+     "passed": true,
+     "measured": "25.0 s"
+    },
+    {
+     "name": "It has sound",
+     "passed": true
+    },
+    {
+     "name": "It plays",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "claude-haiku-5-5_medium_1_final",
+   "stage": "final",
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "minutes": 16,
+   "model_minutes": 8,
+   "price_usd": 0.74,
+   "price_of_output_usd": 0.13,
+   "output_tokens": 93465,
+   "turn_count": 10,
+   "checks": [
+    {
+     "name": "The video is there",
+     "passed": true
+    },
+    {
+     "name": "It fills a phone's screen, 9 to 16",
+     "passed": true,
+     "measured": "1080 × 1920"
+    },
+    {
+     "name": "It is about 25 seconds long",
+     "passed": true,
+     "measured": "25.0 s"
+    },
+    {
+     "name": "It has sound",
+     "passed": true
+    },
+    {
+     "name": "It plays",
+     "passed": true
+    }
+   ]
+  },
+  {
    "id": "claude-opus-5-6_medium_1_first",
    "stage": "first",
    "model": "claude-opus-5-6",
@@ -161,6 +233,465 @@
   }
  ],
  "pairs": [
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_first",
+    "claude-haiku-5-5_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-haiku-5-5_medium_1_first",
+     "reason": "They are almost the same video, with the same shots, text and end card. B starts bright and cuts hard with the gunfire landing on the cut, so it feels quicker and more like a shooter, while A's fades to black drain energy and dull the first frame. A's cleaner footage without the bot-command chat is a real plus, but that text is tiny on a phone, so B wins narrowly.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-haiku-5-5_medium_1_first",
+     "reason": "These are practically the same video, with the same clips, text, order and end card. The difference is that A cuts hard while B fades through black at the start and at every change. On TikTok, A's bright first frame and gunfire landing on the cut hold attention slightly better, while B's fades make a slow edit feel slower.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-haiku-5-5_medium_1_first",
+     "reason": "These are almost the same video, with the same weak opening, shots, text and end card. B starts bright at once and cuts hard with the gunfire landing on the cut, so it moves more like a shooter TikTok, while A's dips to black make it feel like a slideshow. A's cleaner gameplay frame is a real plus, but B's stray text is tiny on a phone, so B wins narrowly.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-haiku-5-5_medium_1_final",
+     "reason": "The two are almost the same film, but A's team-fight footage has no chat or admin command lines, while B's shows them for the whole section. A player would notice that and read it as a bot test. B's punchier hard cuts do not make up for it, though both share a poor opening.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-haiku-5-5_medium_1_first",
+     "reason": "The content is effectively identical, so the difference is in the transitions. A's full-brightness first frame and hard cuts feel a bit punchier and more like a shooter than B's fades and dips. The margin is very small, and neither is a strong TikTok.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-haiku-5-5_medium_1_final",
+     "reason": "The two films are almost the same, and both have a poor opening and a quiet ending. A wins narrowly because its team-fight footage is free of the debug-like log text that B leaves on screen, which a picky player would read as a dev build with bots. B's harder cuts don't make up for that.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_first",
+    "claude-opus-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A looks like a real game ad made for TikTok: a strong zombie hook with a twist, full-screen action, varied modes and a clear end card. B opens on what looks like an unfinished test scene and then shows small, slow, letterboxed clips with weak sound. A makes me want to try the game, while B makes it look unfinished.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B looks like a real game trailer made for a phone: full-screen action, a strong zombie hook, varied modes and maps, and sound that follows the cuts. A looks like letterboxed development footage, starting with an effect in an empty editor scene and dragging through long, small clips. Both give the beta date and site clearly, but only B makes a stranger want to sign up.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A hooks at once with a clear twist, fills the phone screen with varied action, and ends on a readable date and address. B opens on what looks like a broken test scene, then shows small, slow, letterboxed clips with debug text and near-silent stretches. A makes the game look worth trying, while B makes it look unfinished.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A fills the phone with action from the first frame, has a real hook and ends on a clear date and address. B opens on what looks like a broken test scene and shows the game small, cluttered and unfinished, which would put a player off.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B hooks at once with a zombie attack and a clear twist, fills the phone with varied action, and keeps its sound up through the date and URL. A opens on what looks like a broken test scene, shrinks the game into a strip, shows placeholder-looking arms and goes nearly silent at the end.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A looks like a game worth trying: it opens on action with a real hook, fills the phone screen with varied modes and ends on a large, readable call to sign up. B opens on an empty grey scene, shrinks its gameplay into a strip with placeholder-looking art and goes quiet before the end.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_first",
+    "claude-opus-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A hooks with a clear, fun twist and fills the phone screen with varied, staged action that shows what each mode is. B opens on what looks like a developer test, shrinks its gameplay to a strip and lets shots drag with weak sound. Both give the date and site correctly, but only A makes me want to sign up.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B looks like a real game trailer made for a phone: full-screen action, a strong \"you become the zombie\" hook, varied maps and modes, and a clear call to action. A looks like leftover test clips in a template, with a dead opening, small footage and a static map shot. Both give the date and site, but only B makes me want to go there.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A looks like a real game ad: a strong zombie twist in the first seconds, full-screen action, and each mode shown and explained in a few words. B opens on what looks like an unfinished engine test, then shows small letterboxed clips with long dull stretches and almost no sound at either end. Both give the beta date and address, but only A makes me want to go there.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A shows the game full-screen with a real hook, varied action, modes explained in plain words and a bold, readable beta call to action. B opens on what looks like a broken scene, shrinks the gameplay into a small strip with placeholder-looking art, and goes nearly silent for the ending, which would put a picky player off.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B looks like a game someone could want: full-screen action, a real hook, varied maps and modes, and a clear end card with sound behind it. A opens on what looks like a test scene, shows the game in a small strip with placeholder-looking arms, and goes nearly silent at the end.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A opens on action with a real twist, fills the phone screen, shows varied modes and ends on a clear, readable call to action. B opens on what looks like a broken scene and shows the game small and repetitive, so a picky player would likely think it unfinished.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_first",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A looks like a real game advert: full-screen action from the first frame, a new thing to see every few seconds, and the beta date always on screen. B opens on a grey test scene and squeezes small, unfinished-looking footage into a strip, which makes the game look cheap. Both give the date and address, but only A makes me want to go there.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B looks like a real game trailer made for a phone: full-screen firefights, a tank, zombies up close, and the beta date always visible. A looks like development clips pasted into a template, starting with a puff of smoke in an empty editor scene. B also has music that holds it together, while A swings from near silence to raw gun noise and back.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A looks like a real game ad: full-screen action from the first frame, varied beats with a tank and zombies, and the beta date always on screen. B opens on what looks like a broken test scene, then shows tiny letterboxed clips with long reloads and placeholder-looking arms. Both give the date and site, but only A would make a player want to go there.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A shows the game full-screen with real variety, a readable hook and a clear sign-up card. B opens on what looks like a broken test scene, shrinks the gameplay and shows placeholder-looking arms, which would put a picky player off.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B shows the game full-screen with action from the first frame, keeps sound throughout and ends on a bold, readable call to action. A opens on what looks like an unfinished test scene, shrinks its gameplay to a strip and goes nearly silent for the ending.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A looks like a game worth trying: full-screen action, close-up zombies, clear headlines and a strong date and address card. B opens on what looks like a broken test scene, shrinks its gameplay to a strip with placeholder-looking arms, and goes nearly silent for the call to action.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_first",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B looks like a real game trailer made for a phone: full-screen action, a zombie in the first frame, varied modes and weapons, and the beta date always visible. A looks like developer test footage in a small box, opening on a grey plane with a puff of smoke and then lingering on two clips and a still map. Both give the date and site, but only B makes me want to go there.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A looks like a real game trailer made for a phone: full-screen action, quick variety, tanks, zombies and mods, with the date always visible and a strong end card. B looks like raw test clips dropped into a template, with a terrible first shot, tiny footage and long dull holds. A makes me want to try the game, while B makes it look unfinished.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B looks like a real game trailer made for a phone: full-screen action, a strong zombie opening, and a new thing to see every few seconds, with the beta date always visible. A looks like developer test clips dropped into a template, with a dead opening, placeholder arms and a static map. Both give the date and site clearly, but only B makes me want to play.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B looks like a game worth trying: full-screen action from the first second, much more variety, and the beta date on screen throughout. A opens on what looks like a test scene, shrinks the gameplay to a small strip with placeholder-looking arms, and goes nearly silent for its last third.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A fills the phone screen with action from the first frame, explains the game through varied shots, and keeps the beta date visible before a clear end card. B opens on what looks like a broken scene, shrinks its footage to a small strip with placeholder-looking arms, and goes nearly silent for the ending.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B shows a game a player might want: full-screen action, zombies, tanks, weapons and modes, with the beta date always visible and a clear address at the end. A opens on what looks like a broken test scene, shrinks its gameplay into a small strip and goes nearly silent before the call to sign up.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_final",
+    "claude-opus-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B looks like a real game trailer made for a phone: full-screen action, a hook with a real idea behind it, varied modes and places, and sound that drives the cuts. A looks like a slideshow of small landscape clips, and it opens on an unfinished effects test that makes the game look cheap. Both give the beta date and site clearly, but only B makes me want to go there.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A feels like a real TikTok: a strong zombie twist as the hook, full-screen action, varied modes and a clear end card with the date and site. B looks like a slideshow of raw captures, opening on a grey test scene and showing tiny gameplay in a strip. A makes me want to try the game, while B makes it look unfinished.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B looks like a real game trailer made for a phone: full-screen action, a hook with a twist, varied maps and modes, and a clear beta card. A looks like a slideshow of small test clips, starting with an effect on an empty grey plane. Both give the date and site, but only B makes me want to play.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B opens with a real hook, fills the screen with action and keeps its sound going to a clear, large call to action. A starts on what looks like a broken scene, shows the game in a small strip and goes almost silent for its last third.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A shows the game full-screen with action from the first frame, a real hook, varied modes and a clear beta card. B opens on what looks like a broken test scene, shrinks its gameplay to a small strip and shows placeholder-looking arms, which would put a picky player off.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B opens on a real hook, fills the phone screen with varied action and keeps its sound going, and its date and URL are large. A starts on what looks like a test scene, shrinks the game into a strip and shows placeholder-looking arms, which would put a picky player off.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_final",
+    "claude-opus-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A looks like a real game TikTok: it hooks with a clear twist, fills the phone screen with action and shows each mode instead of listing it. B looks like a slideshow of raw widescreen clips, and it opens on what seems to be an unfinished effects test. Both give the date and address, but only A makes a stranger want to go there.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B looks like a real game trailer made for a phone: full-screen action, a strong zombie-twist hook, varied maps and modes, and a clear call to sign up. A looks like a slideshow of small widescreen clips that starts with an editor test explosion and goes nearly silent at the end. Both give the beta date and site, but only B makes me want to play.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A opens on a zombie in your face with a twist that makes you want to see the next line, then shows four modes in full-screen, varied, punchy footage. B starts on what looks like an engine test and then plays small, slow landscape clips between blurred bars. Both give the date and address, but only A makes the game look worth signing up for.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A shows a game worth trying: a strong infection hook, varied full-screen action across several modes, and an unmissable date and website. B opens on what looks like a test scene, shrinks its gameplay into a small strip and goes nearly silent before the call to action, so a picky player would scroll past at once.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B opens with a real hook, fills the phone with varied action and keeps its sound up to a clear, bold call to action. A starts on what looks like an unfinished test scene, shrinks the game into a strip and goes nearly silent before the end. A picky player would want B representing the game.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A fills the phone screen with varied action, opens on a zombie twist worth staying for, and ends on a date and address you can't miss. B opens on what looks like a broken test scene, shrinks its gameplay to a strip with placeholder-looking arms, and goes nearly silent before the call to action.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_final",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A looks like a real game ad: full-screen action from the first frame, varied scenes with a tank and zombies, and the beta date always on screen. B opens on what looks like an unfinished editor test, then shows tiny letterboxed clips with mannequin arms and long reloads. A makes the game look worth trying, while B makes it look unfinished.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B looks like a real game ad: full-screen combat from the first frame, then a tank, zombies and map building, with the beta date always visible and a strong end card. A opens on what looks like an editor test and then shows small letterboxed clips with long reloads and placeholder arms, which makes the game look unfinished. B also has sound that runs through the whole video, while A's nearly vanishes at both ends.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A looks like a real game trailer made for a phone: full-screen fights, a tank, zombies and a strong end card with the date and address. B opens on what looks like an unfinished engine test and then shows its gameplay in a small strip full of reloading. A gives a stranger more reasons to play and makes the beta much harder to miss.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A shows the game full screen with strong, varied footage, sound that stays up to the end, and a clear, large call to action. B opens on what looks like a broken test scene, shrinks the gameplay to a strip and shows placeholder-looking arms, which would put a picky player off the game.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B shows the game full screen from the first frame, with enemies, a tank and close-up zombies, and keeps the beta date visible throughout. A opens on what looks like a broken test scene and then squeezes its footage into a small strip, so a picky player would likely never reach its end card.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A fills the phone screen with real combat from the first frame, shows more of the game, and keeps the beta date in view with a strong closing card. B opens on what looks like a broken test scene, shrinks its gameplay to a strip and shows placeholder-looking arms, any of which would lose a picky player.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_final",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A looks like a real game trailer made for a phone: full-screen action, fast variety and the beta date always in view. B opens on an empty editor scene, shrinks its few long clips into a strip and goes quiet for the last third. A player would want to try the game after A and would likely scroll past B.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B looks like a real game trailer made for a phone: full-screen action, a strong zombie opening, lots of variety and a clear call to sign up. A opens on what looks like a broken test scene and then shows a few long, tiny clips with bars around them. A's text is tidy, but only B would make a player want to get into the beta.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A looks like a real game trailer made for a phone: full-screen action, quick variety, and a zombie and explosion in the first frame. B looks like raw test clips dropped into a template, with an empty grey opening, tiny footage and long dull holds. Both give the date and address, but only A makes you want to sign up.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A fills the phone with varied, readable action from the first second and keeps the beta date on screen, ending on a clear call to sign up. B opens on an empty test scene, shrinks the game into a small strip and goes nearly silent for its final third.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B shows the game full screen with action from the first frame, covers far more of what you can do, and keeps the beta date visible with a bold end card. A opens on what looks like a test level, shrinks the gameplay to a strip and goes nearly silent for its last third.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A shows a game with variety and action full-screen, and keeps the beta date in view throughout before a clear sign-up card. B opens on what looks like a test scene, shrinks its footage, shows placeholder-looking arms and goes nearly silent at the end. A picky player would be far more likely to want the game after A.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
   {
    "pair": [
     "claude-opus-5-6_medium_1_first",
@@ -370,7 +901,8 @@
     "claude-opus-5-6_medium_1_final",
     "claude-sonnet-5-6_medium_1_final"
    ],
-   "human": null,
+   "human": "claude-opus-5-6_medium_1_final",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-opus-5-6_medium_1_final",

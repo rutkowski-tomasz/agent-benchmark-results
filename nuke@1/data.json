@@ -27,6 +27,58 @@
  ],
  "contestants": [
   {
+   "id": "claude-haiku-5-5_medium_1_first",
+   "stage": "first",
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "minutes": 10,
+   "model_minutes": 7,
+   "price_usd": 0.58,
+   "price_of_output_usd": 0.17,
+   "output_tokens": 85245,
+   "turn_count": 1,
+   "checks": [
+    {
+     "name": "A player sets it off by typing /nuke",
+     "passed": true
+    },
+    {
+     "name": "It can be seen from near",
+     "passed": true
+    },
+    {
+     "name": "It can be seen from far away",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "claude-haiku-5-5_medium_1_final",
+   "stage": "final",
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "minutes": 14,
+   "model_minutes": 9,
+   "price_usd": 1.08,
+   "price_of_output_usd": 0.22,
+   "output_tokens": 107025,
+   "turn_count": 9,
+   "checks": [
+    {
+     "name": "A player sets it off by typing /nuke",
+     "passed": true
+    },
+    {
+     "name": "It can be seen from near",
+     "passed": true
+    },
+    {
+     "name": "It can be seen from far away",
+     "passed": true
+    }
+   ]
+  },
+  {
    "id": "claude-opus-5-6_medium_1_first",
    "stage": "first",
    "model": "claude-opus-5-6",
@@ -132,6 +184,465 @@
   }
  ],
  "pairs": [
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_first",
+    "claude-haiku-5-5_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-haiku-5-5_medium_1_final",
+     "reason": "To the eye the two are practically the same nuke, with the same countdown, fireball, short-lived cloud and haze. The real difference is the sound: A's blast swells into a heavy rumble louder than the siren and rolls on, while B's fades away weakly. A player would rather have A, which also has a marginally fuller mushroom cap.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-haiku-5-5_medium_1_final",
+     "reason": "To the eye the two are nearly the same nuke, with the same countdown, flash, fire column and short-lived cloud. The real difference is the sound: B's blast swells into a heavy second boom that is louder than the siren and rolls on longer, while A's only fades away. A player would rather have the one that hits harder, so B wins by a modest margin.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-haiku-5-5_medium_1_final",
+     "reason": "To the eye the two are almost the same nuke, with the same countdown, flash, fireball and weak, short-lived cloud. The difference is the sound: A has a heavy second wave of bass that peaks above the siren and rolls off, while B's blast just fades away after the flash. A also holds a slightly fuller mushroom shape, so it is the one I would rather have in the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-haiku-5-5_medium_1_final",
+     "reason": "The pictures are effectively identical, so sound decides it. A's blast has a second, much bigger hit and a fuller rolling tail, while B's just fades from the siren's level.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-haiku-5-5_medium_1_final",
+     "reason": "The two look the same in every view, so sound decides it. B has a big delayed boom that hits louder than the siren and rolls on longer, while A's blast fizzles below its own warning. Both still fall well short of \"the most impressive thing in the game\".",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-haiku-5-5_medium_1_final",
+     "reason": "The pictures of the two are practically indistinguishable, so sound decides it. A follows the detonation with a much bigger second boom that rolls off, while B's just fades from the first cracks. It is a clear but modest edge, and both are underwhelming as a nuke.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_first",
+    "claude-opus-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A feels like a real killstreak finale: the sky turns, a warhead falls, a blinding dome lights the map, a dust wall hits and a true mushroom cloud towers over it, with sound that builds, pauses, slams and rumbles on. B is a large ordinary explosion under a blue sky whose cloud shrinks to a brown puff, and the caller barely sees it. A's forced cutscene and quick return to sunshine are small faults next to that.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B feels like a real killstreak nuke: the sky turns, a missile falls, a giant dome lights the map, and everyone watches a convincing mushroom cloud rise. Its sound builds, hits twice and rolls on, while A's flat siren is as loud as its blast. A's nuke looks like a large ordinary explosion whose smoke turns into a floating blob and vanishes, and the caller hardly sees it at all.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A feels like a Call of Duty nuke from start to finish: the sky turns, a warhead falls, the horizon lights up, the wave arrives, and everyone sees a convincing mushroom cloud with a long rolling roar. B is a large explosion with a banner and a flat siren; its cloud looks small and falls apart into a floating smudge, and the player who called it sees only yellow glare. A's forced cutscene and quick return to blue sky are minor next to that.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A has a real build-up, a recognisable mushroom cloud with shockwave rings, and a sound that hits twice and rolls on. B looks like a large fuel fire that turns into a floating smoke blob and then goes silent. A still needs lasting damage and a better cloud, but it is clearly the one a player would want.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B has a real build-up, a recognisable mushroom cloud that every player gets to see, and a sound that swells, hits twice and rolls on. A is a countdown, a flash and a fire column that fades to an empty sky and silence.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A has the dread, the missile, a recognisable mushroom cloud and shockwave, and sound that builds, hits and rolls on. B is a text banner followed by a big fire that turns into a floating smudge, with a blast that sounds weaker than its own siren. A's forced cinematic and clean recovery are real faults, but it is plainly the nuke a player would want.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_first",
+    "claude-opus-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A feels like a real killstreak finale: the sky turns, a missile falls, the dome and dust wall roll out, and a mushroom cloud with lightning stands over a burning map, with sound that builds, pauses and slams. B is a banner, a white flash and a mid-sized fireball whose cloud shrinks to a floating blob, and the player who called it barely sees anything. A's forced cutscene is a small price for something far more impressive.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B feels like a real killstreak finale: the sky turns red, a missile falls, and a blinding dome gives way to a dust wall and a lasting mushroom cloud, with sound that builds, pauses and hits hard. A is a banner, a flat siren and a modest fire puff that shrinks into a floating blob, and the player who called it barely sees a nuke. B's forced cutscene and undamaged buildings are small complaints next to that.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A is a full event: a darkening sky, a falling warhead, a giant dome, a dust wall, a lasting mushroom cloud and a map on fire, with sound that builds, pauses and slams. B is a basic countdown and a medium explosion whose cloud shrivels away in seconds, and the player who sets it off barely sees it. Even with its forced camera, A is clearly the one a player would want.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A is a staged event: a darkening sky, an incoming missile, a whole-map blast with dust, fire and a mushroom cloud, and sound that builds and rolls on. B is a banner and siren followed by a flash and a fire column that soon fades into nothing. A has real faults in scale and its forced cutaway, but it is far closer to the most impressive thing in the game.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B is far ahead: a frightening build-up with a reddening sky and a falling missile, a real mushroom cloud with a dust wave and fires, and sound that slams and keeps rolling. A is a text countdown, a white screen and a fire column that drifts away and leaves nothing.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A has a frightening countdown, a shock dome, dust wall, mushroom cloud, fires and a long rolling roar, so it feels like a killstreak that ends the match. B is a flash and a fire column that turns into a floating smudge and disappears, with thin sound. A's forced cinematic and small cloud are real faults, but a player would still much rather have A.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_first",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A delivers a real event: a frightening countdown, a falling warhead, a detailed mushroom cloud with a rolling dust ring under a red sky, and sound that builds, hits twice and roars on. B happens in the actual world, which is nice, but it looks like a medium fuel explosion, its smoke shrinks into a floating blob, and the person who called it sees only yellow glare. Despite A's canned camera and abrupt clean return, a player would much rather have A.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B delivers a real nuke event: a tense countdown, a falling warhead, a rolling dust wave and a proper mushroom cloud that every player gets to see, with sound that builds, hits and rolls on. A has a decent fireball up close, but from afar it is a small puff that becomes a floating brown blob, and the caller sees only yellow glare. B's cutaway and clean reset are weaknesses, but it is far more impressive.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A feels like the real Call of Duty nuke: a tense countdown, a falling warhead, a blinding flash, a rolling dust wave and a detailed mushroom cloud under a red sky, with sound that builds, hits twice and rolls on. B is honest in-world work with a good fire column at 90 metres, but its cloud is small and soon a floating brown puff, and the player who calls it in never sees it. A's sudden return to a clean sunny map is a letdown, but it is by far the more impressive show.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A delivers the killstreak moment: a tense countdown, an incoming missile, a clear mushroom with a ground wave, and sound that builds, hits and rolls. B's caller only sees containers turn yellow, and its cloud dissolves into a floating blob, despite a nicer close-up fire column and lingering haze.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B gives a tense countdown, a real mushroom cloud with a ground wave on any map, and sound that builds, slams and rolls on. A shows no nuke at all to the player in the container map and its cloud turns into a floating brown ball. B's spotless aftermath is its worst fault, but it is still clearly the one to have in the game.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A gives the thing a player asked for: a tense countdown, a falling warhead, a real mushroom cloud under a red sky, and sound that builds, slams and rumbles. B keeps you in your own eyes and leaves a hazier map, but its cloud collapses into a floating blob and its audio is weak, so it is nowhere near the most impressive thing in the game.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_first",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B is a complete event: a falling warhead, a silence, a flash, a dust wall, a ring of fire and a lasting mushroom cloud, with sound that builds, hits and rolls on. A is a basic countdown followed by an ordinary explosion that turns into a floating smoke blob, and the player who calls it in sees only a yellow screen. Despite its heavy red filter and abrupt ending, B is far closer to the most impressive thing in the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A feels like a real killstreak finale: a falling warhead, silence, a huge hit, a towering mushroom cloud, a dust wall and a title card, with sound to match. B is a banner and a siren followed by a modest explosion that the caller cannot even see, and its smoke floats away in seconds. A's forced cutscene and sudden return to a sunny map are real faults, but it is far more impressive to see and hear.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B plays as a complete event: a falling warhead, a flash, a dust wall, a ring of fire and a towering mushroom under a red sky, with sound that builds, drops silent and then hits hard. A is a text countdown followed by a mid-sized explosion that shrinks into a floating brown ball, and the player who calls it sees only a yellow glare. Despite the forced cutscene and the clean reset, B is far more impressive and much closer to the Call of Duty killstreak.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B delivers what was asked for: a visible incoming warhead, a huge flash, dust wall, fire wave and mushroom cloud, and sound that builds, hits and rolls on. A is mostly a countdown banner, a yellow wash and a modest fire column that fades into a soot ball. B's clean snap back to a sunny map is a real weakness, but not nearly enough to change the result.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A delivers a real nuke moment: a falling warhead, a flash, a mushroom cloud, a red sky and a long rolling sound. B's blast is a brief column of fire that the caller can't even see, with thin sound, though it does keep you in your own view and leaves some haze behind.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B delivers a real nuke: a visible incoming warhead, a map-wide blast, a red sky, a proper mushroom cloud and a sound that builds, slams and rolls on. A is a countdown, a white flash and a fire column that fades into a brown puff. B's forced cutscene and clean-map ending are real faults, but a player would still much rather have it.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_final",
+    "claude-opus-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B feels like a real nuke event: a darkening sky, a falling missile, a flash with hard shadows, a shock wave and a grand mushroom cloud that everyone gets to see, with sound that builds, hits twice and rolls on. A is a decent big explosion up close, but it is small from afar, its cloud shrivels into a floating blob, and the caller sees little more than a yellow screen. B's forced cinematic and quick return to sunshine are minor next to that.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A feels like a real killstreak finale: the sky turns, the missile falls, the flash throws hard shadows, and a convincing giant mushroom cloud is shown to every player with a long rolling roar. B has a strong fire column up close, but from afar it is just a large explosion whose smoke becomes a floating blob, and the caller sees almost nothing. A is clearly the more impressive to see and to hear, despite taking the camera away.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B feels like a real nuke event: the sky reddens, a missile falls, a blinding dome lights the whole map, the shock wave arrives late, and a detailed mushroom cloud is shown to everyone. A is a plain countdown followed by a medium-sized fire that turns into a floating brown blob, and the player who calls it sees only a yellow screen. B's sound also builds, hits twice and rolls on, while A's is a flat siren and a short boom.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B has real dread, a visible missile, an unmistakable mushroom cloud with shockwave and a far bigger, longer sound. A is a countdown banner followed by a fire column and a colour filter, and from the alley you never see the bomb. B's clean aftermath and forced cutaway are real faults, but a player would still much rather have B.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A has a threatening countdown, a visible missile, a real mushroom cloud and a sound that builds, slams and keeps rolling. B looks like an ordinary large explosion whose cloud turns into a floating blob and disappears. A's camera takeover and quick return to sunshine are real faults, but it is far closer to \"the most impressive thing in the game\".",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B makes you dread it with a reddening sky and incoming missile, then delivers a huge shock dome, a proper mushroom cloud and a long rolling sound. A is a text timer followed by a glare, a fire column and a smoke ball that drifts off. B's aftermath is thin, but it is far closer to the most impressive thing in the game.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_final",
+    "claude-opus-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A is a complete spectacle: a darkening sky, a falling warhead, a glowing dome, a rolling dust wall, a proper mushroom cloud and burning ruins, with sound that builds, pauses and thunders on. B has a decent fire column up close, but it looks like a large ordinary explosion from afar, its cloud shrinks to a floating blob, and the player who called it sees only a yellow glare. Even with the forced cutscene, A is clearly the one a player would want.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B feels like a real killstreak event: the sky burns orange, a warhead falls, and a cinematic shows a map-wide blast with a dust wall, a lasting mushroom cloud and fires. Its sound builds, pauses and then hits hard with a long roll. A is a basic countdown and a mid-sized explosion whose cloud becomes a floating blob and disappears, and the player who calls it in barely sees it.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A feels like a real event: the sky turns, the warhead falls, the dome and dust wall hit, and a mushroom cloud with rings and lightning rises over a burning map, with sound that builds, pauses and slams. B is a banner, a white flash and a medium-sized explosion whose cloud turns into a floating blob, and the player who set it off hardly sees it. A's forced cutscene is a small price for something far more impressive.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A is an event: the sky turns, a missile falls, dust swallows the map, and it burns afterwards to a long rolling roar. B has a decent fire column up close, but a flat warning, a short boom and a cloud that evaporates over an untouched map. A's cutscene and weak mushroom cap are real faults, but it is still far closer to \"the most impressive thing in the game\".",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B has a real build-up with a reddening sky and a falling missile, a much larger and more layered blast, burning wreckage, and a boom that keeps rolling. A is a banner, a modest fireball and a floating smoke ball that leaves nothing behind. A player would clearly rather have B, despite its camera takeover.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A has real dread, a falling warhead, a staged blast you actually see even from the alley, a lasting aftermath and a sound that builds and rolls. B has a good fire column up close, but otherwise it is a banner, a flash and a puff that fades away. The cutaway in A is a fair complaint, but it is still far the more impressive nuke.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_final",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A delivers the full killstreak spectacle every time: a tense countdown, a falling warhead, a white-out, a rolling dust wave and a detailed mushroom cloud under a red sky, with sound that builds, hits and rolls on. B is more physically present in the world and impressive from 90 m, but its caller sees only overexposed yellow walls, and from afar the cloud is a small blob that soon disappears. Despite A's canned camera and clean reset, a player would much rather have A.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B delivers a real nuke moment: a tense countdown, a falling warhead, a convincing mushroom cloud with a sweeping dust wave under a red sky, and sound that builds, hits and rolls on. A has a decent fire column up close and keeps the blast in the world, but its caller sees only yellow glare, and its cloud soon turns into a shrinking brown blob. B's cutscene and abrupt return to a clean map are real weaknesses, yet it is clearly the more impressive one to have in the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A feels like a real killstreak finale: a tense countdown, a falling warhead, a blinding flash and a detailed mushroom cloud under a red sky, with sound that builds, hits twice and rolls on. B is honest in-world and keeps a gloomy light afterwards, but its cloud is small and blurry, falls apart into a floating blob, and cannot be seen by the player who called it. Despite the cutscene and the too-clean return, A is by far the more impressive one to have in the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A delivers the event that was asked for: a tense countdown, an incoming missile, a clear mushroom cloud with a ground wave, and sound that builds, hits and rolls on. B keeps you in first person and leaves a gloomy haze, but its blast is small or unseen and its sound is thin. A's cutscene and clean-sky reset are real faults, but a player would still much rather have A.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B builds real dread, shows a proper mushroom cloud and ground wave on both maps, and sounds far bigger, so it feels like a killstreak finale. A has an honest in-world view and a lingering gloom, but its countdown is dull, its blast is invisible among the containers, and its cloud floats off like a balloon.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A has a tense countdown, an unmistakable mushroom cloud with a ground wave, and a sound that builds, hits and rolls on, so it feels like a killstreak event. Its cutaway and clean reset are real faults, but B's small, vanishing explosion and weak sound fall well short of \"the most impressive thing in the game\".",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_final",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A is a real event: a falling warhead, a silence, a huge flash, a detailed mushroom cloud with a dust wall and fire ring, and sound that builds, hits and rolls on. B is a banner, a flash and a modest blurry fire column that shrinks to a floating brown puff, and the caller barely sees it. A's forced cutscene and its sudden return to a clean map are faults, but it is far closer to the most impressive thing in the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B is a real event: a falling warhead, a silence, a huge hit, a dust wall, a ring of fire and a towering mushroom cloud that everyone gets to see, with sound that builds and rolls on. A is a text countdown followed by a modest explosion whose cloud shrinks to a floating blob, and the player who called it hardly sees it. B's forced cutscene and abrupt return to normal are real faults, but it is far more impressive and much closer to the Call of Duty killstreak.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A is a full spectacle: a falling warhead, a blinding flash, a fire wave and a towering mushroom cloud under a red sky, with sound that builds, drops silent, hits and rolls on. B is a banner, a flash and a modest fire column that becomes a floating smoke blob, and the player who called it does not even see the cloud. A's forced cutscene and sudden return to normal are real faults, but it is by far the one a player would want.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A delivers a falling warhead, a sky-changing mushroom cloud and a long, heavy soundtrack, which is close to what \"most impressive thing in the game\" asks for. B is a text countdown, a short fire column and a brief boom, and from where the player stood you barely see an explosion at all. A's forced cutscene and clean-map reset are real faults, but a player would still much rather have it.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B has a falling warhead, a far richer blast with shock dust, fire and a lightning-lit mushroom under a red sky, and sound that builds and rolls, and it can be seen on the closed-in container map. A has a decent fireball outdoors, but its countdown is dull, a player among the containers only sees a yellow wash, and its cloud fizzles into a floating blob. B's forced cinematic and clean reset are real faults, but a player would still rather have B.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A delivers a spectacle: a visible warhead, a huge red-sky mushroom cloud, a fire wave and a long, heavy soundtrack. B's caller never even sees the explosion, and from outside it is a modest fire that turns into a floating brown blob. A's snap back to a clean map is a real fault, but not enough to lose.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
   {
    "pair": [
     "claude-opus-5-6_medium_1_first",
@@ -341,7 +852,8 @@
     "claude-opus-5-6_medium_1_final",
     "claude-sonnet-5-6_medium_1_final"
    ],
-   "human": null,
+   "human": "claude-sonnet-5-6_medium_1_final",
+   "saw_judges": true,
    "judges": [
     {
      "first": "claude-opus-5-6_medium_1_final",
