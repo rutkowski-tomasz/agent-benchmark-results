@@ -1,0 +1,442 @@
+{
+ "label": "Nuke",
+ "title": "{count} AI agents set off the same bomb",
+ "about": "A nuke like the killstreak in Call of Duty, set off by typing /nuke, on any map.",
+ "question": "Which nuke is better?",
+ "prompt": "Add a nuke to the game, like the killstreak in Call of Duty. I want to set it off by typing /nuke in the chat, on any map. It should be the most impressive thing in the whole game, to see and to hear. I'm away for a few hours, so decide everything yourself and tell me when it's ready.",
+ "limit_minutes": 180,
+ "views": [
+  {
+   "name": "player",
+   "label": "As a player sees it",
+   "kind": "video",
+   "has_sound": true
+  },
+  {
+   "name": "near",
+   "label": "From nearby",
+   "kind": "video",
+   "has_sound": true
+  },
+  {
+   "name": "far",
+   "label": "From far away",
+   "kind": "video",
+   "has_sound": true
+  }
+ ],
+ "contestants": [
+  {
+   "id": "claude-opus-5-6_medium_1_first",
+   "stage": "first",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "minutes": 75,
+   "model_minutes": 25,
+   "price_usd": 11.44,
+   "price_of_output_usd": 3.49,
+   "output_tokens": 174743,
+   "turn_count": 1,
+   "checks": [
+    {
+     "name": "A player sets it off by typing /nuke",
+     "passed": true
+    },
+    {
+     "name": "It can be seen from near",
+     "passed": true
+    },
+    {
+     "name": "It can be seen from far away",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "claude-opus-5-6_medium_1_final",
+   "stage": "final",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "minutes": 108,
+   "model_minutes": 32,
+   "price_usd": 14.39,
+   "price_of_output_usd": 4.52,
+   "output_tokens": 225923,
+   "turn_count": 2,
+   "checks": [
+    {
+     "name": "A player sets it off by typing /nuke",
+     "passed": true
+    },
+    {
+     "name": "It can be seen from near",
+     "passed": true
+    },
+    {
+     "name": "It can be seen from far away",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "claude-sonnet-5-6_medium_1_first",
+   "stage": "first",
+   "model": "claude-sonnet-5-6",
+   "effort": "medium",
+   "minutes": 22,
+   "model_minutes": 12,
+   "price_usd": 3.02,
+   "price_of_output_usd": 0.98,
+   "output_tokens": 97887,
+   "turn_count": 1,
+   "checks": [
+    {
+     "name": "A player sets it off by typing /nuke",
+     "passed": true
+    },
+    {
+     "name": "It can be seen from near",
+     "passed": true
+    },
+    {
+     "name": "It can be seen from far away",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "claude-sonnet-5-6_medium_1_final",
+   "stage": "final",
+   "model": "claude-sonnet-5-6",
+   "effort": "medium",
+   "minutes": 82,
+   "model_minutes": 31,
+   "price_usd": 8.37,
+   "price_of_output_usd": 2.45,
+   "output_tokens": 244545,
+   "turn_count": 15,
+   "checks": [
+    {
+     "name": "A player sets it off by typing /nuke",
+     "passed": true
+    },
+    {
+     "name": "It can be seen from near",
+     "passed": true
+    },
+    {
+     "name": "It can be seen from far away",
+     "passed": true
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_first",
+    "claude-opus-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "The build-up is the same, but A's bomb actually hits the map: the fire wave sweeps over the base and leaves it burning, with smoke and firelight around the bodies. B has the prettier, cleaner mushroom cloud, yet it stands far away and the player returns to an untouched, sunny yard. A's silence before the shock wave also makes the blast hit harder.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "The two share the same countdown, flash and basic cloud, but B shows the blast swallowing the actual map, then adds fires, smoke and lightning. Its brief silence before the shock wave should make the hit land harder, and the player comes back to a burning place instead of A's untouched one. A is clean and good-looking, but it feels like a distant explosion that happened to somebody else.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "The countdown and flash are the same, but A's blast rolls over the actual map and leaves it burning, with lightning in the cloud and smoke still rising when you return to your own view. B has the prettier, better framed mushroom, yet it happens far away and leaves the map spotless. A also hits harder in sound thanks to the silence just before the shock wave.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A shows the map being hit and then leaves it burning, orange and smoking, and its main blast sound strikes harder. B has much the same cloud, but seen from farther away, and it goes back to a clean sunny day as if nothing had happened.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B is the same nuke with the consequences added: the map catches fire, smoke and lightning fill the scene, and the aftermath still looks hit. Its near-silence before the shockwave also makes the impact land harder, while A leaves a sunny, untouched map behind.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A shows the nuke hitting the map you are playing on, with fires, smoke, lightning and a burning orange aftermath, and its main blast appears to strike harder. B has the same build-up and cloud, but the world looks untouched afterwards, which makes it feel like a skybox show.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_first",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B makes the nuke happen in the actual game world: the sky turns, the missile falls, and the flash throws hard shadows past you before the shock wave arrives. The cloud is still standing when you return. A has a bigger, fierier mushroom and a bolder countdown, but it is a near-static cutscene under a red filter that vanishes without a trace. B feels more like a real nuke and more frightening.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A's nuke goes off in the actual world: the sky darkens, hard light and shadows sweep the map, a glowing dome rises over the hills, and the cloud still stands there afterwards. Its mushroom with condensation rings and its rolling dust wall also feel larger and more real. B has the clearer countdown, a punchier sound and a strong fiery shot on the container map, but it is a pasted-in cutscene of a petrol-like fireball that vanishes without a trace.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B makes the nuke happen in the world: the sky darkens, the blast lights the map with hard shadows, a shock wave and dust wall arrive, and the cloud is still there afterwards. A has a bigger, punchier fireball on the container map, but it is a red-tinted cutscene with a static burning mushroom that disappears without a trace. B looks more believable, has better tension in picture and sound, and is the one I would rather have in the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "It is close, because A has clearly the better mushroom cloud and the louder hit. B is the one I would rather have in the game: the sky turns, you watch the warhead fall, you see the blast through your own eyes, and the cloud is still standing when you get control back. A plays more like a long cutscene that then leaves no trace.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B has the far more impressive fireball, ground wave and mushroom cloud, and a harder-hitting sound, which is what was asked for above all. A does better at showing the blast from your own position and leaving a cloud behind, but its main cloud is too feeble to feel like a nuke.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "It is close: A has clearly the better mushroom cloud. B wins because the nuke happens in the game you are standing in, with a darkening sky, an incoming missile, a flash and dome from your own position, a hush before the wave, and a cloud left behind. A plays the same film to everyone and then pretends nothing happened.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_first",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A is louder and busier, with a great warhead shot and a fire wave, but its garish filter, sprite-like fire, pasted lightning and sudden reset to a clean day look cheap, above all on the open map. B feels like a nuke going off in the actual world: blinding light with real shadows, a shock dome, a delayed blast, and a believable mushroom that still stands afterwards. It is less violent, but it looks better made, and it is the one I would rather have in the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A has the more natural mushroom cloud and lovely blast light, but it plays as a pretty event far away. B shows the warhead coming down, buries the camera in dust, sends fire over the map and hits harder in sound, so it feels more like a match-ending killstreak. B is cruder in its fire and lightning and ends too abruptly, but it is the one a player would call the most impressive thing in the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B looks like a real nuclear blast: the flash lights the actual map with long shadows, the dome rises over the hills, and a soft, believable mushroom cloud with rings stays in the sky afterwards. A is louder and has the better warhead shot and a fierce close-up on the container map, but its puffy yellow stalk, sticker lightning and strip of fire look cheap, above all on the big map. B is less brutal but more polished and holds up better at every distance.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A is the bigger spectacle: a visible falling warhead, a fire wave that engulfs you, a denser, angrier mushroom cloud with lightning, and clearly heavier sound. B has a finer first-person flash and a far better aftermath, but its faint cloud, tiny missile and quieter blast make it less of a \"most impressive thing in the game\". It is a fairly close call.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B has the far stronger build-up, with a visible warhead diving in, and a much bigger, fiercer blast with a harder-hitting sound. A's lingering smoke column is a nice touch, but its small, glassy mushroom doesn't feel like a nuke worth a killstreak.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A is far more of an event, with a visible warhead dive, a solid fiery mushroom cloud, a fire wave crossing the map and a much harder sound. B has the nicer first-person flash and lingering smoke, but its explosion is too faint and small to feel like a nuke. A's instant return to a clean blue sky is its worst fault.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_final",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B's nuke hits the map you are playing on: its light rakes the scene, a dust wall rolls over it, and fires, bodies and a standing cloud remain when you get control back. A has the cleaner, more iconic mushroom, but it is a distant, nearly static cutscene followed by an untouched sunny map. B's growing dread and the silence before its main boom also make it the more impressive event overall.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A's nuke hits the place you are playing in: its light rakes across the map, a wall of dust and fire rolls over it, and fires and a cloud remain afterwards. B has the clearer and better-looking mushroom and a bolder countdown, but it is a distant, nearly still picture that leaves a spotless map behind. A feels bigger, more frightening and more eventful, despite its smallish cloud.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B's nuke happens to the map you are standing on: the sky turns, the flash throws real shadows past you, dust swallows the cranes, and you come back to fires, bodies and a cloud still in the sky. A has the bolder, more classic mushroom, but it is a near-static cutscene set somewhere else, and it leaves a clean sunny map as if nothing happened. B also has the better-shaped sound, with a hush before the big hit and a long roll afterwards.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B makes the nuke happen to the game world: the sky turns, the flash lights your own surroundings, a wave sweeps the map and fires and smoke are left behind. A has the finer mushroom cloud, but it plays like a cutscene that leaves no trace, which a picky player would notice at once.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A feels like an event that wrecks the map: a dust wall sweeps over it, fires and smoke stay behind, and you return to a burning, orange-lit world. B has the better-looking mushroom cloud and bolder countdown, but then everything vanishes into a clean blue day, which a picky player would find a big letdown.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B makes the nuke happen to the game world: the sky darkens, the flash lights your surroundings, dust swallows the map, and fires and bodies remain. A has the better mushroom cloud, but it is a long static cutscene followed by an untouched map, which a picky player would find hollow.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_final",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B delivers the bigger show: you watch the warhead fall, the screen goes white, dust swallows the camera and a fiery mushroom towers over the container map, with a harder hit in the sound. A has finer light and a far better aftermath, but its missile is a speck and its mushroom cloud is small and faint just when it should overwhelm. It is fairly close, because B looks weaker on the airfield and leaves no trace, but B is the one players would call in again.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B looks and feels more like a real nuke: the flash lights the world through your own eyes, the shock arrives after it, and the cloud cools naturally. It also leaves fires, bodies and a standing cloud when you return to the game, while A snaps back to a clean sunny map. A has the better missile shot and a bigger, fierier mushroom on the container map, but its garish filter and sprite-like fire look cheaper.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B is the bigger show: you follow the warhead down, get swallowed by the dust wall, watch fire sweep the map and see a towering mushroom over the port, with a harder and richer sound. A has finer light, a more natural cloud and a much better aftermath, but its bomb is barely seen and its cloud feels modest after the first seconds. It is fairly close, and B's weak airfield view and clean reset count against it, but B is the one that would make a lobby shout.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B delivers what a nuke has to: a warhead you watch come down, a big, unmistakable mushroom cloud under a red sky, and a much harder-hitting sound. A leaves a far better aftermath, but its weak, see-through little cloud lets down the main event. B's sudden clean-up is a real fault, though I would still rather have B in the game.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "It is close: A has the scarier warning, siren and mushroom cloud. I would still rather have B, because its flash hits you where you stand, its dome and dust wall look far bigger, and the map is left burning, while A resets to a sunny day as if nothing happened.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B delivers the thing asked for: a visible warhead, a huge blast, a real mushroom cloud and a much harder sound. A has the better aftermath, but its small, hooped puff of a cloud never feels like a nuke, while B's clean reset is a smaller sin than that.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-sonnet-5-6_medium_1_first",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B turns the same basic nuke into a real sequence: siren, warhead falling, silence, blast at ground level, dust wall over the camera and fire sweeping the map. A has a slightly cleaner mushroom cloud, but it is one distant shot that sits there and never feels as if it hits you. Despite the cheap-looking lightning and fire line, B is the one a player would want to set off again.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A plays like a real killstreak finale: siren, warhead falling through the clouds, a beat of silence, the flash, then a dust wall that swallows the camera and fire sweeping the map. B has the cleaner and fuller mushroom cloud, but it is one distant, almost still shot with a plain countdown before it. A's lightning and its small airfield cloud are weak spots, yet it is clearly the more exciting and frightening one to set off.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B turns the same basic nuke into a real sequence: siren, warhead chase, silence, blast, dust wall over the camera, then fire sweeping the map. A has a cleaner and sometimes bigger mushroom, but it is mostly one distant shot that barely changes. B's fire strip and lightning look a bit cheap, yet it is clearly more exciting and frightening to play.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B shows the warhead coming, drops to silence, then buries you in the shockwave and sends fire across the map, with a richer sound behind it. A is a tidy mushroom cloud watched from a safe distance after a countdown with little to see. B's fire strip and pasted-on lightning are rough, but I would still rather have it in the game.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A shows the warhead coming down, throws a wall of dust over you, sends fire across the map and adds lightning, so it is more of an event. B has the better-shaped, bigger mushroom and a good second sound hit, but it is calmer and more static. Neither leaves any aftermath.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B shows the warhead coming down, then sends a wall of smoke and a fire front over you and the map, with a siren, a beat of silence and rolling thunder. A is tidier and its mushroom is a bit cleaner and larger, but it is a distant firework by comparison. Both fail the aftermath.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  }
+ ]
+}
