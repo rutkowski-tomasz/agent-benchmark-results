@@ -58,6 +58,76 @@
    ]
   },
   {
+   "id": "claude-fable-5-2_medium_1_first",
+   "stage": "first",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "minutes": 29,
+   "model_minutes": 24,
+   "price_usd": 13.22,
+   "price_of_output_usd": 5.3,
+   "output_tokens": 132601,
+   "turn_count": 1,
+   "checks": [
+    {
+     "name": "The rifle is in the game",
+     "passed": true,
+     "measured": "weapons/awp/awp.item.luau"
+    },
+    {
+     "name": "Its model can be looked at from all sides",
+     "passed": true
+    },
+    {
+     "name": "It plays every move in the player's hands",
+     "passed": true
+    },
+    {
+     "name": "It plays every move as others see it",
+     "passed": true
+    },
+    {
+     "name": "It works in a match",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "claude-fable-5-2_medium_1_final",
+   "stage": "final",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "minutes": 61,
+   "model_minutes": 45,
+   "price_usd": 27.06,
+   "price_of_output_usd": 10.24,
+   "output_tokens": 256101,
+   "turn_count": 20,
+   "checks": [
+    {
+     "name": "The rifle is in the game",
+     "passed": true,
+     "measured": "weapons/awp/awp.item.luau"
+    },
+    {
+     "name": "Its model can be looked at from all sides",
+     "passed": true
+    },
+    {
+     "name": "It plays every move in the player's hands",
+     "passed": true
+    },
+    {
+     "name": "It plays every move as others see it",
+     "passed": true
+    },
+    {
+     "name": "It works in a match",
+     "passed": true
+    }
+   ]
+  },
+  {
    "id": "claude-haiku-5-5_medium_1_first",
    "stage": "first",
    "model": "claude-haiku-5-5",
@@ -269,6 +339,108 @@
   }
  ],
  "pairs": [
+  {
+   "pair": [
+    "ours",
+    "claude-fable-5-2_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B has the more detailed and realistic rifle, and its hands actually grip the bolt and carry the magazine in plain view. A has a slightly punchier shot and the iconic green look, but its reload mostly happens off screen and its bolt hand looks broken. A picky player would rather have B in the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "ours",
+     "reason": "A looks like a finished game weapon: the model and scope are far more detailed, and the reload shows the magazine and bolt really being handled. B has the iconic green, a slightly punchier shot and a nice unscoping bolt rhythm. However, its blank black scope, hidden reload and clipping, stiff hands look unfinished in the view the player sees all the time.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B has the more accurate and detailed rifle, and its hands really grip the bolt and carry the magazine in full view. A has the iconic green look and a punchy shot, but its reload happens off screen, its bolt hand just lies over the scope, and its scope is a black disc. A picky player would rather have B.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B has the more convincing rifle, and its bolt and magazine handling can actually be seen, with hands on the parts, both in your own view and on other players. A's unscope-and-cycle after each shot is nice, but its hidden reload and crude scope make it feel unfinished beside B.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "ours",
+     "reason": "A has the far more convincing rifle, and its hands visibly work the bolt and swap the magazine in both views. B's unscope-to-cycle and full-bodied shot are good, but its hidden reloads, black-blob scope and toy-like finish would bother a picky player much more.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B has the far more convincing rifle, and its hands actually grip the bolt and swap a visible magazine, both in first person and for onlookers. A has the iconic green look, a slightly sharper shot and unscopes to cycle the bolt, but its near-empty reloads and floating hand make it feel unfinished.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "ours",
+    "claude-fable-5-2_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B looks like a real, detailed AWP, and its hands actually grip the bolt knob and the magazine, so the reload and bolt work are believable. A has the iconic green look and a stronger kick in third person, but its model is simpler and its stiff fingers point past the bolt instead of working it. A picky player would rather have B in the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "ours",
+     "reason": "A looks like a finished modern game weapon, with a far more detailed and accurate rifle and hands that truly grip the bolt and the magazine. B has the iconic green look, a stronger kick and a slightly punchier shot, but its stiff fingers, clipping reload hand and plain model look cheaper. A player would rather have A in hand.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B looks like a real, finished AWP, with far better detail in the stock, scope, bolt and magazine. Its hands actually grip the bolt knob and the magazine, and its reload is clear and heavy, while A's bolt hand points stiffly over the scope and its fingers clip into the gun. A has the stronger visible kick, a third-person muzzle flash and the iconic green, but that does not make up for the rougher model and hands.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B has the more convincing rifle, and its hands actually grip the bolt and the magazine, which matters most on a bolt-action sniper. A has the more iconic green look, louder bolt clicks and a better unscope-to-bolt rhythm, but its open hand waving over the bolt would bother me after every shot.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "ours",
+     "reason": "A looks like a real, solid sniper rifle, and its hands actually take hold of the bolt and magazine, both in first person and as others see it. B has the better muzzle flash, unscope-and-cycle rhythm and slightly sharper shot, but its cheaper model and unconvincing bolt hand would bother a picky player more.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B has the far more believable rifle, and its hands actually grip the bolt and magazine, which you watch after every shot and reload. A has the better audible bolt, drops the scope to cycle and has the iconic green, but its open, pointing bolt hand and simpler model would bother a picky player more.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
   {
    "pair": [
     "ours",
@@ -574,6 +746,669 @@
      "second": "claude-sonnet-5-6_medium_1_final",
      "winner": "claude-sonnet-5-6_medium_1_final",
      "reason": "B delivers what an AWP has to: a hard kick, a muzzle flash others can see, and a much bigger, longer shot sound, in a shape and colour players recognise. A has the finer model and cleaner bolt handling, but its shot feels weak, which matters most for a rifle meant to be heavy and powerful.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
+    "claude-fable-5-2_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "The rifles are almost identical, but A is more finished where the player looks most: its scope has real glass, while B's looks capped with a black disc. A also has a proper empty reload with the bolt opened and closed, a clearer hand grip, and bolt sounds that can be heard. B's slightly stronger shot and visible flying case do not make up for that.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "The rifles are nearly identical from outside, but B is better where the player looks all the time: a real glass eyepiece instead of a black plug, and a left hand that visibly holds the rifle. B also has a proper empty reload with the bolt opened and closed, a better framed magazine change and clearer mechanical sounds. A's slightly stronger shot and visible brass do not make up for that.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "The rifles are nearly the same from outside, but A looks more finished in the player's hands: its scope has a real-looking lens where B shows a flat black cap. A also has a proper empty reload with the bolt opened and closed, a magazine swap you can see, and bolt sounds you can hear. B's slightly bigger shot and visible ejected case do not make up for that.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "A shows its reload properly, with the magazine and hand in view, and has a real-looking scope lens where B has a black disc. Its bolt and reload are also clearly heard. B's fuller shot and visible casing don't make up for that.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B is the more finished rifle: a proper empty reload with the bolt worked and heard, a scope with real glass instead of a black disc, and hands that visibly hold the stock. A's slightly bigger shot does not make up for that, though neither has a kick that feels heavy enough.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "A has a proper empty reload that opens and closes the bolt, which B appears to lack, and A's scope has believable glass where B's is a flat black blob. B's casing and fuller shot tail are nice but do not make up for those two.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
+    "claude-haiku-5-5_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A looks like a real AWP and has a hand-worked bolt with an ejected case, a tilted magazine reload and a full, sharp shot. B is a blocky black placeholder with a gap in the stock, a bolt that moves by itself and synthetic noises. A player would pick A without hesitation.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "B looks like a real AWP and is worked by both hands, with a visible bolt pull, an ejected case and a shot that cracks and rolls off. A looks like an unfinished placeholder with a detached stock and a ball for a scope, and it hardly moves when fired or reloaded. B's big bolt hand and quiet reload are small faults next to that.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A looks like a finished, recognisable AWP with a hand-worked bolt, ejected brass, a tilted magazine change and a full, powerful shot sound. B looks like a placeholder made of black blocks with a floating stock, a self-moving bolt and synthetic sounds. Any player would rather have A in the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A is recognisably an AWP, holds together from every angle, and shows the hand working the bolt after each shot. B looks like a placeholder made of blocks, with a floating stock and little sense of a bolt-action. A player would much rather have A, even with its quiet reload and mild kick.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "B looks like a real AWP, has a bolt action you can see with an unscope and rescope, and has a weightier shot. A is a blocky black placeholder with a broken stock and no working right hand. B's quiet reload and clumsy bolt hand are real faults, but far smaller than A's.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A looks like an AWP and shows a hand working the bolt with a case ejecting, while B looks like an unfinished block model with a detached stock. B's louder reload sounds do not make up for that, and a player would much rather have A in the game.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
+    "claude-haiku-5-5_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A looks like a finished AWP, with the right green stock, bolt, bipod and scope, and it holds up both in the hands and on other players. B looks like a placeholder made of black blocks with a stock that is not even attached, and its reloads are stiff with fake-sounding noises. A's soft kick and quiet reload sounds are small faults next to that.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "B looks like a real AWP with proper parts and materials, while A is a black blockout whose stock is not even attached. B's shot is sharper and heavier, and its bolt cycle with the ejected case and the drop out of the scope gives it weight that A's nearly frozen gun lacks. B's quiet reload and clumsy bolt hand are small faults next to A's.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A looks like a finished, recognisable AWP with a believable bolt cycle, ejected brass, a tilting reload and a natural, powerful shot sound. B looks like a blocky placeholder with a floating stock, stiff animations and synthetic noises. B's louder reload and its separate empty reload do not make up for that, and a player would clearly rather have A.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A is recognisably an AWP, with a believable model, a visible bolt cycle after each shot and a much bigger-sounding shot. B looks like an unfinished blockout with a detached stock, which a picky player would reject on sight, even though its handling sounds are easier to hear.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "B looks like an actual AWP, and its fire cycle (a booming shot, unscoping, working the bolt, ejecting a casing) feels like the weapon that was asked for. A's floating-stock box model and always-scoped firing would read as a placeholder, even though its handling sounds are easier to hear.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A is a convincing AWP with a visible bolt cycle after each shot and a shot sound that looks weighty. B is a blocky placeholder with a broken-looking stock and almost no readable bolt work. B's louder reload sounds do not make up for that.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
+    "claude-opus-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A looks more like the famous AWP, but in the hands its bolt and magazine work are hidden and its scope is a black disc blocking the view. B shows a real bolt stroke, a visible magazine swap and a distinct empty reload, with a stronger shot and clearer mechanical sounds. A player would forgive the less classic shape because B feels heavier and more finished to use.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B looks more like the iconic green AWP, but in the hands it is clumsy: a black disc covers the view, the bolt is hidden and the empty reload skips it. A has a visible, satisfying bolt pull, a proper separate empty reload, a stronger kick and flash, and clearer, punchier sounds. A player would rather use A, even with its less faithful stock.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A looks more like the classic green AWP, but its bolt and reloads are mostly hidden and its hands are clumsy. B shows a real bolt stroke, a readable magazine swap and a distinct empty reload, with a stronger kick, flash and punchier, clearer sounds. In play B feels much heavier and more finished, which outweighs its less iconic stock.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B is the better weapon to play with: you can see the hand work the bolt and change the magazine, the shot has more flash and punch, and the mechanical sounds come through for you and for others. A looks more like a true AWP, but its hidden, static reloads and faint handling sounds make it feel lighter and less finished.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A plays like a heavy sniper: you see the bolt worked and the magazine swapped, the shot flashes and hits harder, and the handling is audible. B has the more faithful model, but its hidden bolt and reloads, faint mechanical sounds and black disc when aiming would bother a player more than A's off-model stock.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B's bolt pull and reloads can actually be seen, with hands on the parts, and its shot and mechanical sounds are stronger for both the shooter and others. A has the more recognisable green AWP model, but its weak, half-hidden handling makes it feel much less heavy and powerful in play.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
+    "claude-opus-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B looks more like the real AWP from the side, but in play you mostly see a black disc and a big hand hiding the bolt. A shows a hard kick, a long visible bolt pull with a flying case, and a readable magazine change, all with clear sounds. It feels heavier and more finished, so a player would rather use A despite its less accurate stock.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A has the more authentic AWP silhouette, but in the hands it is let down by a black-disc scope, a clumsy giant hand over the bolt and a reload you can barely see. B shows a real bolt cycle, a visible magazine swap, a distinct empty reload, better hand grips and stronger, clearer sounds. It feels heavier and more finished to play with, which outweighs its less faithful stock.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B looks more like the real AWP from the side, but in play you mostly see a black disc, a bloated hand and a reload hidden off screen. A has a less faithful stock, yet its shot, visible bolt pull, magazine change and separate empty reload are clear, weighty and matched by crisp sounds. A player would rather have A in the game because it feels like a finished, powerful bolt-action rifle.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A feels like a heavy, powerful rifle: the shot has flash and kick, the bolt and magazine can be seen being worked, and you hear them. B has the better AWP silhouette, but its weak shot, hidden reloads, awkward hand and black disc when aiming would bother a player every time they used it.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B feels like a heavy, powerful sniper rifle: flash, strong kick, a readable bolt pull, real magazine swaps and a fuller, clearer set of sounds. A looks more like the AWP, but its weak shot, vague bolt work, half-hidden reloads and black-disc aim-in would bother a player more than B's less faithful stock.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A feels like a heavy, powerful sniper in play: the shot has flash and kick, the bolt and reloads can be seen and heard, and the scope looks like glass. B has the better, truer AWP model, but its black scope disc, hidden reloads and faint mechanical sounds would annoy a player every time they used it.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A feels like a heavy bolt-action: a hard kick, a readable magazine swap, a separate empty reload with the bolt locked back, and loud mechanical sounds that match. B has a decent rifle shape, but its right hand looks broken in first person, its empty reload skips the bolt, and its handling is faint and partly hidden. A player would rather have A.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B looks more like a real AWP and its shot has real weight, with a strong kick, smoke and a fuller boom. Its hands visibly hold the rifle and swap the magazine, and the empty reload properly works the bolt, while A hides the swap off screen, clips fingers through the gun and skips the bolt. B's flaws are brief hand oddities, so it is the one a player would rather have.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A feels like a heavy bolt-action rifle: a strong kick, a readable magazine change, a proper empty reload with the bolt, and loud mechanical sounds to match. B has a good stock shape and a better third-person pose, but in the player's own view its hands are awkward, its scope end is a blank disc, and its reload is mostly hidden and quiet. A player would rather have A.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A feels much more like a heavy sniper: a louder, deeper shot, audible bolt and magazine work, and reloads you can actually see in both views. B's model is comparable, but its hands float, its reload is mostly hidden and its handling is nearly silent.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B has the more convincing rifle, a reload and bolt you can actually follow with the parts in hand, and a muzzle flash that other players can see. Its shot and mechanical sounds also look fuller and more audible, so it better delivers the heavy, powerful feel that was asked for.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A's reloads and bolt work can actually be seen, with a magazine in the hand in both views, while B's reload is mostly a tilted rifle with the action hidden. A also has a fuller shot and clearly audible handling sounds, and a chunkier rifle that feels more like a heavy sniper.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B looks more like a real AWP and feels heavier: the shot kicks hard, the bolt pull moves the whole rifle, and you actually see the magazine leave and return. Its empty reload has its own bolt-open and bolt-close, with sounds that match. A is usable, but its reload is hidden and nearly silent, its recoil is tame, and a flat black scope disc dominates the view.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A feels like a heavy sniper rifle: it kicks hard, the magazine change is seen in full, and the empty reload has its own bolt work with matching, weighty sounds. B has a decent outline and a good shot sound, but its reload is hidden below the screen, its bolt hand looks wrong and its scope is a blank black disc. A player would clearly rather have A.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B has the more detailed and accurate rifle, a real kick, and reloads where you can see the magazine and bolt being worked, with a separate empty reload. Its shot is sharper and deeper, and its bolt and magazine sounds are clearly heard. A is a recognisable AWP that works, but its reload is mostly hidden, its shot feels light and its scope looks unfinished up close.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B is the one I would rather have in the game. Its reloads and bolt work can actually be seen and heard, its model has more real AWP detail, and the shot and handling sound heavier. Its hands are imperfect, but A hides most of the action and fills the screen with a black disc when aiming.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A shows what it is doing: the kick, bolt and magazine change are visible, and the reload is clearly heard. B hides most of its reload, its reload sounds are very faint, and its scope blots out the screen when aiming in, so A is the one I would want in the game.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B has the more convincing rifle, reloads you can actually see with a magazine changing hands, a harder kick, and fuller shot, bolt and reload sounds. A works, but its reload is mostly hidden and quiet, so it feels much less heavy and finished.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_final",
+    "claude-haiku-5-5_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like a real, finished AWP, with a green thumbhole stock, a proper scope and a working bolt, while A is a black blockout with a detached stock and a ball for an eyepiece. B also shows the hand working the bolt and swapping the magazine, with a fuller, more powerful shot and visible recoil to other players. A hardly moves and sounds synthetic, so a player would clearly pick B.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "A looks like a real AWP and behaves like a bolt-action rifle, with a hand that cycles the bolt, a readable magazine change and a full, sharp shot. B is a crude black block model with a floating stock and a ball for a scope lens, hardly any kick and a bolt that moves by itself. A's stiff fingers and quiet reload are small faults next to that, so any player would pick A.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like a real AWP and is worked by hand: the bolt is pulled after every shot, the magazine is swapped in view, and the shot has a full, sharp sound with a tail. A is an unfinished block model with a ball for a scope, a detached stock, a bolt that moves itself and almost no kick. B's stiff fingers are a small fault next to that, and any player would choose B.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B is a recognisable, detailed AWP with a visible bolt cycle, a real magazine change and a much weightier-looking shot sound. A is a black block mock-up whose bolt and reload barely happen on screen. B still needs better bolt-hand contact and more kick, but it is the one a player would want.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "A is a recognisable, finished-looking AWP with reloads and bolt work you can actually see, and a shot that sounds bigger than its clicks. B looks like a placeholder with a broken, floating stock and hardly any animation. A picky player would take A without hesitation, even with its clumsy bolt hand and soft recoil.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B is recognisably an AWP with a visible hand-worked bolt, real magazine reloads and a shot that is far louder and deeper than everything around it. A looks like a placeholder that hardly moves, so a picky player would take B despite its clumsy bolt hand.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_final",
+    "claude-haiku-5-5_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like a real AWP with proper parts and materials, while A is a black blockout with a detached stock and a ball for a scope lens. B's bolt, magazine change and third-person kick can be seen and carry weight, whereas A's gun hardly moves. B's shot is also sharper and fuller, with realistic mechanical clicks instead of synthetic noise.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "A looks like a finished AWP that could ship in the game, with a recognisable detailed model, a readable bolt and magazine change, and a full, powerful shot. B looks like a placeholder made of black blocks with a detached stock and a ball for a scope, and its gun barely moves. A is clearly better in every area, despite somewhat stiff hands.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like a finished AWP, with the green thumbhole stock, real scope and bipod, while A is a black blockout with a detached stock and a ball for a scope lens. B also has visible kick, a readable magazine change and a fuller, deeper shot, where A's gun barely moves and its sounds are artificial. B's awkward bolt hand is a small fault beside A's problems.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like an AWP, shows the bolt and magazine being worked, and its shot has a far sharper, deeper report. A is a crude black placeholder with a detached stock and a barely visible bolt action, so a picky player would take B without hesitation.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "A looks like an AWP and shows its reload and bolt work clearly enough to follow, with a fuller, more natural-looking shot sound. B's black box rifle with a detached stock and hidden hand work would read as unfinished placeholder art. A still needs a better bolt grip and a harder kick.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like an AWP, shows the bolt being cycled and the magazine being changed, and has a shot that is clearly bigger and deeper than everything around it. A is a black placeholder with a floating stock and mostly hidden hand work. B still needs a tighter bolt grip and louder reload sounds.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_final",
+    "claude-opus-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A has the more faithful AWP silhouette, but its bolt action, the move a player sees after every shot, is a stiff open hand that grips nothing. B shows the hand working the bolt, the case flying out and the bolt left open on empty, with a stronger kick and a louder, fuller shot. B's tan chassis look and blue lens cost it some points, but it feels much better to use.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B looks more like the real AWP, and that counts for a lot. But A plays better: you see the hand work the bolt, the case fly out and the rifle kick, and the shot is louder and sharper. B hides its bolt behind the scope and an awkward hand, so A better delivers the heavy, powerful feel that was asked for, by a modest margin.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A has the truer AWP look, but its most important move, working the bolt, is hidden and done by a stiff hand that grips nothing. B shows the hand grabbing the handle, the bolt sliding back and the brass flying out, with a stronger kick and a louder, sharper shot. It feels heavier and more finished in play, which outweighs its less faithful stock.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B's hand actually grabs and cycles the bolt, with a visible case ejection and a stronger kick and shot, and that is what you feel after every round with an AWP. A has the more faithful model, but its flat, floating bolt hand would bother a picky player constantly.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A feels like a heavy, powerful rifle: it kicks, the hand actually works the bolt, a case flies out and the shot sounds bigger. B has the more authentic AWP model, but its flat-handed bolt cycle and weak recoil would bother a player on every shot.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B has the better rifle to play with: a bolt you can see the hand grab and work, with a case ejecting, and a fatter shot. A looks far more like an AWP, but its vague, floating bolt hand would bother me after every single shot.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_final",
+    "claude-opus-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B looks much more like the real AWP, and that counts for a lot. But A is better to play with: you see the hand work the bolt, the brass fly out and the magazine go in, and the shot hits harder. B's bolt pull is a large awkward hand covering the action, which spoils the move a player sees after every shot, so A wins by a modest margin.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A looks more like the iconic AWP, but its bolt action, the heart of this gun, is a stiff hand waving over the scope with little visible mechanism. B shows the bolt being gripped and pulled, a big case flying out, a proper empty reload with the bolt open, and a sharper, deeper shot. It feels heavier and more finished in play, which outweighs its less classic shape.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B looks more like the real AWP, but A plays much better. In A you see the hand grab the bolt, the steel slide back and the brass fly, with a cleaner reload and a louder, deeper shot. B's stiff pointing finger, hidden bolt and view-blocking scope would bother a player on every shot, so A is the one to have in the game despite its wrong stock.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A is the better gun to use: its bolt is gripped and cycled convincingly with a casing thrown out, and its shot looks and sounds much heavier. B has the truer AWP model, but its open-handed bolt work and weaker shot undercut the heavy, powerful feel that was asked for.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B feels much more like firing a heavy bolt-action: you see the hand work the bolt, the casing fly out and the flash, and the shot looks and sounds weightier. A's green rifle is the more faithful AWP, but its weak bolt cycle hurts more in play than B's less authentic stock.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B has the more faithful AWP model, but A is the better weapon to play with. A's hand really works the bolt, a case flies out, and the shot looks and sounds heavier, while B's open floating hand and screen-filling scope would annoy me every shot.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_final",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A delivers the heavy, powerful feel that was asked for: a bigger kick, a louder and sharper shot, a visible flying case and a more convincing bolt and reload in first person. B has the more accurate outline and a better third-person hold. But its stiff pointing hand on the bolt is seen after every shot, and its firing feels softer, so a player would rather have A.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B looks more like a real AWP and its shot hits harder, with a bigger kick, a louder and longer boom and a visible ejected case. Its bolt and magazine handling is easier to believe, while A's right hand just points a stiff finger over the scope. A is solid and has a more natural third-person pose, but it feels lighter and less finished.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A feels more like the heavy, powerful rifle that was asked for: a hard shove on the shot, a visible flying case, a louder and longer boom, and weightier bolt sounds. B has a slightly truer outline and a better third-person hold, but its weak kick and stiff pointing bolt hand spoil the view the player sees all the time. I would rather have A in the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A feels like the heavy, powerful rifle that was asked for: a bigger kick and muzzle flash, a louder and longer shot, a draw sound, and a bolt hand that looks like it is pulling something. B has a slightly prettier, better-coloured model, but it fires weakly and its open-handed bolt work is less believable.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B sounds and kicks much more like a heavy sniper, with a louder, longer shot, an ejected case and a more forceful bolt cycle. Its model is also more detailed. Its bolt hand is still imperfect, but I would rather have B in the game than A's tidier, weaker version.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A feels more like an AWP in play: its shot is much bigger in sound and flash, a case flies out, and the bolt is worked with a closed hand. B has a slightly nicer green stock, but its open-handed bolt cycle and thinner shot undercut the heavy, powerful feel that was asked for.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_final",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B feels more like a heavy AWP: the shot kicks harder and sounds bigger, the hand really grips and pulls the bolt, and a case flies out. Its model is also more accurate and detailed, with the right stock, magazine and muzzle brake. A is solid and tidy, but its flat pointing hand on every bolt cycle and its mild kick spoil the move a player sees most.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B is the more faithful model and is held better in third person. But A delivers the heavy, powerful feel that was asked for, with a big kick, a readable bolt pull with a flying case, a clear magazine change and an open bolt on the empty reload. Its shot and magazine sounds also hit harder, while B's bolt hand looks wrong on every shot.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B feels more like a heavy AWP: the shot kicks harder and sounds louder and deeper, and the bolt is actually gripped, opened and seen to throw a case. Its model is also more accurate, with a proper magazine, cheek pad and muzzle brake, and the scope has a finer reticle. A is usable, but its stiff pointing hand, mild recoil and plainer model make it feel less finished.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B feels more like a heavy sniper: the kick is bigger, the fist works the bolt, the magazine is visibly swapped and the shot looks fuller. Its model is also more detailed. The red bead and chunky bolt parts are annoying, but they matter less than A's weak bolt handling and soft recoil.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A feels more like a heavy, powerful AWP: a louder, deeper shot with a bigger flash, and a bolt and reload that you can actually follow, with hands that mostly take hold of the parts. B's open-handed bolt work, oversized scope transitions and thinner shot would bother a picky player more than A's bulky forearm.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B feels more like a heavy, powerful rifle: it kicks harder, sounds fuller, and shows the magazine swap and open bolt clearly. A is competent and has a tidy model, but its shot and reloads feel light and its bolt hand is less convincing.",
      "model": "claude-sonnet-5-6"
     }
    ]

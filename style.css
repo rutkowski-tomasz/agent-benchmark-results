@@ -130,7 +130,7 @@ stop { stop-color: #cfd6e0; stop-opacity: 0.22; } stop.human { stop-color: var(-
 .point .reach { fill: transparent !important; stroke: none; }
 .point[role="button"] { cursor: pointer; }
 .point:hover .way { stroke-width: 5; }
-.bar { display: grid; grid-template-columns: 188px 1fr 98px; align-items: center; gap: 14px; height: 50px; }
+.bar { display: grid; grid-template-columns: 188px 1fr 114px; align-items: center; gap: 14px; height: 50px; }
 .bar > :first-child { display: flex; align-items: center; gap: 10px; white-space: nowrap; }
 .bar :is(b, small) { display: block; font-weight: 600; line-height: 1.2; } .bar small { color: var(--soft); font-size: 14px; font-weight: 400; }
 .key { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-bottom: 10px; font-size: 15px; } .key span { display: flex; align-items: center; gap: 8px; }
@@ -239,7 +239,7 @@ kbd { display: inline-block; min-width: 24px; margin-left: 6px; padding: 1px 6px
 	.viewer:not(.over, .tall) { grid-template: 1fr 1fr / 1fr; }
 	.hear { bottom: 12px; } .viewer.video { padding-bottom: 62px; } .video .pane > video { height: 100%; }
 	.side p { font-size: 15px; } .side select { font-size: 17px; }
-	.bar { grid-template-columns: 154px 1fr 94px; gap: 10px; } .row { grid-auto-columns: 210px; }
+	.bar { grid-template-columns: 154px 1fr 108px; gap: 10px; } .row { grid-auto-columns: 210px; }
 	.chart .slopes text { font-size: 13px; }
 	.vote header { grid-template-columns: 1fr 1fr; } .vote h1 { grid-column: 1 / -1; grid-row: 1; } .vote header .lead { display: none; }
 	.under .step { display: none; } .under { flex-wrap: wrap; gap: 8px; } .under .choice { max-width: 100%; }

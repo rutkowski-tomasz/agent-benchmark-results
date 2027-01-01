@@ -16,6 +16,78 @@
  ],
  "contestants": [
   {
+   "id": "claude-fable-5-2_medium_1_first",
+   "stage": "first",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "minutes": 37,
+   "model_minutes": 14,
+   "price_usd": 8.79,
+   "price_of_output_usd": 3.16,
+   "output_tokens": 79028,
+   "turn_count": 1,
+   "checks": [
+    {
+     "name": "The video is there",
+     "passed": true
+    },
+    {
+     "name": "It fills a phone's screen, 9 to 16",
+     "passed": true,
+     "measured": "1080 × 1920"
+    },
+    {
+     "name": "It is about 25 seconds long",
+     "passed": true,
+     "measured": "25.5 s"
+    },
+    {
+     "name": "It has sound",
+     "passed": true
+    },
+    {
+     "name": "It plays",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "claude-fable-5-2_medium_1_final",
+   "stage": "final",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "minutes": 128,
+   "model_minutes": 40,
+   "price_usd": 23.87,
+   "price_of_output_usd": 8.92,
+   "output_tokens": 222932,
+   "turn_count": 18,
+   "checks": [
+    {
+     "name": "The video is there",
+     "passed": true
+    },
+    {
+     "name": "It fills a phone's screen, 9 to 16",
+     "passed": true,
+     "measured": "1080 × 1920"
+    },
+    {
+     "name": "It is about 25 seconds long",
+     "passed": true,
+     "measured": "25.5 s"
+    },
+    {
+     "name": "It has sound",
+     "passed": true
+    },
+    {
+     "name": "It plays",
+     "passed": true
+    }
+   ]
+  },
+  {
    "id": "claude-haiku-5-5_medium_1_first",
    "stage": "first",
    "model": "claude-haiku-5-5",
@@ -233,6 +305,669 @@
   }
  ],
  "pairs": [
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
+    "claude-fable-5-2_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "The two share the same structure, captions and end card, so the footage decides it. A keeps the action going with more weapons, teammates, explosions and a real zombie crowd. B wastes its hook on an empty gun and its last fight on missed shots, which makes the game look dull and clumsy.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "The two share the same structure, text and end card, so the footage decides it. B looks like a real, intense game, with squads, explosions, incoming fire and a proper zombie horde, while A often shows an empty gun, unresponsive targets and shots into walls. B is messier to look at, but it makes me want to play more.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "The two share the same structure, captions and end card, so the gameplay decides it. A shows real two-sided fights, explosions, a squad and a proper zombie horde, so it looks like a game I would want to try. B runs out of ammo in its hook, appears to fire on its own side and wastes shots on walls, which makes the game look clumsy and its bots lifeless.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "A shows a livelier, more varied game: firefights, explosions, a squad and a zombie horde. B has the stronger first frame and slightly crisper sound, but its empty gun in the hook and its wall-shooting make the game look weak.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B shows what a player wants to see: several enemies, a squad pushing, explosions and a zombie horde, from its first second. A spends too much time on an empty gun, bare walls and single passive targets, though its sound looks a little punchier.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "A shows a livelier game: several enemies at once, explosions, squadmates and an actual zombie horde. B has the stronger first frame, but then spends too long firing at walls, lone bots or on an empty magazine, which would put off a picky player.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
+    "claude-haiku-5-5_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A looks like a real game ad: full-screen action from the first frame, zombies up close, varied places and a strong end card with a clear address. B opens on what looks like an engine test and then shows tiny letterboxed clips with long reloads, which makes the game look unfinished. Both give the date and site, but only A makes me want to go there.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "B looks like a real game trailer made for a phone: full-screen action from the first frame, close enemies and zombies, varied maps and a strong end card with the date and address. A gives the same facts, but opens on an unfinished test scene, shrinks its gameplay to a strip and lingers on dull shots with weak sound. B has some messy aiming and small text, but it is the only one that would make a player want to sign up.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A looks like a real game ad: full-screen action from the first frame, a distinct zombie section, sound that hits on the cuts and a strong end card. B gives the same information but opens on an empty test scene and squeezes its gameplay into a small strip with unfinished-looking arms and debug text. A player would want to try A and would take B for an unfinished prototype.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A shows a game worth trying: full-screen close-range fights and zombies from the first frame, with sound throughout and an end card where the date and site stand out. B opens on what looks like a test scene, shrinks the game into a small strip and goes nearly silent for its last third.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "B looks like a game worth playing: full-screen action from the first frame, varied shots, sound that holds to the end and a clear address. A opens on what looks like a broken test scene, shrinks its gameplay into a strip with placeholder-looking arms, and goes nearly silent for the call to action.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A fills the phone with readable action, varied modes and zombies, and ends on a call to action that is hard to miss. B opens on what looks like a broken test scene and shows the game as a small, unfinished-looking screen capture, which would put a picky player off.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
+    "claude-haiku-5-5_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A looks like a real game ad: full-screen close combat from the first frame, menacing zombies, quick cuts on the beat and a strong end card. B opens on a debug-looking smoke puff and then shows tiny letterboxed clips with long reloads and a static map, which makes the game look unfinished. Both give the beta details, but only A makes me want to play.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "B looks like a real game trailer made for a phone: full-screen action from the first frame, close enemies, zombies, steady cuts and sound that hits with them. A opens on a debug-looking smoke puff and then shows small letterboxed clips with placeholder arms and long dull holds. Both give the date and site, but only B makes you want to go there.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A looks like a real TikTok for a real shooter: full-screen action from the first frame, close enemies, zombies, varied places and a strong end card. B opens on what looks like a broken test scene, then shows tiny letterboxed footage in a few slow shots with the sound dying away. A has sloppy aiming and some small text, but it is clearly the one that would make a player look up the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A looks like a real game worth trying: full-screen action from the first frame, driving sound and a prominent beta call to action. B opens on what looks like a broken scene, shrinks the gameplay to a strip and shows placeholder-like art, which would put a picky player off.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "B opens on real combat, fills the phone screen, shows more variety and keeps its sound up through the call to action. A opens on what looks like a broken test level, shrinks the game into a strip and shows placeholder-like arms, which would put a picky player off.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A shows the game full-screen with real action from the first frame, and ends on a clear, prominent date and address with sound behind it. B opens on what looks like a broken test scene, shrinks the gameplay to a strip and shows placeholder-looking arms, which would put a picky player off.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
+    "claude-opus-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B hooks with a question and pays it off with a twist you can see, then shows each mode in a clear, varied shot with readable captions. A feels like raw gameplay clips with a feature list on top, including wall-spraying and dark, muddled moments. Both give the date and site clearly, but only B makes the game look distinct and worth signing up for.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A has an actual idea: a hook line with a payoff that shows something particular about this game, followed by quick, readable proof of different modes. B is a generic feature list over messy hip-fire footage, much of it hitting walls, with text too small for a phone. Both give the beta date and address clearly, but only A would make me stop and want to try it.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B has a real idea: a hook line with a payoff that shows something particular about the game, then quick, clearly staged shots of each mode. A is a run of generic, often messy gunfire under static headlines, with small text that is hard to read. Both give the date and the site clearly, but B is the one I would watch to the end and remember.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B gives a stranger a reason to stop and a specific idea to remember, then shows clearly labelled modes with better-looking, more varied footage. Its zombie payoff is weak, but A's generic opening, empty gun and wall-shooting zombie section hurt more.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A has a real hook and one idea a player would remember and repeat, with more varied places and an easier-to-read screen. B's footage feels more like actual play, but its opening is generic, and the empty gun and wall-shooting would put a picky player off.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B gives a player a reason to stop, with the \"you become the zombie\" twist, and then shows more varied maps and modes with cleaner, easier-to-read framing. A has a slightly bolder end card and mentions modding, but its repetitive gunfights with unkillable enemies and an empty rifle would put off a picky player.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
+    "claude-opus-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A sells one idea a stranger will remember, that dying to a zombie makes you the zombie, and shows it from both sides before running through clear, different modes. B is generic first-person spraying, often at walls, under lists of mode names, so it feels like raw bot footage with titles on top. Both give the date and site clearly, but only A makes me want to go there.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B has a real idea: die to a zombie and you become one. It shows that from both sides, then explains each mode in a few plain words with footage that proves it. A looks like unedited gameplay with feature lists on top, including wall-shooting and empty guns, and gives a stranger little reason to care. B is also easier to read and has much better timed sound.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A has a real hook and a twist that makes the game sound different, then shows each mode clearly with shots that prove the caption. B looks like unedited bot gameplay under generic headings, with lots of wall shooting and small text that is hard to read. Both give the date and site equally well, but only A makes me want to play.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A gives a stranger a reason to stop and a clear idea of what sets the game apart, then explains each mode in readable words over matching footage. B looks more like real play, but its generic opening, empty-gun and wall-shooting moments, and unshown modding claim make it less enticing.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B opens with a real twist and then shows distinct modes, each with a one-line rule, so a stranger knows what is special and what they would play. A is a competent but generic run of gunfire under headings, some of which the footage does not back up. A's end card is a bit punchier, but that does not make up the gap.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A gives a scroller a real reason to stop, the turn-into-a-zombie twist, and then explains each mode in words a stranger can read. B looks more like real gameplay, but it opens like a generic ad, repeats itself and never shows its most distinctive claim.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A shows more of what the game offers, with a tank, zombies and a clear build-it/play-it view, and each claim is matched by its picture. Its shooting looks cleaner, and the beta date is on screen the whole time. B has more constant fire and a real HUD, but it looks like aimless spraying at walls and at targets that don't die, in murky, blown-out light.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B shows more of the game and shows it more clearly: aimed kills, a tank blast, zombies in your face, and a build/play view that explains the modding. Its headlines are easier to read, and the beta date is on screen from the first second. A has more raw gunfire, but much of it is sprayed at walls in blown-out or murky shots, which makes the game look rougher.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A shows more of the game, with aimed kills, a tank, close-up zombies and a clear build/play view, and it looks cleaner throughout. B has more noise and a real HUD, but the play looks aimless, with shots into walls and teammates and an empty magazine in the opening. A also keeps the beta date on screen from the first frame, so its message lands better.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A tells a stranger more: it shows more of the game, including vehicles, big zombies and map building, and keeps the beta date in view from the first frame. B has the livelier action and tidier music, but its empty-magazine and wall-shooting footage would put off a picky player, so A wins narrowly.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B tells a stranger more about the game and backs it up on screen, including tanks, co-op zombies and building a map, with cleaner text and the beta date visible throughout. A has more energetic gunplay and probably better sound, but it looks messier and its modding claim has no footage behind it. It is a fairly close call.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A does the asked job better: a stranger learns what is in the game and sees the beta date all the way through, and its zombies and editor actually show what the text claims. B is livelier and hooks harder, but it hides the date until the end and its footage often undercuts its own words. It is a fairly close call, because A's tank and editor shots are weak.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B shows far more of what makes the game worth trying: a tank, flags, a weapon run, close-up zombies, map building and a low-gravity mod, each with its own clear headline. A is clean and punchy, but it is mostly the same rifle spraying at walls and soldiers, with its modding claim left unproven. B also keeps the beta date visible from the first second and ends on a stronger card.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A shows a different reason to play every few seconds, including a tank, a flag, a weapon run, a zombie horde, map building and low gravity, and it keeps the beta date visible throughout. B has cleaner text and an honest HUD, but it is mostly one rifle sprayed at walls and teammates, which makes the game look clumsy and generic. A is busier on screen, yet it sells the game much better.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B shows far more of the game: tank, capture the flag, a weapon run, a zombie horde, map building and a low-gravity mod, each with a clear headline and a matching shot. It also keeps the beta date on screen from the first second and ends on a stronger card. A is clean and punchy but repetitive and murky, with bullets that seem to do nothing, so it looks like a generic shooter.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B shows far more of the game, with more variety and proof of its claims, and keeps the beta date on screen throughout. A has punchier sound, but its footage of emptied magazines and brick walls would put a picky player off.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A shows far more of what makes the game worth trying (tank, weapons, zombies, map building, a low-gravity mod) and keeps the beta date on screen throughout. B has the more authentic gunplay and better sound, but its empty magazines, repetitive zombie room and unproven \"make it yours\" section would put a picky player off.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B shows far more of the game, including tank, weapons, zombies, modes and modding, and backs its claims with footage, so a stranger has more reason to want in. A is tidier and seems to hit harder in sound, but it is repetitive and its last selling point is never shown.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_final",
+    "claude-haiku-5-5_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like a real game trailer made for a phone: full-screen action from the first frame, varied fights, close zombies, and sound that drives through to a clear beta card. A looks like leftover development clips pasted into a template, starting with an empty grey test scene and ending in near silence. Both give the date and site, but only B makes me want to go there.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "A looks like a real game trailer: full-screen action from the first frame, a tense zombie section, quick cuts and a strong end card with the date and address. B gives the same facts but shows a grey test scene, placeholder arms and a tiny letterboxed strip, which makes the game look unfinished. A player would want to try the game in A and would scroll past B.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like a real game trailer made for a phone: full-screen action, quick cuts, a scary zombie section and sound that drives it to a clear end card. A looks like a slideshow of test captures in a small strip, and its first shot is an empty editor scene. Both give the date and address, but only B makes me want to go there.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like a game worth trying: full-screen action from the first frame, varied cuts, sound throughout and a URL that stands out. A opens on what looks like a broken test scene, shrinks its footage to a strip, shows placeholder-looking arms and goes nearly silent for its last third.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "A opens on real combat, fills the phone screen, keeps moving with sound throughout and ends on a clear date and web address. B loses the viewer with an empty grey opening and then shows small, slow, unfinished-looking footage. A has real faults, but a player would much rather see it represent the game.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like a game worth playing, with full-screen action from the first frame, varied fights and zombies, sound throughout and a bold URL. A opens on what looks like a broken test scene, shows placeholder-looking arms and tiny letterboxed footage, and goes nearly silent before the end.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_final",
+    "claude-haiku-5-5_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like a real game trailer made for a phone: full-screen action from the first frame, quick cuts, zombies in your face and a strong end card. A starts with a grey editor test and then shows small, slow clips with placeholder-looking arms, which makes the game look unfinished. Both give the date and address, but only B makes me want to go there.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "A looks like a real game trailer made for a phone: full-screen action from the first frame, quick cuts, scary zombies and a strong end card. B opens on what looks like an unfinished engine test, then shows tiny letterboxed clips with placeholder-looking arms and long dull holds. Both give the date and address, but only A makes me want to sign up.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like a real game trailer: full-screen action from the first frame, varied shots, threatening zombies and a strong end card with sound to match. A looks like a slideshow of test clips, with a debug explosion as its hook and tiny gameplay in a blurred frame. Both give the date and address, but only B makes me want to play.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B opens on real combat, fills the phone screen, varies its shots and has sound that runs all the way through, so it makes the game look worth playing. A opens on what looks like a broken test scene and shows small, dull footage, which a picky player would scroll past.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "A is far better: full-screen, varied action that looks like a real game, with a clear and prominent date and web address. B opens on what looks like a broken test scene and shows tiny, static, placeholder-looking footage that would put a player off.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like a game worth trying: full-screen action from the first frame, varied shots, real zombies and sound that holds to the end. A opens on what looks like a test scene, shows placeholder-looking yellow arms in a small strip and goes nearly silent before the beta details.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_final",
+    "claude-opus-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B has a real hook and a twist that makes the game sound different, then shows each mode in a clean shot with a caption you can read at a glance. A has punchy gunplay and mentions mods, but it feels like a generic shooter trailer with cluttered text and some messy, dark shots. Both give the beta date and site equally well, so B wins on stopping the scroll and making you want to play.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A has a real hook and a twist you remember, and it shows you becoming the zombie rather than just claiming it. Its captions are cleaner and each mode gets its own distinct picture. B has more authentic, punchier gunplay, but it plays like a standard advert for any military shooter, with cluttered text over murky footage.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B opens with a real idea, that the zombie who kills you turns you into one, and pays it off, while A opens like every other military shooter. B's shots are clearer and more varied, and its short boxed captions read at once on a phone. A has more non-stop shooting and mentions modding, but it feels like a feature list over murky gameplay.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B gives a picky player a specific reason to keep watching and to try the game, with cleaner, readable text, more varied places and a better-shaped soundtrack. A explains more features but looks and reads like a generic shooter under a heavy text stack.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A gives a stranger a reason to stop and one idea to remember, with text that reads instantly and sound that hits with the cuts. B's combat footage looks more like a real game, but its generic opening and cluttered small text would lose viewers before that counts.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B has a real hook, cleaner and more varied pictures, and a sound track with more punch, so a scrolling player is more likely to watch to the beta date. A explains more features, but looks like a generic, cluttered shooter reel. B's main weakness is that it does not clearly show you playing as the zombie.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_final",
+    "claude-opus-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A has a real hook and a twist you understand at once, then shows each mode with a shot that proves the caption. B feels like honest gameplay but comes across as a generic shooter trailer with jargon lists and muddy shots. Both give the date and address well, but only A gives a stranger a reason to remember the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B has a real idea: you die to a zombie and then play as one, which stops the scroll and sets the game apart. It then shows each mode with a clean shot and a short line anyone understands, and its sound builds and drops with the story. A has lively raw gunplay, but it looks like a generic shooter montage with messy clips and lists of features.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A has a real hook and a twist that a stranger remembers, then shows each mode with a picture that explains it. B is solid gunplay footage with feature lists on top, and it looks like many other shooters. A is also cleaner to read on a phone, and its sound builds to its moments.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A gives a stranger a reason to stop (die to a zombie and you become one), then explains the modes in big readable text before a clear call to the beta. B has the more convincing raw gameplay, but its generic opening, small lists and unshown modding claim make it easy to scroll past.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B has a real hook, explains each mode in a line a stranger can read at a glance, and shows far more variety. A has more authentic first-person fighting, but it opens generically, reads like a feature list and claims things it does not show.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A has a real hook and a memorable twist, and a stranger learns what each mode is in big, readable text. B's gameplay looks more convincing and less staged, but it opens like an ad and says little that sets Raw Front apart.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_final",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like a game being played: constant shooting, a live HUD, quick cuts and a moody zombie fight that makes me want to try it. A explains the beta and the features more clearly, but its tank, zombie and map sections are stiff and lose energy. B still gives the date and site clearly at the end, so its stronger action wins narrowly.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B is easier to follow and shows more of the game: aimed kills, a tank, zombies and a real look at map building, each matched to its headline. A has more punch and a better zombie mood, but much of it is messy spraying with HUD arcs across the text, and its modding claim is never shown. B also keeps the beta date on screen from the first second and has the stronger end card, so it wins by a modest margin.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B feels like a game being played: nonstop firing, a live HUD, enemies shooting back and a zombie mode with real atmosphere. A explains more and repeats the date, but it loses its pull with a parked tank, awkward daylight zombies and a slow map split-screen. A picky player would more likely keep watching B and want in, and its end card still gives the date and site clearly.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like a game being played, with firefights, explosions and hit feedback, which is what makes a picky player want to try it. A is cleaner and explains more, but its parked tank, static editor shot and passive enemies make the game look lifeless.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "A looks like a game being played, with fights, kills and explosions almost until the end card, which is what would make a picky player want in. B explains more and reads more cleanly, but its parked tank, passive zombies and static map make the game look lifeless. It is a fairly close call.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like a game being played, with constant fights, explosions and a pressing zombie horde, so a picky player is more likely to stop and want it. A explains better and shows the date throughout, but its static tank, passive gun-sight shots and slow ending make the game look less exciting.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_final",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A has the better raw gunfights and a moodier zombie scene, but it feels like a generic shooter and only lists what makes the game different. B shows flags, a tank, a run of weapons, zombies, map building and a low-gravity mod, so a stranger gets what the game is and finds something to want. B is more cluttered and its action is weaker, but its variety and clearer pitch win narrowly.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "A tells a stranger more and shows more variety, but it often plays like a feature list over staged clips. B feels like a real shooter being played, with constant firing, a proper HUD and a tense zombie fight, and it still ends on a clear date and address. It is close, but B is the one that would make a picky player want to try the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B shows far more of what makes the game worth trying: a tank, flag capture, a run of weapons, zombies up close, map building and a low-gravity mod, each with its own headline. A has rawer gunplay and a better zombie fight, but it looks like a generic shooter and only tells you about modding. B also keeps the beta date visible all the way and ends on a stronger card.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B shows far more of the game (tank, weapons, flag, mods), changes idea often enough to hold a scroller, and keeps the beta date on screen from the start. A has livelier, more authentic gunfights, but it drags under long static headlines, never shows its mod claim and saves the date for the end.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A tells a stranger much more about the game and shows it, including vehicles, weapons, co-op zombies and modding, with the beta dates visible throughout. B's combat feels more like real play, but its modding claim goes unshown and the date and website arrive late.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B shows far more of the game, including tanks, capture the flag, a weapon range and a visible mod, and it keeps the beta date on screen from the first second. A is tidy but repetitive, and its \"Make it yours\" claim is never shown.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
   {
    "pair": [
     "claude-haiku-5-5_medium_1_first",
