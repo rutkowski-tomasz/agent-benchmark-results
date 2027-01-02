@@ -34,16 +34,22 @@ export function unbeaten(list, key) {
 	return list.filter((s) => s[key] !== null).toSorted((a, b) => a[key] - b[key] || b.score - a.score).filter((s) => s.score > best && ((best = s.score), true));
 }
 
-/** Where each point's name goes: the place around it that covers the least of the lines, points and other names. */
+/** How far a point is from a box, and the box's place nearest to it. */
+function reach(point, box) {
+	const x = Math.max(box.x, Math.min(point.x, box.x + box.w)), y = Math.max(box.y, Math.min(point.y, box.y + box.h));
+	return { x, y, distance: Math.hypot(x - point.x, y - point.y) };
+}
+
+/** Where each point's name goes: the place around it that covers the least of the lines, points and other names, and is no nearer to another point. */
 function places(points, lines, taken, frame) {
 	const hits = (a, b) => Math.max(0, Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x)) * Math.max(0, Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y));
 	const dots = points.map((p) => ({ x: p.x - 10, y: p.y - 10, w: 20, h: 20 }));
 	const onLines = lines.flatMap(([a, b]) => { const count = Math.ceil(Math.hypot(b.x - a.x, b.y - a.y) / 5); return Array.from({ length: count }, (_, i) => ({ x: a.x + ((b.x - a.x) * i) / count - 2, y: a.y + ((b.y - a.y) * i) / count - 2, w: 4, h: 4 })); });
 	for (const point of points) {
 		const w = widthOf(point.name), h = 20;
-		const best = [[14, -h / 2], [-w - 14, -h / 2], [12, 6], [-w - 12, 6], [12, -h - 6], [-w - 12, -h - 6], [-w / 2, 13], [-w / 2, -h - 13], [18, 22], [-w - 18, 22], [30, -h - 22], [-w - 30, -h - 22]]
+		const best = [[14, -h / 2], [-w - 14, -h / 2], [12, 6], [-w - 12, 6], [12, -h - 6], [-w - 12, -h - 6], [-w / 2, 9], [-w / 2, -h - 13], [18, 22], [-w - 18, 22], [30, -h - 22], [-w - 30, -h - 22]]
 			.map(([dx, dy], i) => ({ x: point.x + dx, y: point.y + dy, w, h, i }))
-			.map((box) => ({ ...box, cost: box.i + [...taken, ...dots].reduce((sum, o) => sum + hits(box, o) * 3, 0) + onLines.reduce((sum, o) => sum + hits(box, o) * 4, 0) + (w * h - hits(box, frame)) * 9 }))
+			.map((box) => ({ ...box, cost: box.i + taken.reduce((sum, o) => sum + hits(box, o) * 12, 0) + dots.reduce((sum, o) => sum + hits(box, o) * 3, 0) + onLines.reduce((sum, o) => sum + hits(box, o) * 4, 0) + (w * h - hits(box, frame)) * 9 + points.filter((p) => p !== point && reach(p, box).distance < reach(point, box).distance).length * 5000 }))
 			.toSorted((a, b) => a.cost - b.cost)[0];
 		taken.push(best);
 		point.at = best;
@@ -80,8 +86,10 @@ export function plot(box, list, { key, step, format, axis, own, pick, lit }) {
 	}
 	places(points, lines, taken, { x: left - 4, y: 0, w: width - left + 4, h: height - 50 });
 	for (const { s, name, x: cx, y: cy, at } of points) {
+		const near = reach({ x: cx, y: cy }, at), pull = 9 / near.distance;
 		const point = svg("g", { class: `point ${s.stage === "final" ? "full" : ""}`, style: `--color: ${s.color}`, tabindex: 0, ...(pick ? { role: "button" } : { role: "img" }), "aria-label": `${s.label}: ${facts(s).join(", ")}` },
 			...(s === lit.of ? [svg("circle", { class: `lit ${lit.by}`, cx, cy, r: 90 })] : []), svg("circle", { class: "reach", cx, cy, r: 18 }), svg("circle", { cx, cy, r: 7.5 }),
+			...(near.distance > 16 ? [svg("line", { class: "to_name", x1: cx + (near.x - cx) * pull, y1: cy + (near.y - cy) * pull, x2: near.x, y2: near.y })] : []),
 			svg("text", { x: at.x + (at.w - widthOf(name)) / 2, y: at.y + at.h - 5 }, name));
 		hover(point, s.label, ...facts(s));
 		if (pick) { point.addEventListener("click", () => pick(s)); point.addEventListener("keydown", (event) => event.key === "Enter" && pick(s)); }

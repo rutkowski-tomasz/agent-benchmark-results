@@ -146,6 +146,84 @@
    ]
   },
   {
+   "id": "claude-haiku-5-5_high_1_first",
+   "stage": "first",
+   "model": "claude-haiku-5-5",
+   "effort": "high",
+   "minutes": 92,
+   "model_minutes": 20,
+   "price_usd": 3.32,
+   "price_of_output_usd": 0.64,
+   "output_tokens": 272172,
+   "turn_count": 1,
+   "checks": [
+    {
+     "name": "The helicopter is in the game",
+     "passed": true,
+     "measured": "attack_helicopter"
+    },
+    {
+     "name": "It stands on the ground and can be looked at from all sides",
+     "passed": true
+    },
+    {
+     "name": "It takes off and flies",
+     "passed": true
+    },
+    {
+     "name": "Its gun turns and fires, and its rockets hit",
+     "passed": true
+    },
+    {
+     "name": "It burns, falls and crashes when shot down",
+     "passed": true
+    },
+    {
+     "name": "A pilot flies it",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "claude-haiku-5-5_high_1_final",
+   "stage": "final",
+   "model": "claude-haiku-5-5",
+   "effort": "high",
+   "minutes": 154,
+   "model_minutes": 23,
+   "price_usd": 4.26,
+   "price_of_output_usd": 0.73,
+   "output_tokens": 308415,
+   "turn_count": 2,
+   "checks": [
+    {
+     "name": "The helicopter is in the game",
+     "passed": true,
+     "measured": "attack_helicopter"
+    },
+    {
+     "name": "It stands on the ground and can be looked at from all sides",
+     "passed": true
+    },
+    {
+     "name": "It takes off and flies",
+     "passed": true
+    },
+    {
+     "name": "Its gun turns and fires, and its rockets hit",
+     "passed": true
+    },
+    {
+     "name": "It burns, falls and crashes when shot down",
+     "passed": true
+    },
+    {
+     "name": "A pilot flies it",
+     "passed": true
+    }
+   ]
+  },
+  {
    "id": "claude-haiku-5-5_medium_1_first",
    "stage": "first",
    "model": "claude-haiku-5-5",
@@ -273,6 +351,84 @@
    "price_of_output_usd": 7.74,
    "output_tokens": 386999,
    "turn_count": 2,
+   "checks": [
+    {
+     "name": "The helicopter is in the game",
+     "passed": true,
+     "measured": "attack_helicopter"
+    },
+    {
+     "name": "It stands on the ground and can be looked at from all sides",
+     "passed": true
+    },
+    {
+     "name": "It takes off and flies",
+     "passed": true
+    },
+    {
+     "name": "Its gun turns and fires, and its rockets hit",
+     "passed": true
+    },
+    {
+     "name": "It burns, falls and crashes when shot down",
+     "passed": true
+    },
+    {
+     "name": "A pilot flies it",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "claude-sonnet-5-6_high_1_first",
+   "stage": "first",
+   "model": "claude-sonnet-5-6",
+   "effort": "high",
+   "minutes": 74,
+   "model_minutes": 36,
+   "price_usd": 9.33,
+   "price_of_output_usd": 3.18,
+   "output_tokens": 317577,
+   "turn_count": 1,
+   "checks": [
+    {
+     "name": "The helicopter is in the game",
+     "passed": true,
+     "measured": "attack_helicopter"
+    },
+    {
+     "name": "It stands on the ground and can be looked at from all sides",
+     "passed": true
+    },
+    {
+     "name": "It takes off and flies",
+     "passed": true
+    },
+    {
+     "name": "Its gun turns and fires, and its rockets hit",
+     "passed": true
+    },
+    {
+     "name": "It burns, falls and crashes when shot down",
+     "passed": true
+    },
+    {
+     "name": "A pilot flies it",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "claude-sonnet-5-6_high_1_final",
+   "stage": "final",
+   "model": "claude-sonnet-5-6",
+   "effort": "high",
+   "minutes": 171,
+   "model_minutes": 56,
+   "price_usd": 14.7,
+   "price_of_output_usd": 4.77,
+   "output_tokens": 476511,
+   "turn_count": 3,
    "checks": [
     {
      "name": "The helicopter is in the game",
@@ -486,6 +642,52 @@
   {
    "pair": [
     "ours",
+    "claude-haiku-5-5_high_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1_first",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B looks like a real Apache from every side and holds up close, while A looks like a fat plane fuselage with a rotor stuck on and misses the nose, cockpit and tail. B also has a readable spinning rotor, a better gun, guided missiles that blow up a truck, and a fuller engine sound. A's tumbling crash is a bit more dramatic, but that does not come close to making up for the model.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1_first",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B is clearly an Apache, detailed enough to look good up close, and its weapons visibly wreck the trucks. A is a smooth dark-green tube with a faint rotor whose rockets show no result, and its slightly livelier crash does not make up for that.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "ours",
+    "claude-haiku-5-5_high_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1_final",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B looks like the real Apache from every side and stands up to a close look, while A looks like a fat plane fuselage with a rotor stuck on. B also has a visible spinning rotor, a better gun, a guided missile that blows up a truck, and fuller sound. A's more tumbling crash is its only small advantage and does not come close to making up for the model.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1_final",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B looks like the Apache in the photos, from far off and up close, while A is a smooth green tube with rotors. B's rockets and gun also visibly destroy things, which outweighs A's somewhat better crash impact.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "ours",
     "claude-haiku-5-5_medium_1_first"
    ],
    "human": null,
@@ -692,6 +894,52 @@
   {
    "pair": [
     "ours",
+    "claude-sonnet-5-6_high_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "ours",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "ours",
+     "reason": "A looks much more like the real Apache, especially the nose, canopy and colour, and its rotors can be seen turning in flight, while B's nearly disappear. A also has a lock-on missile that blows up a truck. B has the far better spinning, smoking crash and nicer markings, but that is a short moment compared with how the helicopter looks and fights the rest of the time.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "ours",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "ours",
+     "reason": "A's weapons visibly destroy the trucks and its rotors can always be seen, which matters most for an attack helicopter in a shooter. B has nicer markings and a much better fall, but its near-invisible main rotor and rockets that leave the targets untouched would annoy a picky player more than A's glassy disc and tame crash.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "ours",
+    "claude-sonnet-5-6_high_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B looks more like the real Apache, especially the nose, radar dome and colour, and its rotors visibly spin in flight while A's nearly disappear. B also gives the player lock-on missiles that actually blow up a truck. A has richer paint and a more dramatic spinning crash, but that does not make up for the missing rotor and weaker attack.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "ours",
+     "winner": "ours",
+     "reason": "B's weapons visibly destroy what they hit, and shooting it down leaves a burning wreck. A's rockets seem to do nothing and its crash ends on an empty wall. A's extra paint detail and livelier fall don't make up for that, though B's saucer-like rotor needs fixing.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "ours",
     "claude-sonnet-5-6_medium_1_first"
    ],
    "human": null,
@@ -839,6 +1087,52 @@
      "second": "claude-fable-5-2_medium_1_first",
      "winner": "claude-fable-5-2_medium_1_final",
      "reason": "They are nearly the same work, so this is a narrow call. A's nose badge matches the photos and adds a little to the close-up views, and its pilot screen lists one extra key (Q), though the films don't show what it does. B has nothing a player would notice that clearly beats that.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
+    "claude-haiku-5-5_high_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_high_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A looks like the Apache in the photos from every angle, with a proper cockpit, crew, nose sensor and weapons, while B is a lumpy bullet-shaped aircraft with floating and missing parts. Flight, rockets and crash effects are about equal, and A also gives the pilot both gun and rockets and has a fuller rotor sound. A's heavy rotor disc is a minor fault next to B's failed model.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-haiku-5-5_high_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "A looks like the helicopter in the photos from every angle and holds up reasonably close, while B is a featureless tube that a player would not recognise as an Apache. Effects and crash are broadly similar, with A slightly ahead on the pilot's weapons and the look of the wreck.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
+    "claude-haiku-5-5_high_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "B looks like the Apache in the photos, with a proper cockpit, crew, nose, tail and weapons, while A looks like a fat plane body with a rotor stuck on. B also has stronger rocket smoke, a fuller rotor sound, a visible spinning rotor and a better crash explosion. Its too-solid rotor disc and intact wreck are small faults next to A's wrong shape.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1_final",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-fable-5-2_medium_1_first",
+     "reason": "B is recognisably the Apache in the photos, while A is a generic smooth hull that fails the main thing asked for. B also gives the pilot both weapons and has the stronger, clearer crash, and its over-solid rotor discs don't outweigh that.",
      "model": "claude-sonnet-5-6"
     }
    ]
@@ -1050,6 +1344,52 @@
   {
    "pair": [
     "claude-fable-5-2_medium_1_first",
+    "claude-sonnet-5-6_high_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-sonnet-5-6_high_1_first",
+     "reason": "A looks like a real Apache, with the right outline, panel detail, markings and worn paint, and its rotor blur is more believable. B has the better wreck and richer missile smoke, but its stilted tail wheel, blobby plain body and dark glass-like rotor disc are in view all the time. A player would rather fly and look at A.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1_first",
+     "second": "claude-fable-5-2_medium_1_first",
+     "winner": "claude-sonnet-5-6_high_1_first",
+     "reason": "A is the helicopter I would rather look at and fly: it is more detailed and more like an Apache, without B's glass-plate rotors or stilted tail wheel. B does better on the wreck and gives the pilot the gun, but its faults are on screen almost all the time.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
+    "claude-sonnet-5-6_high_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "B looks like a real Apache from outside and up close, with the right tail, weathered paint, markings, a detailed rotor head and believable rotor blur. A looks like a smooth toy with a glassy blue disc on top and a stilt for a tail wheel. A gives the pilot the gun and shows its burning wreck more clearly, but B's gun fire and burning spin down are more exciting, and its helicopter is the one a player would want.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_first",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "B is the helicopter I'd rather have: it looks far more like an Apache, especially up close, with a better gun and less distracting rotors. A has the better crash ending and gives the pilot the gun, but its plain model and stilted tail wheel are on show all the time, while B's worst bug appears only when it crashes.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_first",
     "claude-sonnet-5-6_medium_1_first"
    ],
    "human": null,
@@ -1145,6 +1485,52 @@
      "second": "claude-sonnet-5-6_medium_1_final",
      "winner": "claude-sonnet-5-6_medium_1_final",
      "reason": "B looks much more like a real, detailed Apache up close, with a gun you can actually see firing and a wreck that looks destroyed. A's glassy rotor disc and stilted tail wheel are faults a picky player would notice at once.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_final",
+    "claude-haiku-5-5_high_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-haiku-5-5_high_1_first",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "A looks like a real Apache from every side and has detail that survives a close look, while B looks like a wingless jet with a few helicopter parts stuck on. Flight, rockets and crash are similar in both, but A's rotor is visible, its pilot gets both gun and rockets, and its wreck is more convincing. B's clearer gun does not make up for a wrong and crude model.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-haiku-5-5_high_1_first",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "A looks like an Apache from every side and gives the pilot both gun and rockets, while B is a smooth tube with an almost invisible rotor. A's glassy rotor discs are a real fault, but a picky player would still take A without hesitation.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_final",
+    "claude-haiku-5-5_high_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like the Apache in the photos, with the right nose, canopy, engines, radar dome and markings, while A looks like a smooth tube with helicopter parts stuck on. B also has visible spinning rotors, heavier rocket smoke, a fuller sound and a much better crash and burning wreck. A's gun flash is fine, but nothing it does makes up for the wrong shape.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1_final",
+     "second": "claude-fable-5-2_medium_1_final",
+     "winner": "claude-fable-5-2_medium_1_final",
+     "reason": "B looks like the Apache in the photos, with its cockpit, sensors, wings and weapons, while A looks like a smooth green torpedo with an almost invisible rotor. B also gives the pilot both gun and rockets, sounds richer and crashes more convincingly.",
      "model": "claude-sonnet-5-6"
     }
    ]
@@ -1356,6 +1742,52 @@
   {
    "pair": [
     "claude-fable-5-2_medium_1_final",
+    "claude-sonnet-5-6_high_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "claude-sonnet-5-6_high_1_first",
+     "reason": "B looks much more like the Apache in the photos, with the right tail, stance, gun and markings, and it holds up better close to the camera. A's solid rotor discs and stilt-like tail wheel spoil it in nearly every shot. A has the clearer wreck and gives the pilot the gun, but B's cannon fire and burning, spinning fall are more exciting and it is the one I would rather have in the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "claude-sonnet-5-6_high_1_first",
+     "reason": "B is the better helicopter to look at, with correct tail proportions, better paint and glass, a punchier gun and a far more dramatic fall, and it is on screen much more than the wreck is. Its vanishing wreck and faint rotor are serious faults and make this fairly close, but A's stilted tail and glass-plate rotor spoil the look in nearly every shot.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_final",
+    "claude-sonnet-5-6_high_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "B looks like a real Apache from every side, with the right sloping tail, worn paint, clear cockpit and natural rotor blur, while A is spoiled by its stilt tailwheel and the solid blue disc over it in every flying shot. B's gun fires with real punch and its burning spin to the ground is more exciting. A has thicker rocket smoke, a better view of the wreck and a gun the pilot can use, but that does not make up for how wrong it looks in the air.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-fable-5-2_medium_1_final",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "B looks more like an Apache, holds up much better close to, and its gun visibly and audibly fires, which is what a player sees most. A has the better wreck and gives the pilot the gun, but its black body, stilted tail and saucer rotor make it look cheaper. It is a close call, and B's vanishing wreck is a serious fault.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-fable-5-2_medium_1_final",
     "claude-sonnet-5-6_medium_1_first"
    ],
    "human": null,
@@ -1451,6 +1883,397 @@
      "second": "claude-sonnet-5-6_medium_1_final",
      "winner": "claude-sonnet-5-6_medium_1_final",
      "reason": "B looks much more like a finished game vehicle, with textured paint, markings, a proper canopy and no stilt-like tail wheel. Its gun fire and crash are also more dramatic. A's pilot-seat gun and thicker rocket trails don't make up for the flat black model and plate-like rotor.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1_first",
+    "claude-haiku-5-5_high_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1_first",
+     "second": "claude-haiku-5-5_high_1_final",
+     "winner": "same",
+     "reason": "The two are the same helicopter with the same flight, weapons, crash, screen display and sound. The only differences I can find are random shapes in the dust and smoke puffs. A player could not tell them apart, so there is no honest ground for choosing one.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1_first",
+     "second": "claude-haiku-5-5_high_1_final",
+     "winner": "same",
+     "reason": "I can't choose between them. The model, flight, weapons, crash, pilot view and sound pictures match, apart from tiny dust-particle differences that no player would notice.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1_first",
+    "claude-haiku-5-5_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-haiku-5-5_high_1_first",
+     "winner": "claude-haiku-5-5_high_1_first",
+     "reason": "Both miss the real Apache's shape, but B has more of what makes one recognisable: separate engine pods, round rocket pods and missiles, a tall tail, a radar dome and a big chin gun you can see turning. A looks like a long green fish with a vent for a canopy and a tail wheel hanging in mid-air. A gives the solo pilot both weapons, but B looks and sounds better in flight and in a fight.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-haiku-5-5_high_1_first",
+     "winner": "claude-haiku-5-5_high_1_first",
+     "reason": "B is narrowly better: its gun, missiles, pods and engines read much more like an armed gunship, and its sound has rotor chop and weapons that punch through. A's advantage of giving the pilot the gun does not make up for its boxier fittings and droning audio, though neither would satisfy a picky player.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1_first",
+    "claude-haiku-5-5_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-haiku-5-5_high_1_first",
+     "reason": "Flight, effects and crash are nearly equal, so the look of the helicopter decides it. A is clumsy, but its radar dome, round pods, missiles, engines and large turning gun make it read as an attack helicopter, while B looks like a long tube with a floating tail wheel. B's pilot gets both gun and rockets, which is a real advantage, but not enough to make up for the weaker model.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1_first",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-haiku-5-5_high_1_first",
+     "reason": "A looks more like an armed gunship, with a visible gun, round pods and missiles, and its shots sound clearer and its crash lands better. B's advantage, a pilot-fired gun, doesn't make up for its boxier model and the rotor haze in the pilot's view. The margin is small, and neither is \"amazing\".",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1_first",
+    "claude-opus-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B looks like a real Apache from every side and up close, with a cockpit, crew, sensors, rotor head and weapons, while A is a smooth cigar with parts stuck on. B also has the stronger gun and rocket effects, a fuller rotor sound and a better spiralling crash with a convincing burning wreck. Its whitish rotor disc is an annoying flaw, but far smaller than A's wrong and crude model.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1_first",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B is a believable, detailed Apache, while A is a featureless green tube with rotors, which fails the main request to look like the photos and look amazing. B's milky rotor disc is a real blemish, but its model, rocket launches and crash still make it the one a player would want.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1_first",
+    "claude-opus-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B looks like a real Apache from every side and stands up to close viewing, while A looks like a smooth toy submarine with a rotor on top. B also has the more believable rotors, gun and engine sound, and a spectacular spinning crash with a broken burning wreck. Its milky rotor disc is a real flaw but small next to A's wrong shape.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1_first",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B is recognisably and handsomely an Apache, both from outside and up close, while A is a smooth tube with rotors. B's shoot-down, with its spiralling smoke, fireball and broken burning wreck, is also far stronger, and its faults are small beside A's.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1_first",
+    "claude-sonnet-5-6_high_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1_first",
+     "second": "claude-haiku-5-5_high_1_first",
+     "winner": "claude-sonnet-5-6_high_1_first",
+     "reason": "A looks like the Apache in the photos from every side and holds up close, with a real cockpit, sensors, markings and a proper tail. B flies and shoots about as well and leaves a better visible wreck, but its bloated, blunt-nosed body does not look like an Apache and seems unfinished. A player would clearly rather have A.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1_first",
+     "second": "claude-haiku-5-5_high_1_first",
+     "winner": "claude-sonnet-5-6_high_1_first",
+     "reason": "A is clearly an Apache with canopy, sensors, gun, pylons and markings, while B is a smooth camouflaged tube that fails the main request from every angle. B's visible wreck and cleaner-looking gun sound don't come close to making up for that.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1_first",
+    "claude-sonnet-5-6_high_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1_first",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "B looks like a real Apache from every side and holds up close, while A looks like a fat, smooth plane body with a rotor stuck on top. Flight and weapons work much the same in both, but B's gun, rotor head, sound and burning spin to the ground are more convincing. A's only edge is that its burning wreck is easier to see in the crash film, which does not make up for the poor model.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1_first",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "B is unmistakably the Apache in the photos and looks good up close, while A is a smooth generic shape that a picky player would reject at once. Flight and weapon effects are close to identical, so the model decides it, even though A shows its wreck better.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1_first",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B looks like the Apache in the photos from every side and holds up close, with cockpit, crew, sensors, markings and proper landing gear, while A looks like a smooth plane body with a rotor on top. Flight and weapon effects are similar in kind, but B's gun, sound and crash are fuller and easier to enjoy. A picky player would choose B without hesitation.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B looks like the Apache in the photos, both from outside and close up, while A looks like a generic tube with rotors. B also has the better crash and more convincing sound, and it gives up nothing important to A.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1_first",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B looks like the Apache in the photos from every side and survives close-ups, while A looks like a smooth plane fuselage with a rotor on top. B also has the clearer pilot view, a stronger gun, fuller sound and a far better crash with a broken, burning wreck. A's effects are decent, but they cannot rescue the wrong, crude model.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1_first",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B looks like the real Apache from every side and close up, while A looks like a generic green jet-shaped craft with rotors. B also has the stronger crash and richer sound, and the weapons are at least as good.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1_final",
+    "claude-haiku-5-5_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-haiku-5-5_high_1_final",
+     "reason": "Both bodies are badly off, but A has more of the right Apache parts: separate engines, a mast dome, round rocket pods, missiles and a gun you can see turn and fire. B's pencil nose, box pods and detached floating tail wheel look more wrong and more broken. B gives the pilot both weapons and a clearer canopy, but A looks and sounds more like an attack helicopter in play.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-haiku-5-5_high_1_final",
+     "reason": "Both are weak likenesses, but A reads more like a gunship, with a glass canopy, a clear chin gun, missiles and round rocket pods. It also has punchier weapon sound against a less grating rotor and a more believable wreck. B's pilot-fired gun is a real plus but doesn't make up for the cruder look and droning audio.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1_final",
+    "claude-haiku-5-5_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-haiku-5-5_high_1_final",
+     "winner": "claude-haiku-5-5_high_1_final",
+     "reason": "Both miss the Apache's shape badly, but B has more of its recognisable parts: round engines, round rocket pods, missiles, a tall fin and a big gun that visibly turns. From the player's view behind it, B looks like a real gunship, while A looks like a flying submarine with a loose tail wheel. Effects and flight are nearly equal, and B's wreck and rotor sound are a little more believable, though A's pilot gets the gun as well as the rockets.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-haiku-5-5_high_1_final",
+     "winner": "claude-haiku-5-5_high_1_final",
+     "reason": "B has a gun you can actually see turn and fire, a clearly better sound mix with rotor chop and crisp shots, and slightly richer hardware. It is a narrow win: A lets a lone pilot use the gun and B's death camera is ugly, and neither looks close to the real Apache.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1_final",
+    "claude-opus-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_high_1_final",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A looks like a real Apache from every side and stands up to close views with crew, glass, sensors and weapons, while B looks like a fat plane body with a rotor on top. Flying, rockets and crash effects are close, so the model decides it, and A also has the fuller sound. A's milky rotor disc is ugly but a far smaller problem than B's wrong shape.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_high_1_final",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A looks like the helicopter in the photos from every side and up close, while B looks like a winged tube that no player would call an Apache. Their effects and flying are close enough that the model decides it, even with A's ugly rotor disc.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1_final",
+    "claude-opus-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B looks like a real Apache from every side and stays convincing up close, while A looks like a wingless plane with a rotor stuck on. B also has the better gun, richer sound and a much more exciting spiralling crash with flying blades and a burning wreck. Its pale rotor ring is an annoyance, but nowhere near as bad as A's wrong shape.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B is an actual Apache, detailed enough to look good up close, with weapons that come from the right places and a far stronger crash. A's smooth tube body fails the main request whatever its effects do well, such as its clearer engine whine and bolder muzzle flash.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1_final",
+    "claude-sonnet-5-6_high_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1_final",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "claude-sonnet-5-6_high_1_first",
+     "reason": "B looks like a real Apache from every side and has convincing detail up close, while A looks like a swollen airliner body with helicopter parts stuck on. Flight and rockets are nearly equal, but B also has the better gun, fuller sound and a more dramatic spinning, smoking fall. A's clearer view of the wreck does not make up for its poor model.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1_final",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "claude-sonnet-5-6_high_1_first",
+     "reason": "B is a convincing, detailed Apache that looks good from every side and up close, while A is a smooth green tube with rotors on it. A leaves a more visible wreck, but that is far too little to make up the gap in the thing players look at all the time.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1_final",
+    "claude-sonnet-5-6_high_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_high_1_final",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "B looks like the Apache in the photos, with a real cockpit, nose, rotor head, tail and markings, while A is a smooth tube with badly made parts that no player would take for one. Flight and rockets are close, but B has the better gun, fuller sound and a more dramatic spinning, burning fall. A's only edge is a clearer view of its wreck in the crash film.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_high_1_final",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "B is unmistakably the helicopter in the photos and looks good both far off and close up, while A looks like a placeholder blimp with rotors. Their flying and weapon effects are nearly equal, and A's better leftover wreck does not come close to making up the gap.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1_final",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_high_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A looks like the Apache in the photos from every side, with a real cockpit, nose sensors, markings and landing gear, while B is a smooth cigar with rotors that misses the basic shape. Flight, rockets and explosions are of similar quality in both, and B's thrown crew and bigger mid-air blast do not make up for its ugly, unfinished model. A also has the better gun, a fuller rotor sound and a clearer view for the pilot, so a player would clearly rather have A.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-haiku-5-5_high_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A is recognisably the Apache in the photos, with convincing parts outside and up close, while B is a smooth tube with rotors. A also has a cleaner crash, a gun readout for the player and richer-looking sound, so a picky player would take it easily.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_high_1_final",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_high_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A looks like the Apache in the photos from every side and stays good up close, while B is a bloated, smooth tube that could be mistaken for a plane. A also has the better rotor blur, a clearer view for the player, fuller sound and a more satisfying crash with a broken, burning wreck. B's rockets and mid-air explosion are fine, but they do not make up for a model that misses what was asked.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-haiku-5-5_high_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A looks like the helicopter in the photos from every side and up close, while B is a smooth camouflaged tube with rotors. A also has the better crash and wreck, and shows both weapons on the pilot's screen, so a picky player would want A by a wide margin.",
      "model": "claude-sonnet-5-6"
     }
    ]
@@ -1604,6 +2427,52 @@
      "second": "claude-haiku-5-5_medium_1_first",
      "winner": "claude-opus-5-6_medium_1_final",
      "reason": "A is recognisably the Apache in the photos, with detail that stands up close, and its crash is much more dramatic. B's smooth tube of a body fails the main request, and nothing else it does makes up for that.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_first",
+    "claude-sonnet-5-6_high_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "claude-sonnet-5-6_high_1_first",
+     "reason": "B looks like the Apache in the photos from every angle and has convincing detail up close, while A is a misshapen tube with rotors that a picky player would laugh at. B also has the better shot-down sequence, with a burning spin and a long smoke trail, and a more convincing rotor sound. A's one real advantage is that the pilot can fire both gun and rockets, and that does not make up for how wrong it looks.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_first",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "claude-sonnet-5-6_high_1_first",
+     "reason": "B is unmistakably an Apache with convincing detail outside and close up, while A is a featureless green tube that a picky player would reject on sight. B's crash into the building is a real fault and its hits are as weak as A's, but neither comes close to cancelling that gap.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_first",
+    "claude-sonnet-5-6_high_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "A looks like a real Apache from every side and holds up close, while B is a smooth cigar with a stick for a tail wheel that nobody would recognise from the photos. Flying, rockets and explosions are similar in both, but A has a proper working chin gun, a better spinning fall and a stronger rotor beat. B's clearer burning wreck does not make up for how wrong the helicopter looks.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "claude-haiku-5-5_medium_1_first",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "A is recognisably the Apache in the photos, both from outside and in close shots, while B is a featureless tube that a picky player would reject on sight. B leaves a better visible wreck and lets the pilot fire the gun, but neither makes up for the model gap.",
      "model": "claude-sonnet-5-6"
     }
    ]
@@ -1816,6 +2685,52 @@
   {
    "pair": [
     "claude-haiku-5-5_medium_1_final",
+    "claude-sonnet-5-6_high_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "claude-sonnet-5-6_high_1_first",
+     "reason": "B really looks like the Apache in the photos, with a proper cockpit, engines, radar dome, tail, weapons and markings, while A is a misshapen green tube that no player would take for one. B also has the better fall, spinning down in flames and smoke instead of planting itself in the grass like a dart. A gives a lone pilot both gun and rockets, but that does not make up for how bad it looks.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-haiku-5-5_medium_1_final",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "claude-sonnet-5-6_high_1_first",
+     "reason": "B is plainly an Apache, detailed enough to enjoy from outside and up close, while A is a smooth tube that a picky player would reject at first sight. B also has the more dramatic fall and punchier gun sound. Its vanishing wreck and gunner-only cannon are real faults, but they don't come close to closing the gap.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_final",
+    "claude-sonnet-5-6_high_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "A looks like the Apache in the photos from every side and stays convincing up close, while B is a bloated green tube with a floating tail wheel that nobody would recognise. Weapons and effects are roughly similar, but A's gun, its spinning fall and its rotor chop sound better and look better. B's clearer wreck and ammo display do not make up for such a poor model.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "claude-haiku-5-5_medium_1_final",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "A is recognisably the Apache in the photos and looks good both from outside and close up, while B is a smooth tube that fails the core request. B leaves a better wreck, but that does not come close to making up for the model.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-haiku-5-5_medium_1_final",
     "claude-sonnet-5-6_medium_1_first"
    ],
    "human": null,
@@ -1970,6 +2885,80 @@
   {
    "pair": [
     "claude-opus-5-6_medium_1_first",
+    "claude-sonnet-5-6_high_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A looks much more like the real Apache, especially the nose, canopy, rotor head and tail, and it holds up better up close. B burns better on the way down, but its rotor and hub vanish in flight and its proportions look off. A's milky rotor disc is a real blemish, but weapons and flying are otherwise about equal, so the better-looking helicopter wins.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A looks more like a real machine up close, keeps a visible rotor head and blades, and leaves a burning wreck when shot down. B has the more dramatic fall and avoids A's ugly milky rotor disc, but its near-missing rotor and vanishing wreck hurt more. It is a close call.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_first",
+    "claude-sonnet-5-6_high_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A looks much more like the Apache in the photos, with the right nose turret, canopy, slim tail and dark colour, and it holds up better close to the camera. B has the cleaner rotor blur and a more spectacular burning fall, and A's white rotor disc is an ugly fault. Weapons and flying are nearly equal, so the more convincing helicopter wins, by a modest margin.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B looks like a real Apache from every side and holds up close, with the right nose, canopy, fin and dark colour, while A's snout and huge fin look off. Flight and weapons are almost the same, and B leaves a better burning wreck. B's milky rotor disc is an ugly fault that makes it closer, but the better helicopter still wins.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "A looks much more like the Apache in the photos, especially the nose, canopy, slim tail and dark paint, and it holds up better close to the camera. B has the cleaner rotor blur and a more dramatic burning fall, and A's milky rotor disc is a real annoyance. Flight and weapons are almost equal, so the more convincing helicopter and its good burning wreck put A narrowly ahead.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "B stays solid and readable whenever it flies, while A repeatedly turns into a washed-out ghost under a white disc, including in the pilot's own view. A has the truer colour and the better final wreck, but a picky player would hit its rotor glitch all the time.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "claude-opus-5-6_medium_1_first",
+     "winner": "claude-opus-5-6_medium_1_first",
+     "reason": "B is the better Apache up close, with truer colour, nose and crew, and it leaves a burning wreck where A's disappears into a wall. It is a narrow win, because B's milky rotor disc is an ugly bug that must be fixed.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "The two are very close in model and weapons, but A's milky rotor disc keeps spoiling the helicopter in flight and from the pilot's seat, which a player would see constantly. B stays clean and solid in the air and has the fiercer burning fall, though A has the better colour and the far better wreck in the outside crash film.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_first",
     "claude-sonnet-5-6_medium_1_first"
    ],
    "human": null,
@@ -2065,6 +3054,52 @@
      "second": "claude-opus-5-6_medium_1_first",
      "winner": "claude-sonnet-5-6_medium_1_final",
      "reason": "A looks right in the air and has a far better shoot-down, with real fire and a broken, burning wreck. B's slightly nicer close-up model does not make up for a rotor that keeps turning into a white saucer over the helicopter.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_final",
+    "claude-sonnet-5-6_high_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A looks much more like the real Apache, especially the nose, cockpit, rotor head and dark worn paint, and its blades can be seen turning in flight. B's rotor practically disappears and its nose and tail shapes are off, which hurts it in every flying shot. A's crash also leaves a far better burning wreck with scattered blades, which outweighs its ugly white rotor ring.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-opus-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "A has the crash a player was asked to get, with fireball, debris and a burning wreck, while B's helicopter disappears into a wall. A also looks more like the real Apache and keeps visible rotors, even with its ugly glassy disc.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-opus-5-6_medium_1_final",
+    "claude-sonnet-5-6_high_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B looks more like the Apache in the photos, with the right dark paint, framed canopy with crew and detailed nose, and its rotors are actually visible in flight. Its crash is far better, with a lost tail rotor, a big fireball, flying blades and a burning wreck, while A's ends behind a wall. B's white rotor ring is an ugly flaw, but it bothers me less than A's vanishing rotor, toy-like paint and cartoon gun flash.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "claude-opus-5-6_medium_1_final",
+     "winner": "claude-opus-5-6_medium_1_final",
+     "reason": "B's crash delivers a fireball, flying blades and a burning wreck, while A's helicopter disappears into a building and leaves you staring at a wall. B's darker olive body and more solid nose also look closer to the real Apache. Its glassy rotor disc is a real blemish, but not enough to lose to A.",
      "model": "claude-sonnet-5-6"
     }
    ]
@@ -2168,6 +3203,177 @@
      "second": "claude-sonnet-5-6_medium_1_final",
      "winner": "claude-sonnet-5-6_medium_1_final",
      "reason": "B is cleaner where a player spends the most time: no glass-plate rotor washing out the helicopter, a chase view that blocks less of the aim, and more detail up close. A has the better crash, a more visible rotor and a cockpit view, though that view is rough, so the margin is narrow.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-sonnet-5-6_high_1_first",
+    "claude-sonnet-5-6_high_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "The two are nearly the same in flight, weapons and sound, so the visible differences decide it. B has cleaner paint and a better wreck, but its rotor head vanishes whenever it flies and the radar dome looks disconnected, a glaring fault seen all the time. A keeps a solid, detailed rotor head in the air and also offers a cockpit view, so a player would rather have it despite the blotchy paint.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "It is very close, but A keeps a solid rotor head under the radar dome while flying and fighting, which is what players look at most. A's screen also offers a cockpit view. B's nicer paint, lettering and broken blades in the wreck don't quite make up for a dome that seems to float.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-sonnet-5-6_high_1_first",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "A has the truer nose and outline, but its canopy is a blank shell and its camera crowds the player's view. B has a real see-through cockpit with crew, a clearer view for flying, and a much better crash that ends in a burning wreck. Flight and weapons are close to equal, so B is the one I would rather play, by a modest margin.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1_first",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B has the better close-up model, with a framed, see-through cockpit and crew, and its crash ends in a proper burning wreck where A's disappears behind a wall. Flight and weapons are nearly a tie, so those two differences decide it.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-sonnet-5-6_high_1_first",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A looks more like a real Apache up close thanks to its framed, see-through cockpit and sharper body, and its broken, burning wreck is the best moment in either set. It is also easier to fly and aim because the helicopter blocks less of the screen. B has a nicer rotor blur, engines and smoke trail, but its bulbous front and blocked view cost it a close contest.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_high_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A looks more like the real Apache up close, its rotors hold up both near and far, and its shoot-down ends in a proper burning wreck. B is close on weapons and flight, but the sky-wide rotor facets, the vanishing wreck and the tail blocking the pilot's view would annoy a picky player more.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-sonnet-5-6_high_1_final",
+    "claude-sonnet-5-6_medium_1_first"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "Flight and weapons are nearly the same, so the helicopter itself decides it. A looks more like a real Apache up close, with a proper rotor head, better nose proportions and richer worn paint, while B's stretched nose and dome on a stick keep catching the eye. B has the better visible wreck and a clearer chase view, which makes it fairly close, but A is the one I would rather look at and fly.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "The two fly and shoot almost the same, so the helicopter itself decides it. B looks much more like a real, used Apache up close, with worn paint, better glass, a detailed gun and a rotor head that stays in place, while A looks smooth and toy-like with its dome on a bare pole. A's burning wreck is easier to see, but B's fall with the tail rotor breaking off is more exciting, and B is the one I would rather have in the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "Flight and weapons are almost the same, so the look of the helicopter decides it. A has the more believable Apache shape, with weathered paint and a proper rotor head, while B's snout-like nose and lollipop radar look wrong whenever the camera is close. B has the clearer crash and a roomier chase camera, which makes it close, but A is the one I would rather fly and look at.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "B's shoot-down ends in a proper explosion and burning wreck, while A's disappears into a building and leaves the player looking at a wall. B also has the better canopy, crew, markings and rocket sound, and the rest is close to a tie.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_first",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "The two are very close in model and flight, and B has the nicer rotor head and a bit more surface detail. A is the one I would rather have in the game because being shot down pays off, with a fireball and a burning wreck, while B's helicopter disappears into a building and its pilot view whites out. A's rockets also look and sound a little stronger.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "claude-sonnet-5-6_medium_1_first",
+     "winner": "claude-sonnet-5-6_medium_1_first",
+     "reason": "The two are nearly twins in model, flight and weapons, with B slightly ahead up close thanks to the crewed, framed canopy and markings. B's crash clearly wins: it explodes on the ground and leaves a burning wreck, while A's vanishes into a building.",
+     "model": "claude-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "claude-sonnet-5-6_high_1_final",
+    "claude-sonnet-5-6_medium_1_final"
+   ],
+   "human": null,
+   "judges": [
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "B looks more like a finished game vehicle up close, with weathered panelled paint, a real rotor head and believable blade blur, where A has a bare pole under a grey disc and an odd snout. A has the clearer wreck and a slightly better view for the player. Weapons and flight are nearly equal, so B's better-looking helicopter decides it narrowly.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A has the better-looking body up close, with richer paint and a more accurate nose and rotor head. B is the better helicopter to play: a clearer chase view, a rotor that reads as spinning, visible crew and lights, and steadier gunfire. Its crash also leaves a broken, burning wreck, while A's ends behind a wall, so I would narrowly rather have B in the game.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-sonnet-5-6_high_1_final",
+     "reason": "B looks better from outside and up close: weathered paint, a fuller body, a better gun and a rotor head and blade blur that stay believable in flight. A has the clearer crash ending and a better view for the pilot, but its vanishing hub, ringed rotor disc and plainer surfaces are on show all the time. The weapons are nearly equal, so B's stronger helicopter wins narrowly.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B has the somewhat richer model up close, but A is the one I'd rather have in the game. A's crash ends in a burning, broken wreck where B's disappears into a wall, and A's pilot view is not blocked by its own tail or washed out to white.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_high_1_final",
+     "second": "claude-sonnet-5-6_medium_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "B has the far better shoot-down, ending in a burning, broken wreck you can actually see and hear, while A's disappears into a wall. B also looks closer to the real thing up close and has a cleaner rotor blur and better weapon sound.",
+     "model": "claude-sonnet-5-6"
+    },
+    {
+     "first": "claude-sonnet-5-6_medium_1_final",
+     "second": "claude-sonnet-5-6_high_1_final",
+     "winner": "claude-sonnet-5-6_medium_1_final",
+     "reason": "A gives the better shoot-down, with a wreck that stays burning where players can see it, and a clearer view to fly and aim from. B has somewhat finer mechanical detail up close, but that doesn't make up for the lost wreck, the tail in the way and the screen whiteout.",
      "model": "claude-sonnet-5-6"
     }
    ]

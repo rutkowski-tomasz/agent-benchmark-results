@@ -8,8 +8,8 @@ export const SOURCES = { human: "Human votes", judges: "AI judges", checks: "Che
 export async function load(folder) {
 	const task = await read(`${folder}/data.json`);
 	const winners = {
-		human: task.pairs.filter((p) => p.human).map((p) => ({ pair: p.pair, winner: p.human })),
-		judges: task.pairs.flatMap((p) => p.judges.map((j) => ({ pair: p.pair, winner: j.winner }))),
+		human: task.pairs.filter((p) => p.human).map((p) => ({ pair: p.pair, winner: p.human, of: 1 })),
+		judges: task.pairs.flatMap((p) => p.judges.map((j) => ({ pair: p.pair, winner: j.winner, of: p.judges.length }))),
 	};
 	const agents = task.contestants.map((c) => {
 		const passed = c.checks.filter((check) => check.passed).length;
@@ -41,11 +41,12 @@ function named({ id, model, effort, stage }) {
 	return { setup: `${model} ${effort} ${stage}`, way: `${model} ${effort}`, run: Number(id.split("_").at(-2)), family, model_label, label: `${model_label} ${effort}, ${stage}`, short: `${name} ${effort}, ${stage}`, color: `var(--${family}, var(--ours))` };
 }
 
-/** What one won of the comparisons it was in, a "same" as a half. */
+/** What one won of the pairs it was in, a "same" as a half, a pair's point split between all `of` who judged it. */
 function won(id, winners) {
 	const played = winners.filter((w) => w.pair.includes(id));
-	const points = played.reduce((sum, w) => sum + (w.winner === id ? 1 : w.winner === "same" ? 0.5 : 0), 0);
-	return { points, count: played.length, share: played.length ? points / played.length : 0 };
+	const points = Math.round(1000 * played.reduce((sum, w) => sum + (w.winner === id ? 1 : w.winner === "same" ? 0.5 : 0) / w.of, 0)) / 1000;
+	const count = new Set(played.map((w) => w.pair.join())).size;
+	return { points, count, share: count ? points / count : 0 };
 }
 
 /** Each setup with its averages, first over its runs of a test, then over the tests. `who` gives the score, or the first source a test has. */
@@ -80,6 +81,12 @@ export function majority({ pair: [a, b], judges }) {
 export function influenced(tasks) {
 	const votes = tasks.flatMap((t) => t.pairs.filter((p) => p.human)), seen = votes.filter((p) => p.saw_judges).length;
 	return seen ? ` The person could see the AI judges' picks for ${seen} of ${votes.length} votes, so the two may agree more than they would alone.` : "";
+}
+
+/** How many judges saw a pair, in words. */
+export function judgeCount(tasks) {
+	const counts = tasks.flatMap((t) => t.pairs.map((p) => p.judges.length)).filter(Boolean), [fewest, most] = [Math.min(...counts), Math.max(...counts)];
+	return fewest === most ? `${inWords(most)} judges see each pair.` : `${inWords(fewest)} to ${inWords(most).toLowerCase()} judges see a pair, all ${inWords(most).toLowerCase()} where the first ${inWords(fewest).toLowerCase()} differ.`;
 }
 
 /** The models that judged a test. */

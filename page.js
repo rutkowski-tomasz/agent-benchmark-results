@@ -1,5 +1,5 @@
 // The results page: one test, or all of them together once there are several.
-import { SOURCES, agreed, duelOf, inWords, influenced, judgeModels, load, majority, modelNames, names, setups } from "./data.js";
+import { SOURCES, agreed, duelOf, inWords, influenced, judgeCount, judgeModels, load, majority, modelNames, names, setups } from "./data.js";
 import { bars, dollars, minutes, percent, plot, slopes, unbeaten } from "./charts.js";
 import { Viewer, fades, fileOf, make, withNames } from "./viewer.js";
 
@@ -9,7 +9,7 @@ const wanted = new URLSearchParams(location.search).get("test");
 const task = tasks.length === 1 ? tasks[0] : tasks.find((t) => t.folder === wanted);
 const is_narrow = matchMedia("(max-width: 760px)").matches; // There the two stand one above the other, but for a tall video.
 /** Comparisons won, one that both won as a half. */
-const inPoints = (value) => `${Math.floor(value) || (value % 1 ? "" : 0)}${value % 1 ? "½" : ""}`;
+const inPoints = (value) => (value % 1 === 0.5 ? `${Math.floor(value) || ""}½` : String(Math.round(value * 10) / 10));
 const inText = (a) => (a.isOurs ? "our own work" : a.short.replace(",", ""));
 const list = (words) => (words.length < 2 ? words.join("") : `${words.slice(0, -1).join(", ")} and ${words.at(-1)}`);
 const capital = (text) => text.replace(/^./, (letter) => letter.toUpperCase());
@@ -62,7 +62,7 @@ function mark(t, a) {
 function showTest() {
 	document.title = `${task.label} – Agent benchmark`;
 	const { agents, by, sources } = task;
-	const best = (who) => list(bestOf(task, who).map((a) => `${a.model_label}'s ${a.stage} result`));
+	const best = (who) => list(bestOf(task, who).map((a) => `${a.model_label} ${a.effort}'s ${a.stage} result`));
 
 	// The stage: two results at once. The address holds what is on it, so that a comparison can be sent.
 	const asked = new URLSearchParams(location.search);
@@ -254,7 +254,7 @@ function showMethod(some) {
 		["Everyone gets the same", `${one ? "The one message at the top of this page," : "One short message for each test, as a person would write it,"} and a copy of the game with its tools and docs. No internet, no help, and nothing says that it is a test. One thing differs: Claude Code let Haiku 5.5 remember 1M tokens of its work, and the others 200K.${checks}`],
 		["First and final", `The first result is what an agent had when it said it was done. Then it was told “Good, but make it even better” each time it stopped, until ${one?.limit_minutes ?? 180} minutes had passed or it changed nothing more. What it had then is the final result.`],
 		["Filmed by a program", "Every result is put into the same copy of the game and filmed by the same script, so that nobody picks their own best shots."],
-		some.some((t) => t.sources[0] !== "checks") ? ["Names are hidden", `A person and ${inWords(Math.max(...some.flatMap((t) => t.pairs.map((p) => p.judges.length)))).toLowerCase()} AI judges (${list([...new Set(some.flatMap(judgeModels))].map((m) => modelNames(m).model_label))}) each see two results without names and pick the better one. The person sees the final results alone, the judges all of them. The score is the share of comparisons won.${influenced(some)}`] : ["A program decides", "The score is the share of its checks a result passed. Nobody votes on this test."],
+		some.some((t) => t.sources[0] !== "checks") ? ["Names are hidden", `A person and AI judges (${list([...new Set(some.flatMap(judgeModels))].map((m) => modelNames(m).model_label))}) each see two results without names and pick the better one. The person sees the final results alone, the judges all of them. ${judgeCount(some)} The score is the share of comparisons won.${influenced(some)}`] : ["A program decides", "The score is the share of its checks a result passed. Nobody votes on this test."],
 		["Effort is how hard it may think", "Each model can run at several efforts. At a higher one it thinks longer before it acts, and checks its work more."],
 		["Price is what the API would charge", "Every token of the run at the public list price. Judging is not in it. The runs themselves used a subscription."],
 		[repeats > 1 ? `${inWords(repeats)} runs each` : "One run each, so far", `A small difference can be luck.${votes ? ` One person made ${votes} choices.` : ""} Up to three agents ran at once on one computer, which slows their commands a little.`],
